@@ -1,0 +1,1337 @@
+source_url,target_url,anchor_text,placement,status
+/about/,/about/editorial-policy.html,"编辑与数据核实政策",main,ok
+/about/,/about/affiliate-disclosure.html,"商业推广披露说明",main,ok
+/about/,/about/privacy.html,"隐私声明",main,ok
+/articles/annual-99-vs-xiaoming-365.html,/brands/guangsuyun.html,"光速云轻量版",main,ok
+/articles/annual-99-vs-xiaoming-365.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/articles/annual-99-vs-xiaoming-365.html,/brands/guangsuyun.html,"前往光速云详情页",main,ok
+/articles/annual-99-vs-xiaoming-365.html,/brands/xiaoming-cloud.html,"前往小明 Cloud 详情页",main,ok
+/articles/annual-99-vs-xiaoming-365.html,/pricing/annual.html,"年付机场套餐指南",main,ok
+/articles/annual-99-vs-xiaoming-365.html,/tools/,"套餐成本计算器",main,ok
+/articles/clash-verge-tun-fix.html,/clients/windows.html,"Windows 客户端指南",main,ok
+/articles/clash-verge-tun-fix.html,/troubleshooting/dns-tun.html,"DNS 与 TUN 冲突排查",main,ok
+/articles/claude-anti-ban-node-guide.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/articles/claude-anti-ban-node-guide.html,/clients/ios.html,"Shadowrocket",main,ok
+/articles/claude-anti-ban-node-guide.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/articles/claude-anti-ban-node-guide.html,/brands/guangsuyun.html,"光速云（第一主推，支持第三方订阅）",main,ok
+/articles/claude-anti-ban-node-guide.html,/brands/sujie.html,"速界（突出 AI 场景，支持第三方订阅）",main,ok
+/articles/claude-anti-ban-node-guide.html,/brands/weifengwangluo.html,"微风网络",main,ok
+/articles/claude-anti-ban-node-guide.html,/brands/muguangjiasu.html,"暮光加速",main,ok
+/articles/claude-anti-ban-node-guide.html,/scenarios/ai-office.html,"AI 办公网络指南",main,ok
+/articles/claude-anti-ban-node-guide.html,/lab/,"网络实验室",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/brands/guangsuyun.html,"光速云",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/brands/guangsuyun.html,"光速云完整套餐与优惠码 AMM 说明",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/troubleshooting/subscription.html,"订阅更新失败排查",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/articles/clash-verge-tun-fix.html,"Windows Clash Verge Rev TUN 断网修复手册",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/clients/windows.html,"Windows 客户端指南",main,ok
+/articles/guangsuyun-clash-verge-guide.html,/brands/guangsuyun.html,"光速云旗舰深度评测",main,ok
+/articles/hysteria2-udp-qos-fix.html,/brands/yifanyun.html,"一翻云",main,ok
+/articles/hysteria2-udp-qos-fix.html,/brands/guangsuyun.html,"光速云",main,ok
+/articles/hysteria2-udp-qos-fix.html,/brands/weifengwangluo.html,"微风网络",main,ok
+/articles/hysteria2-udp-qos-fix.html,/brands/ermaoyun.html,"二猫云",main,ok
+/articles/hysteria2-udp-qos-fix.html,/brands/weituyun.html,"唯兔云",main,ok
+/articles/hysteria2-udp-qos-fix.html,/network/protocols.html,"网络协议百科",main,ok
+/articles/hysteria2-udp-qos-fix.html,/troubleshooting/connection.html,"连接超时与卡顿排查",main,ok
+/articles/,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 订阅导入与 AI 分流实战",main,ok
+/articles/,/recommend/clash.html,"Clash 兼容专题",main,ok
+/articles/,/articles/shadowrocket-ai-rules.html,"iOS Shadowrocket（小火箭）规则分流与 AI 锁区实战",main,ok
+/articles/,/clients/ios.html,"iOS 客户端指南",main,ok
+/articles/,/articles/openwrt-nikki-migration.html,"OpenWrt 24.10 安装 Nikki 替代 OpenClash 迁移指南",main,ok
+/articles/,/clients/openwrt.html,"OpenWrt 指南",main,ok
+/articles/,/articles/annual-99-vs-xiaoming-365.html,"光速云轻量版（¥99/年）vs 小明 Cloud 365天总量档",main,ok
+/articles/,/pricing/annual.html,"年付套餐指南",main,ok
+/articles/,/articles/onetime-247gb-cost-analysis.html,"247GB 一次性不限时流量包划算吗？不同月用量测算",main,ok
+/articles/,/pricing/onetime.html,"不限时套餐指南",main,ok
+/articles/,/articles/claude-anti-ban-node-guide.html,"Claude 频繁封号与风控怎么规避？锁区与隔离实战",main,ok
+/articles/,/scenarios/ai-office.html,"AI 办公指南",main,ok
+/articles/,/articles/clash-verge-tun-fix.html,"Windows Clash Verge Rev 服务模式与 TUN 断网修复",main,ok
+/articles/,/clients/windows.html,"Windows 指南",main,ok
+/articles/,/articles/hysteria2-udp-qos-fix.html,"校园网与移动宽带下 Hysteria 2 掉速与 UDP QoS 修复",main,ok
+/articles/,/network/protocols.html,"协议百科",main,ok
+/articles/,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 订阅导入与 AI 分流实战",main,ok
+/articles/,/articles/shadowrocket-ai-rules.html,"iOS Shadowrocket（小火箭）规则分流与 AI 锁区实战",main,ok
+/articles/,/articles/openwrt-nikki-migration.html,"OpenWrt 24.10 迁移 Nikki 与 nftables 配置指南",main,ok
+/articles/,/articles/annual-99-vs-xiaoming-365.html,"光速云 ¥99/年 vs 小明 Cloud 365天总量档",main,ok
+/articles/,/articles/onetime-247gb-cost-analysis.html,"247GB 一次性不限时包真实成本与时长测算",main,ok
+/articles/,/compare/,"机场品牌横向比较中心",main,ok
+/articles/,/tools/,"6 合 1 消费决策工具箱",main,ok
+/articles/,/articles/claude-anti-ban-node-guide.html,"Claude 封号与风控规避实战",main,ok
+/articles/,/articles/clash-verge-tun-fix.html,"Windows Clash Verge Rev TUN 断网修复手册",main,ok
+/articles/,/articles/hysteria2-udp-qos-fix.html,"Hysteria 2 UDP QoS 识别与协议切换指南",main,ok
+/articles/,/compare/,"机场品牌横向比较中心",main,ok
+/articles/,/brands/,"全部 33 家机场品牌数据库",main,ok
+/articles/,/pricing/,"三大周期套餐价格排行榜",main,ok
+/articles/,/tools/,"消费决策工具箱",main,ok
+/articles/,/brands/guangsuyun.html,"光速云完整评测与 7 档套餐明细",main,ok
+/articles/onetime-247gb-cost-analysis.html,/brands/guangsuyun.html,"光速云·致敬斯诺克147永久套餐",main,ok
+/articles/onetime-247gb-cost-analysis.html,/brands/ermaoyun.html,"二猫云",main,ok
+/articles/onetime-247gb-cost-analysis.html,/brands/xingdaomeng.html,"星岛梦",main,ok
+/articles/onetime-247gb-cost-analysis.html,/brands/weituyun.html,"唯兔云",main,ok
+/articles/onetime-247gb-cost-analysis.html,/brands/yifanyun.html,"一翻云",main,ok
+/articles/onetime-247gb-cost-analysis.html,/brands/guangsuyun.html,"光速云·致敬斯诺克147",main,ok
+/articles/onetime-247gb-cost-analysis.html,/brands/weifengwangluo.html,"微风网络·信风",main,ok
+/articles/onetime-247gb-cost-analysis.html,/tools/,"不限时时长估算器",main,ok
+/articles/onetime-247gb-cost-analysis.html,/pricing/onetime.html,"一次性不限时流量套餐指南",main,ok
+/articles/openwrt-nikki-migration.html,/brands/guangsuyun.html,"光速云",main,ok
+/articles/openwrt-nikki-migration.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/articles/openwrt-nikki-migration.html,/brands/sujie.html,"速界",main,ok
+/articles/openwrt-nikki-migration.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/articles/openwrt-nikki-migration.html,/clients/openwrt.html,"OpenWrt / 软路由客户端指南",main,ok
+/articles/openwrt-nikki-migration.html,/troubleshooting/dns-tun.html,"DNS 与 TUN 冲突排查",main,ok
+/articles/shadowrocket-ai-rules.html,/clients/ios.html,"Stash",main,ok
+/articles/shadowrocket-ai-rules.html,/clients/ios.html,"iOS 代理客户端指南",main,ok
+/articles/shadowrocket-ai-rules.html,/brands/guangsuyun.html,"光速云（支持 Shadowrocket 一键订阅）",main,ok
+/articles/shadowrocket-ai-rules.html,/recommend/clash.html,"Clash/小火箭兼容专题",main,ok
+/brands/bianyuanjiedian.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/bianyuanjiedian.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/bianyuanjiedian.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/bianyuanjiedian.html,/tools/,"多品牌对比工具",main,ok
+/brands/bianyuanjiedian.html,/brands/yuzhouyun.html,"宇宙云 品牌档案评测",main,ok
+/brands/bianyuanjiedian.html,/brands/lingdongyun.html,"灵动云 品牌档案评测",main,ok
+/brands/bianyuanjiedian.html,/brands/langwang.html,"浪网 品牌档案评测",main,ok
+/brands/dalaoyun.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/dalaoyun.html,/clients/windows.html,"FlClash",main,ok
+/brands/dalaoyun.html,/clients/android.html,"v2rayNG",main,ok
+/brands/dalaoyun.html,/clients/android.html,"FlClash",main,ok
+/brands/dalaoyun.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/dalaoyun.html,/clients/ios.html,"Stash",main,ok
+/brands/dalaoyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/dalaoyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/dalaoyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/dalaoyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/dalaoyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/dalaoyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/dalaoyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/ermaoyun.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/ermaoyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/ermaoyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/ermaoyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/ermaoyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/ermaoyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/ermaoyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/ermaoyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/feimaoyun.html,/brands/guangsuyun.html,"光速云（第一主推）",main,ok
+/brands/feimaoyun.html,/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,"光速云 vs 暮光加速 vs 飞猫云",main,ok
+/brands/feimaoyun.html,/compare/clash-vs-proprietary-clients.html,"第三方订阅 vs 专属客户端对比",main,ok
+/brands/feimaoyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/feimaoyun.html,/pricing/annual.html,"年付套餐排行榜",main,ok
+/brands/firefly.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/firefly.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/firefly.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/firefly.html,/tools/,"多品牌对比工具",main,ok
+/brands/firefly.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/firefly.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/firefly.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/firefly.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/guangnianti.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/guangnianti.html,/clients/windows.html,"FlClash",main,ok
+/brands/guangnianti.html,/clients/android.html,"v2rayNG",main,ok
+/brands/guangnianti.html,/clients/android.html,"FlClash",main,ok
+/brands/guangnianti.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/guangnianti.html,/clients/ios.html,"Stash",main,ok
+/brands/guangnianti.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/guangnianti.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/guangnianti.html,/tools/,"多品牌对比工具",main,ok
+/brands/guangnianti.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/guangnianti.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/guangnianti.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/guangnianti.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/guangsuyun.html,/articles/onetime-247gb-cost-analysis.html,"247GB 一次性流量包划算吗？不同月用量测算",main,ok
+/brands/guangsuyun.html,/lab/methodology.html,"测试方法与数据治理规范",main,ok
+/brands/guangsuyun.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/guangsuyun.html,/clients/windows.html,"FlClash",main,ok
+/brands/guangsuyun.html,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 订阅导入与 AI 分流实战教程",main,ok
+/brands/guangsuyun.html,/clients/ios.html,"Shadowrocket（小火箭）",main,ok
+/brands/guangsuyun.html,/clients/ios.html,"Stash",main,ok
+/brands/guangsuyun.html,/articles/shadowrocket-ai-rules.html,"iOS 小火箭规则分流与 AI 锁区实战",main,ok
+/brands/guangsuyun.html,/clients/android.html,"FlClash",main,ok
+/brands/guangsuyun.html,/clients/android.html,"v2rayNG",main,ok
+/brands/guangsuyun.html,/clients/openwrt.html,"OpenClash",main,ok
+/brands/guangsuyun.html,/articles/openwrt-nikki-migration.html,"Nikki",main,ok
+/brands/guangsuyun.html,/articles/claude-anti-ban-node-guide.html,"Claude 频繁封号与风控规避实战",main,ok
+/brands/guangsuyun.html,/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,"光速云 vs 暮光加速 vs 飞猫云：20–25 元主力档全维度横向对比",main,ok
+/brands/guangsuyun.html,/compare/guangsuyun-vs-xingdaomeng.html,"光速云 vs 星岛梦：两家 2020 年运营资料老牌 IEPL 专线机场深度对比",main,ok
+/brands/guangsuyun.html,/articles/annual-99-vs-xiaoming-365.html,"光速云轻量版（¥99/年）vs 小明 Cloud 365天总量档同口径对比",main,ok
+/brands/guangsuyun.html,/brands/xiaoming-cloud.html,"小明 Cloud（¥5/月）",main,ok
+/brands/guangsuyun.html,/brands/kuaili.html,"快狸（¥15/月）",main,ok
+/brands/guangsuyun.html,/pricing/,"三大周期套餐价格排行榜",main,ok
+/brands/guangsuyun.html,/tools/,"6 合 1 消费决策工具箱",main,ok
+/brands/guangsuyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/huanqiuti.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/huanqiuti.html,/clients/windows.html,"FlClash",main,ok
+/brands/huanqiuti.html,/clients/android.html,"v2rayNG",main,ok
+/brands/huanqiuti.html,/clients/android.html,"FlClash",main,ok
+/brands/huanqiuti.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/huanqiuti.html,/clients/ios.html,"Stash",main,ok
+/brands/huanqiuti.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/huanqiuti.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/huanqiuti.html,/tools/,"多品牌对比工具",main,ok
+/brands/huanqiuti.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/huanqiuti.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/huanqiuti.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/huanqiuti.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/,/brands/guangsuyun.html,"光速云",main,ok
+/brands/,/brands/guangsuyun.html,"光速云",main,ok
+/brands/,/brands/guangsuyun.html,"完整档案评测",main,ok
+/brands/,/brands/muguangjiasu.html,"暮光加速",main,ok
+/brands/,/brands/muguangjiasu.html,"完整档案评测",main,ok
+/brands/,/brands/feimaoyun.html,"飞猫云",main,ok
+/brands/,/brands/feimaoyun.html,"完整档案评测",main,ok
+/brands/,/brands/weifengwangluo.html,"微风网络",main,ok
+/brands/,/brands/weifengwangluo.html,"完整档案评测",main,ok
+/brands/,/brands/dalaoyun.html,"大佬云",main,ok
+/brands/,/brands/dalaoyun.html,"完整档案评测",main,ok
+/brands/,/brands/xingdaomeng.html,"星岛梦",main,ok
+/brands/,/brands/xingdaomeng.html,"完整档案评测",main,ok
+/brands/,/brands/sujie.html,"速界",main,ok
+/brands/,/brands/sujie.html,"完整档案评测",main,ok
+/brands/,/brands/yinxingren.html,"隐形人",main,ok
+/brands/,/brands/yinxingren.html,"完整档案评测",main,ok
+/brands/,/brands/u1s1.html,"U1S1",main,ok
+/brands/,/brands/u1s1.html,"完整档案评测",main,ok
+/brands/,/brands/weituyun.html,"唯兔云",main,ok
+/brands/,/brands/weituyun.html,"完整档案评测",main,ok
+/brands/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/brands/,/brands/xiaoming-cloud.html,"完整档案评测",main,ok
+/brands/,/brands/ermaoyun.html,"二猫云",main,ok
+/brands/,/brands/ermaoyun.html,"完整档案评测",main,ok
+/brands/,/brands/kuaili.html,"快狸",main,ok
+/brands/,/brands/kuaili.html,"完整档案评测",main,ok
+/brands/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/brands/,/brands/wuyoulianjie.html,"完整档案评测",main,ok
+/brands/,/brands/firefly.html,"Firefly",main,ok
+/brands/,/brands/firefly.html,"完整档案评测",main,ok
+/brands/,/brands/yuzhouyun.html,"宇宙云",main,ok
+/brands/,/brands/yuzhouyun.html,"完整档案评测",main,ok
+/brands/,/brands/lingmaowangluo.html,"灵猫网络",main,ok
+/brands/,/brands/lingmaowangluo.html,"完整档案评测",main,ok
+/brands/,/brands/jilianyun.html,"极连云",main,ok
+/brands/,/brands/jilianyun.html,"完整档案评测",main,ok
+/brands/,/brands/guangnianti.html,"光年梯",main,ok
+/brands/,/brands/guangnianti.html,"完整档案评测",main,ok
+/brands/,/brands/yifanyun.html,"一翻云",main,ok
+/brands/,/brands/yifanyun.html,"完整档案评测",main,ok
+/brands/,/brands/sogoyun.html,"SOGO云",main,ok
+/brands/,/brands/sogoyun.html,"完整档案评测",main,ok
+/brands/,/brands/kexinyun.html,"可信云",main,ok
+/brands/,/brands/kexinyun.html,"完整档案评测",main,ok
+/brands/,/brands/shanyue.html,"闪跃",main,ok
+/brands/,/brands/shanyue.html,"完整档案评测",main,ok
+/brands/,/brands/quanqiuyun.html,"全球云",main,ok
+/brands/,/brands/quanqiuyun.html,"完整档案评测",main,ok
+/brands/,/brands/shandianshu.html,"闪电鼠",main,ok
+/brands/,/brands/shandianshu.html,"完整档案评测",main,ok
+/brands/,/brands/yunjiexian.html,"云界线",main,ok
+/brands/,/brands/yunjiexian.html,"完整档案评测",main,ok
+/brands/,/brands/liulianyun.html,"榴莲云",main,ok
+/brands/,/brands/liulianyun.html,"完整档案评测",main,ok
+/brands/,/brands/shenxingjiasu.html,"神行加速",main,ok
+/brands/,/brands/shenxingjiasu.html,"完整档案评测",main,ok
+/brands/,/brands/huanqiuti.html,"环球梯",main,ok
+/brands/,/brands/huanqiuti.html,"完整档案评测",main,ok
+/brands/,/brands/tiziyun.html,"梯子云",main,ok
+/brands/,/brands/tiziyun.html,"完整档案评测",main,ok
+/brands/,/brands/lingdongyun.html,"灵动云",main,ok
+/brands/,/brands/lingdongyun.html,"完整档案评测",main,ok
+/brands/,/brands/langwang.html,"浪网",main,ok
+/brands/,/brands/langwang.html,"完整档案评测",main,ok
+/brands/,/brands/bianyuanjiedian.html,"边缘节点",main,ok
+/brands/,/brands/bianyuanjiedian.html,"完整档案评测",main,ok
+/brands/,/pricing/,"三大周期价格排行榜",main,ok
+/brands/,/lab/,"网络实验室",main,ok
+/brands/,/brands/yuzhouyun.html,"宇宙云",main,ok
+/brands/,/brands/lingdongyun.html,"灵动云",main,ok
+/brands/,/brands/langwang.html,"浪网",main,ok
+/brands/,/brands/bianyuanjiedian.html,"边缘节点",main,ok
+/brands/,/recommend/,"2026 机场推荐综合指南",main,ok
+/brands/,/pricing/,"三大周期套餐价格排行榜",main,ok
+/brands/,/tools/,"多品牌横向对比工具",main,ok
+/brands/,/brands/guangsuyun.html,"光速云完整评测与 7 档套餐细则",main,ok
+/brands/jilianyun.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/jilianyun.html,/clients/windows.html,"FlClash",main,ok
+/brands/jilianyun.html,/clients/android.html,"v2rayNG",main,ok
+/brands/jilianyun.html,/clients/android.html,"FlClash",main,ok
+/brands/jilianyun.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/jilianyun.html,/clients/ios.html,"Stash",main,ok
+/brands/jilianyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/jilianyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/jilianyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/jilianyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/jilianyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/jilianyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/jilianyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/kexinyun.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/kexinyun.html,/clients/windows.html,"FlClash",main,ok
+/brands/kexinyun.html,/clients/android.html,"v2rayNG",main,ok
+/brands/kexinyun.html,/clients/android.html,"FlClash",main,ok
+/brands/kexinyun.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/kexinyun.html,/clients/ios.html,"Stash",main,ok
+/brands/kexinyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/kexinyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/kexinyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/kexinyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/kexinyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/kexinyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/kexinyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/kuaili.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/kuaili.html,/clients/windows.html,"FlClash",main,ok
+/brands/kuaili.html,/clients/android.html,"v2rayNG",main,ok
+/brands/kuaili.html,/clients/android.html,"FlClash",main,ok
+/brands/kuaili.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/kuaili.html,/clients/ios.html,"Stash",main,ok
+/brands/kuaili.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/kuaili.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/kuaili.html,/tools/,"多品牌对比工具",main,ok
+/brands/kuaili.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/kuaili.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/kuaili.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/kuaili.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/langwang.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/langwang.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/langwang.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/langwang.html,/tools/,"多品牌对比工具",main,ok
+/brands/langwang.html,/brands/yuzhouyun.html,"宇宙云 品牌档案评测",main,ok
+/brands/langwang.html,/brands/lingdongyun.html,"灵动云 品牌档案评测",main,ok
+/brands/langwang.html,/brands/bianyuanjiedian.html,"边缘节点 品牌档案评测",main,ok
+/brands/lingdongyun.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/lingdongyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/lingdongyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/lingdongyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/lingdongyun.html,/brands/yuzhouyun.html,"宇宙云 品牌档案评测",main,ok
+/brands/lingdongyun.html,/brands/langwang.html,"浪网 品牌档案评测",main,ok
+/brands/lingdongyun.html,/brands/bianyuanjiedian.html,"边缘节点 品牌档案评测",main,ok
+/brands/lingmaowangluo.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/lingmaowangluo.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/lingmaowangluo.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/lingmaowangluo.html,/tools/,"多品牌对比工具",main,ok
+/brands/lingmaowangluo.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/lingmaowangluo.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/lingmaowangluo.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/lingmaowangluo.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/liulianyun.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/liulianyun.html,/clients/windows.html,"FlClash",main,ok
+/brands/liulianyun.html,/clients/android.html,"v2rayNG",main,ok
+/brands/liulianyun.html,/clients/android.html,"FlClash",main,ok
+/brands/liulianyun.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/liulianyun.html,/clients/ios.html,"Stash",main,ok
+/brands/liulianyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/liulianyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/liulianyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/liulianyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/liulianyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/liulianyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/liulianyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/muguangjiasu.html,/brands/guangsuyun.html,"光速云（第一主推）",main,ok
+/brands/muguangjiasu.html,/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,"光速云 vs 暮光加速 vs 飞猫云",main,ok
+/brands/muguangjiasu.html,/brands/guangsuyun.html,"光速云致敬斯诺克147",main,ok
+/brands/muguangjiasu.html,/brands/ermaoyun.html,"二猫云不限时",main,ok
+/brands/muguangjiasu.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/muguangjiasu.html,/pricing/monthly.html,"月付套餐排行榜",main,ok
+/brands/muguangjiasu.html,/tools/,"多品牌横向对比工具",main,ok
+/brands/quanqiuyun.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/quanqiuyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/quanqiuyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/quanqiuyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/quanqiuyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/quanqiuyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/quanqiuyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/quanqiuyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/shandianshu.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/shandianshu.html,/clients/windows.html,"FlClash",main,ok
+/brands/shandianshu.html,/clients/android.html,"v2rayNG",main,ok
+/brands/shandianshu.html,/clients/android.html,"FlClash",main,ok
+/brands/shandianshu.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/shandianshu.html,/clients/ios.html,"Stash",main,ok
+/brands/shandianshu.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/shandianshu.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/shandianshu.html,/tools/,"多品牌对比工具",main,ok
+/brands/shandianshu.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/shandianshu.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/shandianshu.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/shandianshu.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/shanyue.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/shanyue.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/shanyue.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/shanyue.html,/tools/,"多品牌对比工具",main,ok
+/brands/shanyue.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/shanyue.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/shanyue.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/shanyue.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/shenxingjiasu.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/shenxingjiasu.html,/clients/windows.html,"FlClash",main,ok
+/brands/shenxingjiasu.html,/clients/android.html,"v2rayNG",main,ok
+/brands/shenxingjiasu.html,/clients/android.html,"FlClash",main,ok
+/brands/shenxingjiasu.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/shenxingjiasu.html,/clients/ios.html,"Stash",main,ok
+/brands/shenxingjiasu.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/shenxingjiasu.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/shenxingjiasu.html,/tools/,"多品牌对比工具",main,ok
+/brands/shenxingjiasu.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/shenxingjiasu.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/shenxingjiasu.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/shenxingjiasu.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/sogoyun.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/sogoyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/sogoyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/sogoyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/sogoyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/sogoyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/sogoyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/sogoyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/sujie.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/sujie.html,/clients/windows.html,"FlClash",main,ok
+/brands/sujie.html,/clients/android.html,"v2rayNG",main,ok
+/brands/sujie.html,/clients/android.html,"FlClash",main,ok
+/brands/sujie.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/sujie.html,/clients/ios.html,"Stash",main,ok
+/brands/sujie.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/sujie.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/sujie.html,/tools/,"多品牌对比工具",main,ok
+/brands/sujie.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/sujie.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/sujie.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/sujie.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/tiziyun.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/tiziyun.html,/clients/windows.html,"FlClash",main,ok
+/brands/tiziyun.html,/clients/android.html,"v2rayNG",main,ok
+/brands/tiziyun.html,/clients/android.html,"FlClash",main,ok
+/brands/tiziyun.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/tiziyun.html,/clients/ios.html,"Stash",main,ok
+/brands/tiziyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/tiziyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/tiziyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/tiziyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/tiziyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/tiziyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/tiziyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/u1s1.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/u1s1.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/u1s1.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/u1s1.html,/tools/,"多品牌对比工具",main,ok
+/brands/u1s1.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/u1s1.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/u1s1.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/u1s1.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/weifengwangluo.html,/brands/guangsuyun.html,"光速云",main,ok
+/brands/weifengwangluo.html,/brands/yifanyun.html,"一翻云",main,ok
+/brands/weifengwangluo.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/brands/weifengwangluo.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/weifengwangluo.html,/pricing/monthly.html,"月付套餐排行榜",main,ok
+/brands/weifengwangluo.html,/pricing/annual.html,"年付套餐排行榜",main,ok
+/brands/weituyun.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/weituyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/weituyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/weituyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/weituyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/weituyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/weituyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/weituyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/wuyoulianjie.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/wuyoulianjie.html,/clients/windows.html,"FlClash",main,ok
+/brands/wuyoulianjie.html,/clients/android.html,"v2rayNG",main,ok
+/brands/wuyoulianjie.html,/clients/android.html,"FlClash",main,ok
+/brands/wuyoulianjie.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/wuyoulianjie.html,/clients/ios.html,"Stash",main,ok
+/brands/wuyoulianjie.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/wuyoulianjie.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/wuyoulianjie.html,/tools/,"多品牌对比工具",main,ok
+/brands/wuyoulianjie.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/wuyoulianjie.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/wuyoulianjie.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/wuyoulianjie.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/xiaoming-cloud.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/xiaoming-cloud.html,/clients/windows.html,"FlClash",main,ok
+/brands/xiaoming-cloud.html,/clients/android.html,"v2rayNG",main,ok
+/brands/xiaoming-cloud.html,/clients/android.html,"FlClash",main,ok
+/brands/xiaoming-cloud.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/xiaoming-cloud.html,/clients/ios.html,"Stash",main,ok
+/brands/xiaoming-cloud.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/xiaoming-cloud.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/xiaoming-cloud.html,/tools/,"多品牌对比工具",main,ok
+/brands/xiaoming-cloud.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/xiaoming-cloud.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/xiaoming-cloud.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/xiaoming-cloud.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/xingdaomeng.html,/compare/guangsuyun-vs-xingdaomeng.html,"光速云 vs 星岛梦深度对比",main,ok
+/brands/xingdaomeng.html,/brands/guangsuyun.html,"光速云",main,ok
+/brands/xingdaomeng.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/xingdaomeng.html,/recommend/iepl.html,"IEPL 专线与老牌机场指南",main,ok
+/brands/yifanyun.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/yifanyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/yifanyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/yifanyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/yifanyun.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/yifanyun.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/yifanyun.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/yifanyun.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/yinxingren.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/yinxingren.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/yinxingren.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/yinxingren.html,/tools/,"多品牌对比工具",main,ok
+/brands/yinxingren.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/yinxingren.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/yinxingren.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/yinxingren.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/yunjiexian.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/brands/yunjiexian.html,/clients/windows.html,"FlClash",main,ok
+/brands/yunjiexian.html,/clients/android.html,"v2rayNG",main,ok
+/brands/yunjiexian.html,/clients/android.html,"FlClash",main,ok
+/brands/yunjiexian.html,/clients/ios.html,"Shadowrocket",main,ok
+/brands/yunjiexian.html,/clients/ios.html,"Stash",main,ok
+/brands/yunjiexian.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/yunjiexian.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/yunjiexian.html,/tools/,"多品牌对比工具",main,ok
+/brands/yunjiexian.html,/brands/guangsuyun.html,"光速云 品牌档案评测",main,ok
+/brands/yunjiexian.html,/brands/muguangjiasu.html,"暮光加速 品牌档案评测",main,ok
+/brands/yunjiexian.html,/brands/feimaoyun.html,"飞猫云 品牌档案评测",main,ok
+/brands/yunjiexian.html,/brands/weifengwangluo.html,"微风网络 品牌档案评测",main,ok
+/brands/yuzhouyun.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/brands/yuzhouyun.html,/brands/,"全部 33 家机场品牌数据库",main,ok
+/brands/yuzhouyun.html,/pricing/,"三大周期套餐价格排行",main,ok
+/brands/yuzhouyun.html,/tools/,"多品牌对比工具",main,ok
+/brands/yuzhouyun.html,/brands/lingdongyun.html,"灵动云 品牌档案评测",main,ok
+/brands/yuzhouyun.html,/brands/langwang.html,"浪网 品牌档案评测",main,ok
+/brands/yuzhouyun.html,/brands/bianyuanjiedian.html,"边缘节点 品牌档案评测",main,ok
+/clients/android.html,/clients/,"第三方代理客户端知识库",main,ok
+/clients/android.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/clients/android.html,/troubleshooting/connection.html,"连接超时排查",main,ok
+/clients/,/clients/windows.html,"Windows 客户端指南",main,ok
+/clients/,/clients/android.html,"Android 客户端指南",main,ok
+/clients/,/clients/ios.html,"iOS 客户端指南",main,ok
+/clients/,/clients/macos.html,"macOS 客户端指南",main,ok
+/clients/,/clients/linux.html,"Linux 客户端指南",main,ok
+/clients/,/clients/openwrt.html,"OpenWrt 软路由指南",main,ok
+/clients/,/tools/,"客户端兼容性查询工具",main,ok
+/clients/,/brands/guangsuyun.html,"光速云",main,ok
+/clients/,/brands/dalaoyun.html,"大佬云",main,ok
+/clients/,/brands/sujie.html,"速界",main,ok
+/clients/,/brands/tiziyun.html,"梯子云",main,ok
+/clients/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/clients/,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 订阅导入与 AI 分流实战",main,ok
+/clients/,/articles/clash-verge-tun-fix.html,"Windows Clash Verge Rev 服务模式与 TUN 断网修复手册",main,ok
+/clients/,/articles/shadowrocket-ai-rules.html,"iOS Shadowrocket 规则分流与 ChatGPT/Claude 锁区实战",main,ok
+/clients/,/articles/openwrt-nikki-migration.html,"OpenWrt 24.10 安装 Nikki 替代 OpenClash 迁移指南",main,ok
+/clients/,/troubleshooting/subscription.html,"订阅更新失败排查",main,ok
+/clients/,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/clients/ios.html,/clients/,"第三方代理客户端知识库",main,ok
+/clients/ios.html,/articles/shadowrocket-ai-rules.html,"iOS 小火箭规则分流与 AI 锁区实战",main,ok
+/clients/ios.html,/brands/guangsuyun.html,"光速云 Shadowrocket 兼容详评",main,ok
+/clients/ios.html,/tools/,"客户端兼容查询",main,ok
+/clients/linux.html,/clients/,"第三方代理客户端知识库",main,ok
+/clients/linux.html,/clients/openwrt.html,"OpenWrt / 软路由客户端指南",main,ok
+/clients/macos.html,/clients/,"第三方代理客户端知识库",main,ok
+/clients/macos.html,/troubleshooting/dns-tun.html,"DNS 与 TUN 模式排查",main,ok
+/clients/openwrt.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/clients/openwrt.html,/brands/guangsuyun.html,"光速云",main,ok
+/clients/openwrt.html,/clients/,"第三方代理客户端知识库",main,ok
+/clients/openwrt.html,/articles/openwrt-nikki-migration.html,"OpenWrt 24.10 安装 Nikki 替代 OpenClash 指南",main,ok
+/clients/openwrt.html,/troubleshooting/dns-tun.html,"DNS 与 TUN 冲突排查",main,ok
+/clients/windows.html,/brands/guangsuyun.html,"光速云（第一主推）",main,ok
+/clients/windows.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/clients/windows.html,/brands/sujie.html,"速界",main,ok
+/clients/windows.html,/brands/dalaoyun.html,"大佬云",main,ok
+/clients/windows.html,/brands/tiziyun.html,"梯子云",main,ok
+/clients/windows.html,/clients/,"第三方代理客户端知识库",main,ok
+/clients/windows.html,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 实战",main,ok
+/clients/windows.html,/articles/clash-verge-tun-fix.html,"Windows Clash Verge TUN 断网修复手册",main,ok
+/clients/windows.html,/troubleshooting/subscription.html,"订阅失败排查",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/feimaoyun.html,"飞猫云",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/yinxingren.html,"隐形人",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/guangsuyun.html,"光速云",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/guangsuyun.html,"光速云",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/dalaoyun.html,"大佬云",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/sujie.html,"速界",main,ok
+/compare/clash-vs-proprietary-clients.html,/brands/tiziyun.html,"梯子云",main,ok
+/compare/clash-vs-proprietary-clients.html,/compare/,"品牌横向比较中心",main,ok
+/compare/clash-vs-proprietary-clients.html,/tools/,"客户端兼容查询工具",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/brands/guangsuyun.html,"光速云（第一主推）",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/brands/muguangjiasu.html,"暮光加速",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/brands/feimaoyun.html,"飞猫云",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/brands/guangsuyun.html,"光速云",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/brands/muguangjiasu.html,"暮光加速",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/brands/feimaoyun.html,"飞猫云",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/compare/,"机场品牌横向比较中心",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/compare/guangsuyun-vs-xingdaomeng.html,"光速云 vs 星岛梦",main,ok
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,/tools/,"6 合 1 消费决策工具箱",main,ok
+/compare/guangsuyun-vs-xingdaomeng.html,/brands/guangsuyun.html,"光速云",main,ok
+/compare/guangsuyun-vs-xingdaomeng.html,/brands/xingdaomeng.html,"星岛梦",main,ok
+/compare/guangsuyun-vs-xingdaomeng.html,/brands/guangsuyun.html,"光速云",main,ok
+/compare/guangsuyun-vs-xingdaomeng.html,/brands/xingdaomeng.html,"星岛梦",main,ok
+/compare/guangsuyun-vs-xingdaomeng.html,/compare/,"品牌横向比较中心",main,ok
+/compare/guangsuyun-vs-xingdaomeng.html,/recommend/iepl.html,"IEPL 专线与老牌机场指南",main,ok
+/compare/,/brands/guangsuyun.html,"详评",main,ok
+/compare/,/brands/muguangjiasu.html,"详评",main,ok
+/compare/,/brands/feimaoyun.html,"详评",main,ok
+/compare/,/brands/weifengwangluo.html,"详评",main,ok
+/compare/,/brands/xingdaomeng.html,"详评",main,ok
+/compare/,/brands/yinxingren.html,"详评",main,ok
+/compare/,/brands/u1s1.html,"详评",main,ok
+/compare/,/brands/weituyun.html,"详评",main,ok
+/compare/,/brands/xiaoming-cloud.html,"详评",main,ok
+/compare/,/brands/ermaoyun.html,"详评",main,ok
+/compare/,/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,"光速云 vs 暮光加速 vs 飞猫云：20–25 元主力档全维度横向对比",main,ok
+/compare/,/compare/guangsuyun-vs-xingdaomeng.html,"光速云 vs 星岛梦：两家 2020 年运营资料老牌 IEPL 专线机场深度对比",main,ok
+/compare/,/compare/clash-vs-proprietary-clients.html,"第三方订阅机场 vs 专属客户端机场（光速云/小明 vs 隐形人/飞猫云）选型对比",main,ok
+/compare/,/articles/annual-99-vs-xiaoming-365.html,"光速云轻量版（¥99/年）vs 小明 Cloud 365天总量档同口径深度对比",main,ok
+/compare/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/compare/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/compare/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/compare/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/compare/,/brands/kuaili.html,"快狸",main,ok
+/compare/,/brands/guangsuyun.html,"光速云",main,ok
+/compare/,/brands/feimaoyun.html,"飞猫云",main,ok
+/compare/,/brands/guangsuyun.html,"光速云",main,ok
+/compare/,/lab/methodology.html,"测试方法与数据治理规范",main,ok
+/compare/,/brands/,"全部 33 家机场品牌数据库",main,ok
+/,/start/,"入门指南",main,ok
+/,/clients/,"客户端",main,ok
+/,/network/,"网络百科",main,ok
+/,/recommend/,"机场推荐",main,ok
+/,/brands/,"品牌库",main,ok
+/,/pricing/,"价格数据",main,ok
+/,/articles/,"实战教程与长尾文章",main,ok
+/,/compare/,"品牌横向比较中心",main,ok
+/,/scenarios/,"使用场景方案",main,ok
+/,/lab/,"网络实验室 Observatory",main,ok
+/,/tools/,"消费决策工具箱",main,ok
+/,/troubleshooting/,"故障诊断中心",main,ok
+/,/security/,"风险与安全边界",main,ok
+/,/sitemap/,"HTML 网站地图",main,ok
+/,/about/,"关于与披露政策",main,ok
+/,/start/,"开始学习",main,ok
+/,/recommend/,"查看机场推荐",main,ok
+/,/start/,"网络基础",main,ok
+/,/start/vpn-vs-airport.html,"VPN",main,ok
+/,/brands/,"机场订阅",main,ok
+/,/clients/,"客户端",main,ok
+/,/network/lines.html,"节点与线路",main,ok
+/,/network/protocols.html,"网络协议",main,ok
+/,/scenarios/,"AI与流媒体",main,ok
+/,/pricing/,"套餐选择",main,ok
+/,/troubleshooting/,"故障诊断",main,ok
+/,/brands/,"进入专题 →",main,ok
+/,/start/what-is-magicnet.html,"魔法上网是什么意思？与科学上网的关系",main,ok
+/,/start/vpn-vs-airport.html,"VPN、机场、代理与加速器的核心区别",main,ok
+/,/start/nodes-subscriptions-clients.html,"节点、订阅链接与客户端如何协同工作",main,ok
+/,/start/buying-basics.html,"零基础选服务：免费与付费、自研与第三方客户端",main,ok
+/,/clients/,"六大操作系统代理客户端选型指南",main,ok
+/,/pricing/,"机场套餐怎么看：月付、年付、不限时流量避坑",main,ok
+/,/scenarios/,"AI 办公与流媒体场景网络环境配置要点",main,ok
+/,/troubleshooting/,"高频连接异常、订阅更新失败与 TUN 故障排查",main,ok
+/,/network/lines.html,"线路百科：IEPL、IPLC、BGP 中转与原生 IP",main,ok
+/,/network/protocols.html,"协议百科：VLESS、VMess、Trojan、Shadowsocks 与 Hysteria 2",main,ok
+/,/lab/,"网络实验室：如何客观解读测速图与性能指标",main,ok
+/,/security/,"风险与安全：隐私边界、长期订阅风险与替代方案",main,ok
+/,/tools/,"打开消费决策工具箱 →",main,ok
+/,/tools/,"决策工具按预算与流量匹配输入月预算与预估流量，计算实付成本与月均折算价。立即进入 →",main,ok
+/,/recommend/clash.html,"客户端偏好Clash 第三方订阅兼容筛选明确支持 Clash Verge Rev / Shadowrocket 的机场品",main,ok
+/,/pricing/onetime.html,"备用网络不限时一次性流量包低频或备用网络按需扣费，比较总量单价与运营条件。立即进入 →",main,ok
+/,/scenarios/,"场景方案AI 办公与流媒体环境围绕 ChatGPT、Claude、Gemini、Netflix 分析节点与 IP 条件。",main,ok
+/,/brands/guangsuyun.html,"查看光速云完整评测",main,ok
+/,/pricing/,"对比全部品牌套餐",main,ok
+/,/pricing/,"进入完整价格数据库 →",main,ok
+/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/,/brands/weituyun.html,"唯兔云",main,ok
+/,/brands/kuaili.html,"快狸",main,ok
+/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/,/brands/muguangjiasu.html,"暮光加速",main,ok
+/,/brands/u1s1.html,"U1S1",main,ok
+/,/brands/ermaoyun.html,"二猫云",main,ok
+/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/,/brands/weituyun.html,"唯兔云",main,ok
+/,/brands/feimaoyun.html,"飞猫云",main,ok
+/,/brands/lingmaowangluo.html,"灵猫网络",main,ok
+/,/brands/ermaoyun.html,"二猫云",main,ok
+/,/brands/xingdaomeng.html,"星岛梦",main,ok
+/,/brands/ermaoyun.html,"二猫云",main,ok
+/,/brands/xingdaomeng.html,"星岛梦",main,ok
+/,/brands/weituyun.html,"唯兔云",main,ok
+/,/brands/firefly.html,"Firefly",main,ok
+/,/brands/yifanyun.html,"一翻云",main,ok
+/,/brands/quanqiuyun.html,"全球云",main,ok
+/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/,/clients/,"浏览完整客户端库 →",main,ok
+/,/clients/windows.html,"Clash Verge Rev活跃维护内核：Mihomo (Clash Meta) · 开源免费基于 Tauri 与 M",main,ok
+/,/clients/windows.html,"v2rayN活跃维护内核：Xray / sing-box / Mihomo 多核心 · 开源免费经典开源多核心代理客户端",main,ok
+/,/clients/windows.html,"FlClash活跃维护内核：Mihomo (Clash Meta) · 开源免费基于 Flutter 与 Mihomo ",main,ok
+/,/clients/windows.html,"Clash Nyanpasu活跃维护内核：Mihomo / Clash RS 多内核 · 开源免费支持多内核切换与链式配",main,ok
+/,/clients/windows.html,"Clash Mi活跃维护内核：Mihomo (Clash Meta) · 免费 / App Store 发行基于 Mih",main,ok
+/,/clients/windows.html,"Hiddify活跃维护内核：sing-box · 开源免费基于 sing-box 内核的全平台开源客户端，支持自动识别多",main,ok
+/,/brands/,"浏览全部 33 家品牌 →",main,ok
+/,/brands/guangsuyun.html,"查看档案评测",main,ok
+/,/brands/muguangjiasu.html,"查看档案评测",main,ok
+/,/brands/feimaoyun.html,"查看档案评测",main,ok
+/,/brands/weifengwangluo.html,"查看档案评测",main,ok
+/,/brands/dalaoyun.html,"查看档案评测",main,ok
+/,/brands/xingdaomeng.html,"查看档案评测",main,ok
+/,/brands/sujie.html,"查看档案评测",main,ok
+/,/brands/yinxingren.html,"查看档案评测",main,ok
+/,/brands/u1s1.html,"查看档案评测",main,ok
+/,/brands/weituyun.html,"查看档案评测",main,ok
+/,/brands/xiaoming-cloud.html,"查看档案评测",main,ok
+/,/brands/ermaoyun.html,"查看档案评测",main,ok
+/,/brands/kuaili.html,"查看档案评测",main,ok
+/,/lab/,"进入完整网络实验室 →",main,ok
+/,/brands/guangsuyun.html,"查看原始截图与完整档案 →",main,ok
+/,/network/,"进入网络技术百科 →",main,ok
+/,/network/lines.html,"线路百科IEPL、IPLC、BGP 中转、直连线路与原生 IP 机制解析。阅读专题 →",main,ok
+/,/network/protocols.html,"协议百科VLESS、VMess、Trojan、Shadowsocks 与 Hysteria 2 对比。阅读专题 →",main,ok
+/,/network/nodes.html,"节点知识香港、台湾、日本、新加坡、美国节点延迟与路由规律。阅读专题 →",main,ok
+/,/network/performance.html,"网络性能RTT 延迟、带宽吞吐、抖动、丢包与流量倍率定义。阅读专题 →",main,ok
+/,/network/basics.html,"网络基础DNS 解析、系统代理、TUN 虚拟网卡与分流路由原理。阅读专题 →",main,ok
+/,/network/glossary.html,"术语字典可检索的网络技术实体词典，贯通协议、客户端与排错。阅读专题 →",main,ok
+/,/scenarios/ai-office.html,"AI 办公网络ChatGPT / Claude / Gemini 节点与风控环境指南",main,ok
+/,/scenarios/streaming.html,"流媒体解锁Netflix / YouTube / Disney+ / TikTok 地区与带宽要点",main,ok
+/,/scenarios/remote-work.html,"远程办公与多设备多终端同时在线、软路由透明代理与稳定性配置",main,ok
+/,/scenarios/budget-backup.html,"低预算与备用网络学生轻度使用、年付轻量包与不限时流量包选择",main,ok
+/,/troubleshooting/connection.html,"网络连接不上 / 节点全部超时查看检查步骤 →",main,ok
+/,/troubleshooting/subscription.html,"订阅链接更新失败与格式兼容排查查看检查步骤 →",main,ok
+/,/troubleshooting/dns-tun.html,"DNS 异常、系统代理与 TUN 模式冲突查看检查步骤 →",main,ok
+/,/security/,"机场跑路风险、免费 VPN 隐患与隐私边界查看检查步骤 →",main,ok
+/,/start/,"入门指南与学习路线",main,ok
+/,/clients/,"六大平台客户端百科",main,ok
+/,/network/,"网络线路与协议百科",main,ok
+/,/troubleshooting/,"故障诊断手册",main,ok
+/,/security/,"风险与隐私边界",main,ok
+/,/recommend/,"机场综合推荐专题",main,ok
+/,/brands/,"全部 33 家品牌数据库",main,ok
+/,/brands/guangsuyun.html,"光速云核心专题",main,ok
+/,/pricing/,"套餐价格与历史库",main,ok
+/,/lab/,"网络实验室观测台",main,ok
+/,/tools/,"消费决策工具箱",main,ok
+/,/about/,"关于魔法上网",main,ok
+/,/about/editorial-policy.html,"编辑与数据核实政策",main,ok
+/,/about/affiliate-disclosure.html,"商业推广披露说明",main,ok
+/,/about/privacy.html,"隐私声明",main,ok
+/,/sitemap/,"HTML 网站地图",main,ok
+/lab/,/brands/guangsuyun.html,"查看原始截图与完整档案 →",main,ok
+/lab/,/brands/guangsuyun.html,"进入档案",main,ok
+/lab/,/brands/feimaoyun.html,"进入档案",main,ok
+/lab/,/brands/weifengwangluo.html,"进入档案",main,ok
+/lab/,/brands/xingdaomeng.html,"进入档案",main,ok
+/lab/,/brands/sujie.html,"进入档案",main,ok
+/lab/,/brands/u1s1.html,"进入档案",main,ok
+/lab/,/brands/weituyun.html,"进入档案",main,ok
+/lab/,/brands/ermaoyun.html,"进入档案",main,ok
+/lab/,/brands/kuaili.html,"进入档案",main,ok
+/lab/,/brands/wuyoulianjie.html,"进入档案",main,ok
+/lab/,/brands/yuzhouyun.html,"进入档案",main,ok
+/lab/,/brands/lingmaowangluo.html,"进入档案",main,ok
+/lab/,/brands/jilianyun.html,"进入档案",main,ok
+/lab/,/brands/guangnianti.html,"进入档案",main,ok
+/lab/,/brands/yifanyun.html,"进入档案",main,ok
+/lab/,/brands/sogoyun.html,"进入档案",main,ok
+/lab/,/brands/kexinyun.html,"进入档案",main,ok
+/lab/,/brands/quanqiuyun.html,"进入档案",main,ok
+/lab/,/lab/methodology.html,"测试方法与数据治理规范",main,ok
+/lab/,/network/performance.html,"网络性能指标科普",main,ok
+/lab/methodology.html,/lab/,"网络实验室 Observatory",main,ok
+/lab/methodology.html,/about/editorial-policy.html,"编辑与数据核实政策",main,ok
+/network/basics.html,/network/,"网络技术百科",main,ok
+/network/basics.html,/troubleshooting/dns-tun.html,"DNS 与 TUN 故障排查指南",main,ok
+/network/glossary.html,/network/lines.html,"线路百科",main,ok
+/network/glossary.html,/network/lines.html,"线路百科",main,ok
+/network/glossary.html,/network/protocols.html,"协议百科",main,ok
+/network/glossary.html,/clients/,"客户端库",main,ok
+/network/glossary.html,/network/performance.html,"网络性能",main,ok
+/network/glossary.html,/pricing/onetime.html,"不限时排行",main,ok
+/network/glossary.html,/tools/,"套餐计算器",main,ok
+/network/glossary.html,/pricing/annual.html,"年付排行",main,ok
+/network/glossary.html,/troubleshooting/dns-tun.html,"DNS 与 TUN 排查",main,ok
+/network/glossary.html,/network/basics.html,"网络基础",main,ok
+/network/glossary.html,/start/nodes-subscriptions-clients.html,"节点与订阅协同",main,ok
+/network/glossary.html,/network/,"网络技术百科",main,ok
+/network/glossary.html,/brands/,"33 家品牌数据库",main,ok
+/network/,/brands/guangsuyun.html,"光速云品牌档案",main,ok
+/network/,/network/lines.html,"线路百科（IEPL / IPLC / BGP / 原生 IP 与广播 IP 详解）",main,ok
+/network/,/articles/hysteria2-udp-qos-fix.html,"UDP QoS 排查指南",main,ok
+/network/,/network/protocols.html,"协议百科（完整协议机制与内核匹配）",main,ok
+/network/,/network/nodes.html,"节点地区规律与策略组配置",main,ok
+/network/,/network/performance.html,"网络性能与本地自测方法",main,ok
+/network/,/lab/,"进入网络实验室 Observatory",main,ok
+/network/,/network/basics.html,"DNS、系统代理与 TUN 原理",main,ok
+/network/,/network/glossary.html,"网络技术实体术语字典",main,ok
+/network/,/troubleshooting/dns-tun.html,"DNS 与 TUN 冲突排查",main,ok
+/network/lines.html,/network/,"网络技术百科",main,ok
+/network/lines.html,/recommend/iepl.html,"专线与老牌机场选型指南",main,ok
+/network/lines.html,/network/protocols.html,"网络协议百科（VLESS / Trojan / Shadowsocks / Hysteria 2）",main,ok
+/network/nodes.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/network/nodes.html,/clients/ios.html,"Shadowrocket",main,ok
+/network/nodes.html,/network/,"网络技术百科",main,ok
+/network/nodes.html,/scenarios/ai-office.html,"AI 办公网络指南",main,ok
+/network/nodes.html,/lab/,"网络实验室",main,ok
+/network/performance.html,/lab/methodology.html,"测试方法与数据治理规范",main,ok
+/network/performance.html,/network/,"网络技术百科",main,ok
+/network/protocols.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/network/protocols.html,/clients/windows.html,"FlClash",main,ok
+/network/protocols.html,/clients/android.html,"v2rayNG",main,ok
+/network/protocols.html,/network/,"网络技术百科",main,ok
+/network/protocols.html,/articles/hysteria2-udp-qos-fix.html,"校园网与移动宽带 Hysteria 2 掉速修复",main,ok
+/network/protocols.html,/clients/,"六大平台客户端库",main,ok
+/pricing/annual.html,/brands/xiaoming-cloud.html,"查看",main,ok
+/pricing/annual.html,/brands/xiaoming-cloud.html,"查看",main,ok
+/pricing/annual.html,/brands/wuyoulianjie.html,"查看",main,ok
+/pricing/annual.html,/brands/weituyun.html,"查看",main,ok
+/pricing/annual.html,/brands/feimaoyun.html,"查看",main,ok
+/pricing/annual.html,/brands/lingmaowangluo.html,"查看",main,ok
+/pricing/annual.html,/brands/ermaoyun.html,"查看",main,ok
+/pricing/annual.html,/brands/,"品牌库",main,ok
+/pricing/annual.html,/brands/,"品牌库",main,ok
+/pricing/annual.html,/brands/guangsuyun.html,"查看",main,ok
+/pricing/annual.html,/brands/quanqiuyun.html,"查看",main,ok
+/pricing/annual.html,/brands/muguangjiasu.html,"查看",main,ok
+/pricing/annual.html,/brands/yinxingren.html,"查看",main,ok
+/pricing/annual.html,/brands/kuaili.html,"查看",main,ok
+/pricing/annual.html,/brands/weifengwangluo.html,"查看",main,ok
+/pricing/annual.html,/pricing/,"机场套餐价格数据库",main,ok
+/pricing/annual.html,/articles/annual-99-vs-xiaoming-365.html,"光速云轻量版（¥99/年）vs 小明 Cloud 365天总量档",main,ok
+/pricing/annual.html,/tools/,"套餐成本计算器",main,ok
+/pricing/annual.html,/security/,"风险与安全指南",main,ok
+/pricing/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/pricing/,/brands/weituyun.html,"唯兔云",main,ok
+/pricing/,/brands/kuaili.html,"快狸",main,ok
+/pricing/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/pricing/,/brands/muguangjiasu.html,"暮光加速",main,ok
+/pricing/,/brands/u1s1.html,"U1S1",main,ok
+/pricing/,/brands/ermaoyun.html,"二猫云",main,ok
+/pricing/,/brands/yifanyun.html,"一翻云",main,ok
+/pricing/,/brands/quanqiuyun.html,"全球云",main,ok
+/pricing/,/brands/yinxingren.html,"隐形人",main,ok
+/pricing/,/brands/shanyue.html,"闪跃",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云 主推",main,ok
+/pricing/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/pricing/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/pricing/,/brands/weituyun.html,"唯兔云",main,ok
+/pricing/,/brands/feimaoyun.html,"飞猫云",main,ok
+/pricing/,/brands/lingmaowangluo.html,"灵猫网络",main,ok
+/pricing/,/brands/ermaoyun.html,"二猫云",main,ok
+/pricing/,/brands/xingdaomeng.html,"星岛梦",main,ok
+/pricing/,/brands/u1s1.html,"U1S1",main,ok
+/pricing/,/brands/firefly.html,"Firefly",main,ok
+/pricing/,/brands/shanyue.html,"闪跃",main,ok
+/pricing/,/brands/yifanyun.html,"一翻云",main,ok
+/pricing/,/brands/sogoyun.html,"SOGO云",main,ok
+/pricing/,/brands/ermaoyun.html,"二猫云",main,ok
+/pricing/,/brands/xingdaomeng.html,"星岛梦",main,ok
+/pricing/,/brands/weituyun.html,"唯兔云",main,ok
+/pricing/,/brands/firefly.html,"Firefly",main,ok
+/pricing/,/brands/yifanyun.html,"一翻云",main,ok
+/pricing/,/brands/quanqiuyun.html,"全球云",main,ok
+/pricing/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/pricing/,/brands/sogoyun.html,"SOGO云",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云 主推",main,ok
+/pricing/,/brands/weifengwangluo.html,"微风网络",main,ok
+/pricing/,/brands/muguangjiasu.html,"暮光加速",main,ok
+/pricing/,/brands/yinxingren.html,"隐形人",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云·轻量版",main,ok
+/pricing/,/brands/feimaoyun.html,"飞猫云·学生版",main,ok
+/pricing/,/brands/ermaoyun.html,"二猫云·年付小包",main,ok
+/pricing/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/pricing/,/articles/annual-99-vs-xiaoming-365.html,"光速云 ¥99/年 vs 小明 Cloud 365天总量档",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云·致敬斯诺克147永久套餐",main,ok
+/pricing/,/tools/,"不限时时长估算器",main,ok
+/pricing/,/articles/onetime-247gb-cost-analysis.html,"247GB 一次性不限时包划算吗？",main,ok
+/pricing/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/pricing/,/brands/wuyoulianjie.html,"无忧链接 MINI",main,ok
+/pricing/,/brands/feimaoyun.html,"飞猫云学生版",main,ok
+/pricing/,/brands/ermaoyun.html,"二猫云年付小包",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云轻量版（主推）",main,ok
+/pricing/,/brands/kuaili.html,"快狸",main,ok
+/pricing/,/brands/weituyun.html,"唯兔云普通版",main,ok
+/pricing/,/pricing/monthly.html,"暮光加速 / U1S1 / 二猫云 / 一翻云",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云极速版（主推）",main,ok
+/pricing/,/brands/weifengwangluo.html,"微风网络乘风",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云流光版",main,ok
+/pricing/,/brands/yifanyun.html,"一翻云舒享版",main,ok
+/pricing/,/brands/weifengwangluo.html,"微风网络破风",main,ok
+/pricing/,/brands/weituyun.html,"唯兔云专业版",main,ok
+/pricing/,/brands/yifanyun.html,"一翻云极致版",main,ok
+/pricing/,/brands/guangsuyun.html,"光速云无界版",main,ok
+/pricing/,/brands/muguangjiasu.html,"暮光加速至尊版",main,ok
+/pricing/,/brands/,"全部 33 家品牌数据库",main,ok
+/pricing/,/pricing/monthly.html,"月付套餐完整指南与低风险试错清单",main,ok
+/pricing/,/pricing/annual.html,"年付套餐完整指南（每月重置 vs 全年总量对照）",main,ok
+/pricing/,/pricing/onetime.html,"一次性不限时流量包指南与时长估算",main,ok
+/pricing/,/tools/,"6 合 1 互动工具：套餐成本计算器 &amp; 不限时时长估算器 &amp; 需求匹配器",main,ok
+/pricing/monthly.html,/brands/xiaoming-cloud.html,"查看",main,ok
+/pricing/monthly.html,/brands/weituyun.html,"查看",main,ok
+/pricing/monthly.html,/brands/kuaili.html,"查看",main,ok
+/pricing/monthly.html,/brands/wuyoulianjie.html,"查看",main,ok
+/pricing/monthly.html,/brands/muguangjiasu.html,"查看",main,ok
+/pricing/monthly.html,/brands/u1s1.html,"查看",main,ok
+/pricing/monthly.html,/brands/ermaoyun.html,"查看",main,ok
+/pricing/monthly.html,/brands/yifanyun.html,"查看",main,ok
+/pricing/monthly.html,/brands/quanqiuyun.html,"查看",main,ok
+/pricing/monthly.html,/brands/yinxingren.html,"查看",main,ok
+/pricing/monthly.html,/brands/shanyue.html,"查看",main,ok
+/pricing/monthly.html,/brands/guangsuyun.html,"查看",main,ok
+/pricing/monthly.html,/brands/,"品牌库",main,ok
+/pricing/monthly.html,/brands/weifengwangluo.html,"查看",main,ok
+/pricing/monthly.html,/brands/guangsuyun.html,"光速云流光版",main,ok
+/pricing/monthly.html,/brands/yifanyun.html,"一翻云舒享版",main,ok
+/pricing/monthly.html,/brands/muguangjiasu.html,"暮光加速标准版",main,ok
+/pricing/monthly.html,/brands/u1s1.html,"U1S1",main,ok
+/pricing/monthly.html,/brands/yifanyun.html,"一翻云尊享版",main,ok
+/pricing/monthly.html,/brands/weifengwangluo.html,"微风网络破风",main,ok
+/pricing/monthly.html,/brands/weituyun.html,"唯兔云专业版",main,ok
+/pricing/monthly.html,/brands/guangsuyun.html,"光速云量子版",main,ok
+/pricing/monthly.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/pricing/monthly.html,/brands/yifanyun.html,"一翻云极致版",main,ok
+/pricing/monthly.html,/brands/weituyun.html,"唯兔云至尊版",main,ok
+/pricing/monthly.html,/brands/weifengwangluo.html,"微风网络御风",main,ok
+/pricing/monthly.html,/brands/guangsuyun.html,"光速云无界版",main,ok
+/pricing/monthly.html,/pricing/,"三大周期价格总榜",main,ok
+/pricing/monthly.html,/tools/,"需求匹配器",main,ok
+/pricing/onetime.html,/brands/guangsuyun.html,"查看",main,ok
+/pricing/onetime.html,/brands/xingdaomeng.html,"查看",main,ok
+/pricing/onetime.html,/brands/weifengwangluo.html,"查看",main,ok
+/pricing/onetime.html,/brands/feimaoyun.html,"查看",main,ok
+/pricing/onetime.html,/brands/weituyun.html,"查看",main,ok
+/pricing/onetime.html,/brands/weifengwangluo.html,"查看",main,ok
+/pricing/onetime.html,/brands/,"品牌库",main,ok
+/pricing/onetime.html,/brands/ermaoyun.html,"查看",main,ok
+/pricing/onetime.html,/brands/,"品牌库",main,ok
+/pricing/onetime.html,/brands/wuyoulianjie.html,"查看",main,ok
+/pricing/onetime.html,/brands/muguangjiasu.html,"查看",main,ok
+/pricing/onetime.html,/tools/,"不限时时长估算器",main,ok
+/pricing/onetime.html,/pricing/,"机场套餐价格数据库",main,ok
+/pricing/onetime.html,/articles/onetime-247gb-cost-analysis.html,"247GB 一次性不限时流量包划算吗？不同月用量测算",main,ok
+/pricing/onetime.html,/scenarios/budget-backup.html,"低预算与备用网络方案",main,ok
+/recommend/budget.html,/brands/wuyoulianjie.html,"档案",main,ok
+/recommend/budget.html,/brands/weituyun.html,"档案",main,ok
+/recommend/budget.html,/brands/feimaoyun.html,"档案",main,ok
+/recommend/budget.html,/brands/lingmaowangluo.html,"档案",main,ok
+/recommend/budget.html,/brands/ermaoyun.html,"档案",main,ok
+/recommend/budget.html,/brands/,"品牌库",main,ok
+/recommend/budget.html,/brands/guangsuyun.html,"档案",main,ok
+/recommend/budget.html,/brands/muguangjiasu.html,"档案",main,ok
+/recommend/budget.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/recommend/budget.html,/brands/kuaili.html,"快狸",main,ok
+/recommend/budget.html,/brands/weituyun.html,"唯兔云",main,ok
+/recommend/budget.html,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/recommend/budget.html,/brands/dalaoyun.html,"大佬云",main,ok
+/recommend/budget.html,/brands/shandianshu.html,"闪电鼠",main,ok
+/recommend/budget.html,/brands/yunjiexian.html,"云界线",main,ok
+/recommend/budget.html,/brands/liulianyun.html,"榴莲云",main,ok
+/recommend/budget.html,/brands/huanqiuti.html,"环球梯",main,ok
+/recommend/budget.html,/tools/,"套餐成本计算器",main,ok
+/recommend/budget.html,/pricing/onetime.html,"不限时套餐专题",main,ok
+/recommend/budget.html,/recommend/,"2026 机场推荐综合指南",main,ok
+/recommend/budget.html,/pricing/monthly.html,"月付套餐排行",main,ok
+/recommend/budget.html,/pricing/annual.html,"年付套餐排行",main,ok
+/recommend/budget.html,/pricing/onetime.html,"一次性不限时排行",main,ok
+/recommend/budget.html,/scenarios/budget-backup.html,"学生轻度、低预算与备用网络方案",main,ok
+/recommend/clash.html,/brands/guangsuyun.html,"光速云（第一主推）",main,ok
+/recommend/clash.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/recommend/clash.html,/brands/dalaoyun.html,"大佬云",main,ok
+/recommend/clash.html,/brands/sujie.html,"速界",main,ok
+/recommend/clash.html,/brands/jilianyun.html,"极连云",main,ok
+/recommend/clash.html,/brands/guangnianti.html,"光年梯",main,ok
+/recommend/clash.html,/brands/kexinyun.html,"可信云",main,ok
+/recommend/clash.html,/brands/tiziyun.html,"梯子云",main,ok
+/recommend/clash.html,/brands/guangsuyun.html,"查看详评",main,ok
+/recommend/clash.html,/brands/xiaoming-cloud.html,"查看详评",main,ok
+/recommend/clash.html,/brands/dalaoyun.html,"查看详评",main,ok
+/recommend/clash.html,/brands/sujie.html,"查看详评",main,ok
+/recommend/clash.html,/brands/jilianyun.html,"极连云",main,ok
+/recommend/clash.html,/brands/guangnianti.html,"光年梯",main,ok
+/recommend/clash.html,/brands/tiziyun.html,"查看详评",main,ok
+/recommend/clash.html,/brands/yinxingren.html,"隐形人",main,ok
+/recommend/clash.html,/brands/lingmaowangluo.html,"灵猫网络",main,ok
+/recommend/clash.html,/brands/sogoyun.html,"SOGO云",main,ok
+/recommend/clash.html,/brands/shanyue.html,"闪跃",main,ok
+/recommend/clash.html,/brands/quanqiuyun.html,"全球云",main,ok
+/recommend/clash.html,/brands/firefly.html,"Firefly",main,ok
+/recommend/clash.html,/brands/feimaoyun.html,"飞猫云",main,ok
+/recommend/clash.html,/brands/kuaili.html,"快狸",main,ok
+/recommend/clash.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/recommend/clash.html,/clients/windows.html,"FlClash",main,ok
+/recommend/clash.html,/clients/android.html,"FlClash",main,ok
+/recommend/clash.html,/clients/ios.html,"Shadowrocket",main,ok
+/recommend/clash.html,/clients/ios.html,"Stash",main,ok
+/recommend/clash.html,/clients/openwrt.html,"OpenClash",main,ok
+/recommend/clash.html,/clients/openwrt.html,"Nikki",main,ok
+/recommend/clash.html,/recommend/,"2026 机场推荐综合指南",main,ok
+/recommend/clash.html,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 订阅导入与 AI 分流实战",main,ok
+/recommend/clash.html,/compare/clash-vs-proprietary-clients.html,"第三方订阅机场 vs 专属客户端机场选型对比",main,ok
+/recommend/clash.html,/tools/,"客户端兼容性查询工具",main,ok
+/recommend/clash.html,/troubleshooting/subscription.html,"订阅报错排查指南",main,ok
+/recommend/iepl.html,/brands/guangsuyun.html,"光速云（2020年·第一主推）",main,ok
+/recommend/iepl.html,/brands/xingdaomeng.html,"星岛梦（2020年）",main,ok
+/recommend/iepl.html,/brands/muguangjiasu.html,"暮光加速",main,ok
+/recommend/iepl.html,/brands/weifengwangluo.html,"微风网络",main,ok
+/recommend/iepl.html,/brands/weituyun.html,"唯兔云",main,ok
+/recommend/iepl.html,/brands/ermaoyun.html,"二猫云",main,ok
+/recommend/iepl.html,/brands/guangsuyun.html,"详评",main,ok
+/recommend/iepl.html,/brands/xingdaomeng.html,"详评",main,ok
+/recommend/iepl.html,/brands/muguangjiasu.html,"详评",main,ok
+/recommend/iepl.html,/brands/weifengwangluo.html,"详评",main,ok
+/recommend/iepl.html,/brands/weituyun.html,"详评",main,ok
+/recommend/iepl.html,/brands/ermaoyun.html,"详评",main,ok
+/recommend/iepl.html,/brands/yifanyun.html,"详评",main,ok
+/recommend/iepl.html,/lab/,"网络实验室原始测速证据",main,ok
+/recommend/iepl.html,/recommend/,"2026 机场推荐综合指南",main,ok
+/recommend/iepl.html,/network/lines.html,"线路百科（IEPL / IPLC / BGP / 原生 IP）",main,ok
+/recommend/iepl.html,/tools/,"多品牌横向对比工具",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云",main,ok
+/recommend/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/recommend/,/brands/muguangjiasu.html,"暮光加速",main,ok
+/recommend/,/brands/feimaoyun.html,"飞猫云",main,ok
+/recommend/,/brands/weifengwangluo.html,"微风网络",main,ok
+/recommend/,/brands/guangsuyun.html,"查看光速云完整评测",main,ok
+/recommend/,/pricing/,"对比全部品牌套餐",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云",main,ok
+/recommend/,/brands/dalaoyun.html,"大佬云",main,ok
+/recommend/,/brands/sujie.html,"速界",main,ok
+/recommend/,/brands/tiziyun.html,"梯子云",main,ok
+/recommend/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/recommend/,/brands/yinxingren.html,"隐形人",main,ok
+/recommend/,/brands/lingmaowangluo.html,"灵猫网络",main,ok
+/recommend/,/brands/sogoyun.html,"SOGO云",main,ok
+/recommend/,/brands/shanyue.html,"闪跃",main,ok
+/recommend/,/brands/quanqiuyun.html,"全球云",main,ok
+/recommend/,/brands/firefly.html,"Firefly",main,ok
+/recommend/,/brands/feimaoyun.html,"飞猫云",main,ok
+/recommend/,/pricing/,"三大周期套餐价格数据库",main,ok
+/recommend/,/network/lines.html,"线路百科",main,ok
+/recommend/,/lab/,"网络实验室",main,ok
+/recommend/,/pricing/,"三大周期价格排行榜",main,ok
+/recommend/,/tools/,"6 合 1 客观需求匹配器",main,ok
+/recommend/,/brands/guangsuyun.html,"旗舰详评",main,ok
+/recommend/,/brands/muguangjiasu.html,"深度评测",main,ok
+/recommend/,/brands/feimaoyun.html,"深度评测",main,ok
+/recommend/,/brands/weifengwangluo.html,"深度评测",main,ok
+/recommend/,/brands/dalaoyun.html,"品牌档案",main,ok
+/recommend/,/brands/xingdaomeng.html,"深度评测",main,ok
+/recommend/,/brands/sujie.html,"品牌档案",main,ok
+/recommend/,/brands/yinxingren.html,"品牌档案",main,ok
+/recommend/,/brands/u1s1.html,"品牌档案",main,ok
+/recommend/,/brands/weituyun.html,"品牌档案",main,ok
+/recommend/,/brands/xiaoming-cloud.html,"品牌档案",main,ok
+/recommend/,/brands/ermaoyun.html,"品牌档案",main,ok
+/recommend/,/brands/kuaili.html,"品牌档案",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云（第一主推）",main,ok
+/recommend/,/brands/xingdaomeng.html,"星岛梦",main,ok
+/recommend/,/compare/guangsuyun-vs-xingdaomeng.html,"光速云 vs 星岛梦深度对比",main,ok
+/recommend/,/brands/muguangjiasu.html,"暮光加速",main,ok
+/recommend/,/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,"三强横评",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云",main,ok
+/recommend/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/recommend/,/brands/sujie.html,"速界",main,ok
+/recommend/,/brands/dalaoyun.html,"大佬云",main,ok
+/recommend/,/brands/tiziyun.html,"梯子云",main,ok
+/recommend/,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/recommend/,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 实战教程",main,ok
+/recommend/,/articles/openwrt-nikki-migration.html,"OpenWrt 24.10 迁移 Nikki 指南",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云",main,ok
+/recommend/,/brands/sujie.html,"速界",main,ok
+/recommend/,/brands/weifengwangluo.html,"微风网络",main,ok
+/recommend/,/scenarios/ai-office.html,"AI 办公网络指南",main,ok
+/recommend/,/articles/claude-anti-ban-node-guide.html,"Claude 封号与风控规避实战",main,ok
+/recommend/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/recommend/,/brands/weituyun.html,"唯兔云限量年付",main,ok
+/recommend/,/brands/feimaoyun.html,"飞猫云学生版",main,ok
+/recommend/,/brands/ermaoyun.html,"二猫云年付小包",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云轻量版",main,ok
+/recommend/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/recommend/,/articles/annual-99-vs-xiaoming-365.html,"光速云 ¥99 vs 小明 365天",main,ok
+/recommend/,/recommend/budget.html,"低预算与高性价比机场选型指南",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云致敬斯诺克147",main,ok
+/recommend/,/brands/ermaoyun.html,"二猫云不限时",main,ok
+/recommend/,/pricing/onetime.html,"星岛梦 / 唯兔云 / 一翻云 100GB 档",main,ok
+/recommend/,/articles/onetime-247gb-cost-analysis.html,"247GB 一次性包划算吗？不同月用量真实测算",main,ok
+/recommend/,/brands/yifanyun.html,"一翻云极致版",main,ok
+/recommend/,/brands/guangsuyun.html,"光速云量子版 / 无界版",main,ok
+/recommend/,/brands/weifengwangluo.html,"微风网络破风 / 御风",main,ok
+/recommend/,/brands/muguangjiasu.html,"暮光加速旗舰 / 至尊版",main,ok
+/recommend/,/scenarios/streaming.html,"流媒体网络指南",main,ok
+/recommend/,/lab/,"网络实验室 Observatory",main,ok
+/recommend/,/brands/yuzhouyun.html,"宇宙云",main,ok
+/recommend/,/brands/lingdongyun.html,"灵动云",main,ok
+/recommend/,/brands/langwang.html,"浪网",main,ok
+/recommend/,/brands/bianyuanjiedian.html,"边缘节点",main,ok
+/recommend/,/security/free-vpn-risks.html,"免费 VPN 真实风险分析",main,ok
+/recommend/,/clients/,"客户端知识库",main,ok
+/recommend/,/pricing/,"三大周期价格排行榜",main,ok
+/recommend/,/tools/,"需求匹配器",main,ok
+/recommend/,/security/,"风险与安全指南",main,ok
+/recommend/,/tools/,"6 合 1 消费决策工具箱",main,ok
+/recommend/,/compare/,"机场品牌横向比较中心",main,ok
+/recommend/,/recommend/clash.html,"Clash / Shadowrocket 兼容机场专题",main,ok
+/recommend/,/recommend/budget.html,"低预算与高性价比机场选型指南",main,ok
+/recommend/,/recommend/iepl.html,"IEPL / IPLC 专线与老牌机场选型指南",main,ok
+/recommend/,/brands/,"全部 33 家品牌数据库",main,ok
+/recommend/,/compare/,"品牌横向比较中心",main,ok
+/recommend/,/pricing/,"三大周期价格排行",main,ok
+/recommend/,/tools/,"消费决策工具箱",main,ok
+/scenarios/ai-office.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/scenarios/ai-office.html,/clients/windows.html,"FlClash",main,ok
+/scenarios/ai-office.html,/clients/ios.html,"Shadowrocket",main,ok
+/scenarios/ai-office.html,/brands/guangsuyun.html,"光速云（第一主推）",main,ok
+/scenarios/ai-office.html,/brands/sujie.html,"速界",main,ok
+/scenarios/ai-office.html,/brands/muguangjiasu.html,"暮光加速",main,ok
+/scenarios/ai-office.html,/brands/weifengwangluo.html,"微风网络",main,ok
+/scenarios/ai-office.html,/brands/xingdaomeng.html,"星岛梦",main,ok
+/scenarios/ai-office.html,/brands/weituyun.html,"唯兔云",main,ok
+/scenarios/ai-office.html,/scenarios/,"使用场景解决方案中心",main,ok
+/scenarios/ai-office.html,/articles/claude-anti-ban-node-guide.html,"Claude 频繁封号与风控怎么规避？固定单区与隔离实战",main,ok
+/scenarios/ai-office.html,/articles/shadowrocket-ai-rules.html,"iOS Shadowrocket 规则分流与 AI 锁区指南",main,ok
+/scenarios/ai-office.html,/lab/,"网络实验室 Service Availability Matrix",main,ok
+/scenarios/ai-office.html,/network/nodes.html,"节点地区规律百科",main,ok
+/scenarios/budget-backup.html,/brands/guangsuyun.html,"光速云轻量版（¥99/年·69GB/月）",main,ok
+/scenarios/budget-backup.html,/brands/feimaoyun.html,"飞猫云学生版（¥84/年·50GB/月）",main,ok
+/scenarios/budget-backup.html,/brands/ermaoyun.html,"二猫云年付小包（¥89/年·60GB/月）",main,ok
+/scenarios/budget-backup.html,/brands/guangsuyun.html,"光速云致敬斯诺克147（¥147/247GB总量）",main,ok
+/scenarios/budget-backup.html,/brands/ermaoyun.html,"二猫云不限时（¥99/100GB总量）",main,ok
+/scenarios/budget-backup.html,/brands/xiaoming-cloud.html,"小明 Cloud（¥5/600GB）",main,ok
+/scenarios/budget-backup.html,/brands/kuaili.html,"快狸（¥15/50GB）",main,ok
+/scenarios/budget-backup.html,/security/free-vpn-risks.html,"免费 VPN 真实风险分析",main,ok
+/scenarios/budget-backup.html,/tools/,"不限时时长估算器 &amp; 套餐成本计算器",main,ok
+/scenarios/budget-backup.html,/recommend/budget.html,"低预算选型指南",main,ok
+/scenarios/budget-backup.html,/pricing/annual.html,"年付套餐排行",main,ok
+/scenarios/budget-backup.html,/pricing/onetime.html,"一次性套餐排行",main,ok
+/scenarios/budget-backup.html,/scenarios/,"使用场景解决方案中心",main,ok
+/scenarios/,/scenarios/ai-office.html,"AI 办公专题",main,ok
+/scenarios/,/scenarios/streaming.html,"流媒体专题",main,ok
+/scenarios/,/scenarios/remote-work.html,"远程办公专题",main,ok
+/scenarios/,/scenarios/budget-backup.html,"低预算与备用",main,ok
+/scenarios/,/articles/claude-anti-ban-node-guide.html,"Claude 频繁封号与风控规避实战",main,ok
+/scenarios/,/lab/,"网络实验室 Service Availability Matrix",main,ok
+/scenarios/,/clients/windows.html,"Clash Verge Rev",main,ok
+/scenarios/,/clients/ios.html,"Shadowrocket",main,ok
+/scenarios/,/clients/openwrt.html,"OpenClash",main,ok
+/scenarios/,/articles/openwrt-nikki-migration.html,"Nikki",main,ok
+/scenarios/,/brands/guangsuyun.html,"光速云定制版 ¥680/月",main,ok
+/scenarios/,/brands/muguangjiasu.html,"暮光加速独享定制 ¥600/月",main,ok
+/scenarios/,/brands/guangsuyun.html,"光速云极速版 ¥25/168GB 或轻量版 ¥99/年",main,ok
+/scenarios/,/brands/guangsuyun.html,"光速云致敬斯诺克147 ¥147/247GB 总量",main,ok
+/scenarios/,/brands/ermaoyun.html,"二猫云 ¥99/100GB",main,ok
+/scenarios/,/tools/,"6 合 1 消费决策工具箱",main,ok
+/scenarios/,/pricing/,"三大周期套餐价格排行榜",main,ok
+/scenarios/,/clients/,"客户端知识库",main,ok
+/scenarios/,/troubleshooting/,"故障诊断中心",main,ok
+/scenarios/remote-work.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/scenarios/remote-work.html,/clients/macos.html,"FlClash",main,ok
+/scenarios/remote-work.html,/clients/ios.html,"Shadowrocket",main,ok
+/scenarios/remote-work.html,/clients/ios.html,"Stash",main,ok
+/scenarios/remote-work.html,/clients/android.html,"FlClash",main,ok
+/scenarios/remote-work.html,/clients/android.html,"v2rayNG",main,ok
+/scenarios/remote-work.html,/clients/openwrt.html,"OpenClash",main,ok
+/scenarios/remote-work.html,/clients/openwrt.html,"PassWall2",main,ok
+/scenarios/remote-work.html,/clients/openwrt.html,"Nikki",main,ok
+/scenarios/remote-work.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok
+/scenarios/remote-work.html,/brands/guangsuyun.html,"光速云定制版 ¥680/月·500GB",main,ok
+/scenarios/remote-work.html,/brands/muguangjiasu.html,"暮光加速独享定制 ¥600/月·500GB",main,ok
+/scenarios/remote-work.html,/brands/guangsuyun.html,"光速云（第一主推，双支持）",main,ok
+/scenarios/remote-work.html,/brands/xingdaomeng.html,"星岛梦",main,ok
+/scenarios/remote-work.html,/brands/u1s1.html,"U1S1",main,ok
+/scenarios/remote-work.html,/brands/weituyun.html,"唯兔云",main,ok
+/scenarios/remote-work.html,/brands/ermaoyun.html,"二猫云",main,ok
+/scenarios/remote-work.html,/scenarios/,"使用场景解决方案中心",main,ok
+/scenarios/remote-work.html,/troubleshooting/dns-tun.html,"DNS 与 TUN 模式排查",main,ok
+/scenarios/streaming.html,/pricing/monthly.html,"月付大流量套餐指南",main,ok
+/scenarios/streaming.html,/clients/openwrt.html,"OpenClash 或 Nikki",main,ok
+/scenarios/streaming.html,/lab/,"网络实验室可用性矩阵",main,ok
+/scenarios/streaming.html,/scenarios/,"使用场景解决方案中心",main,ok
+/security/free-vpn-risks.html,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/security/free-vpn-risks.html,/brands/wuyoulianjie.html,"无忧链接 MINI",main,ok
+/security/free-vpn-risks.html,/brands/feimaoyun.html,"飞猫云学生版",main,ok
+/security/free-vpn-risks.html,/brands/ermaoyun.html,"二猫云年付小包",main,ok
+/security/free-vpn-risks.html,/brands/guangsuyun.html,"光速云轻量版（主推）",main,ok
+/security/free-vpn-risks.html,/security/,"风险与安全指南",main,ok
+/security/free-vpn-risks.html,/recommend/budget.html,"低预算与高性价比机场选型指南",main,ok
+/security/,/clients/,"客户端库",main,ok
+/security/,/security/free-vpn-risks.html,"免费 VPN 与免费机场真实风险分析",main,ok
+/security/,/brands/,"全部 33 家机场品牌数据库",main,ok
+/security/,/recommend/,"2026 机场推荐综合指南",main,ok
+/security/,/pricing/onetime.html,"一次性不限时流量套餐排行",main,ok
+/security/,/tools/,"不限时时长估算器",main,ok
+/security/,/brands/guangsuyun.html,"光速云致敬斯诺克147：¥147/247GB 总量",main,ok
+/security/,/about/editorial-policy.html,"编辑政策",main,ok
+/security/,/about/affiliate-disclosure.html,"商业推广披露",main,ok
+/sitemap/,/start/,"入门指南与三阶段学习路线",main,ok
+/sitemap/,/start/what-is-magicnet.html,"魔法上网是什么意思？与科学上网的关系",main,ok
+/sitemap/,/start/vpn-vs-airport.html,"VPN、机场、代理与加速器的核心区别",main,ok
+/sitemap/,/start/nodes-subscriptions-clients.html,"节点、订阅链接与客户端如何协同工作",main,ok
+/sitemap/,/start/buying-basics.html,"零基础选购与消费入门",main,ok
+/sitemap/,/clients/,"第三方代理客户端知识库总览",main,ok
+/sitemap/,/clients/windows.html,"Windows 电脑客户端指南",main,ok
+/sitemap/,/clients/android.html,"Android 安卓客户端指南",main,ok
+/sitemap/,/clients/ios.html,"iPhone / iPad (iOS) 客户端指南",main,ok
+/sitemap/,/clients/macos.html,"macOS 苹果电脑客户端指南",main,ok
+/sitemap/,/clients/linux.html,"Linux 客户端指南",main,ok
+/sitemap/,/clients/openwrt.html,"OpenWrt / 软路由客户端指南",main,ok
+/sitemap/,/network/,"网络技术百科总览",main,ok
+/sitemap/,/network/lines.html,"线路百科（IEPL / IPLC / BGP / 原生 IP）",main,ok
+/sitemap/,/network/protocols.html,"协议百科（VLESS / VMess / Trojan / SS / Hysteria 2）",main,ok
+/sitemap/,/network/nodes.html,"节点知识（港 / 台 / 日 / 新 / 美地区规律）",main,ok
+/sitemap/,/network/performance.html,"网络性能与测速方法",main,ok
+/sitemap/,/network/basics.html,"网络基础（DNS / 系统代理 / TUN / 分流）",main,ok
+/sitemap/,/network/glossary.html,"网络技术术语字典",main,ok
+/sitemap/,/recommend/,"2026 机场推荐综合指南",main,ok
+/sitemap/,/recommend/clash.html,"Clash / Shadowrocket 兼容机场专题",main,ok
+/sitemap/,/recommend/budget.html,"低预算与高性价比机场选型指南",main,ok
+/sitemap/,/recommend/iepl.html,"IEPL / IPLC 专线与老牌机场选型指南",main,ok
+/sitemap/,/pricing/,"机场套餐价格数据库（三大周期排行）",main,ok
+/sitemap/,/pricing/monthly.html,"月付套餐排行榜",main,ok
+/sitemap/,/pricing/annual.html,"年付套餐排行榜",main,ok
+/sitemap/,/pricing/onetime.html,"一次性不限时流量套餐排行榜",main,ok
+/sitemap/,/brands/,"品牌数据库总览与筛选",main,ok
+/sitemap/,/brands/guangsuyun.html,"01 光速云（第一主推）",main,ok
+/sitemap/,/brands/muguangjiasu.html,"02 暮光加速",main,ok
+/sitemap/,/brands/feimaoyun.html,"03 飞猫云",main,ok
+/sitemap/,/brands/weifengwangluo.html,"04 微风网络",main,ok
+/sitemap/,/brands/dalaoyun.html,"05 大佬云",main,ok
+/sitemap/,/brands/xingdaomeng.html,"06 星岛梦",main,ok
+/sitemap/,/brands/sujie.html,"07 速界",main,ok
+/sitemap/,/brands/yinxingren.html,"08 隐形人",main,ok
+/sitemap/,/brands/u1s1.html,"09 U1S1",main,ok
+/sitemap/,/brands/weituyun.html,"10 唯兔云",main,ok
+/sitemap/,/brands/xiaoming-cloud.html,"11 小明 Cloud",main,ok
+/sitemap/,/brands/ermaoyun.html,"12 二猫云",main,ok
+/sitemap/,/brands/kuaili.html,"13 快狸",main,ok
+/sitemap/,/brands/wuyoulianjie.html,"14 无忧链接",main,ok
+/sitemap/,/brands/firefly.html,"15 Firefly",main,ok
+/sitemap/,/brands/lingmaowangluo.html,"17 灵猫网络",main,ok
+/sitemap/,/brands/jilianyun.html,"18 极连云",main,ok
+/sitemap/,/brands/guangnianti.html,"19 光年梯",main,ok
+/sitemap/,/brands/yifanyun.html,"20 一翻云",main,ok
+/sitemap/,/brands/sogoyun.html,"21 SOGO云",main,ok
+/sitemap/,/brands/kexinyun.html,"22 可信云",main,ok
+/sitemap/,/brands/shanyue.html,"23 闪跃",main,ok
+/sitemap/,/brands/quanqiuyun.html,"24 全球云",main,ok
+/sitemap/,/brands/shandianshu.html,"25 闪电鼠",main,ok
+/sitemap/,/brands/yunjiexian.html,"26 云界线",main,ok
+/sitemap/,/brands/liulianyun.html,"27 榴莲云",main,ok
+/sitemap/,/brands/shenxingjiasu.html,"28 神行加速",main,ok
+/sitemap/,/brands/huanqiuti.html,"29 环球梯",main,ok
+/sitemap/,/brands/tiziyun.html,"30 梯子云",main,ok
+/sitemap/,/brands/yuzhouyun.html,"16 宇宙云",main,ok
+/sitemap/,/brands/lingdongyun.html,"31 灵动云",main,ok
+/sitemap/,/brands/langwang.html,"32 浪网",main,ok
+/sitemap/,/brands/bianyuanjiedian.html,"33 边缘节点",main,ok
+/sitemap/,/articles/,"三级长尾实战教程中心",main,ok
+/sitemap/,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 实战",main,ok
+/sitemap/,/articles/annual-99-vs-xiaoming-365.html,"光速云 ¥99 vs 小明 365天",main,ok
+/sitemap/,/articles/onetime-247gb-cost-analysis.html,"247GB 不限时成本测算",main,ok
+/sitemap/,/articles/claude-anti-ban-node-guide.html,"Claude 防风控实战",main,ok
+/sitemap/,/articles/clash-verge-tun-fix.html,"Windows TUN 断网修复",main,ok
+/sitemap/,/articles/openwrt-nikki-migration.html,"OpenWrt 迁移 Nikki",main,ok
+/sitemap/,/articles/shadowrocket-ai-rules.html,"小火箭 AI 锁区实战",main,ok
+/sitemap/,/articles/hysteria2-udp-qos-fix.html,"Hysteria 2 UDP 掉速修复",main,ok
+/sitemap/,/compare/,"品牌横向比较中心",main,ok
+/sitemap/,/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,"光速云 vs 暮光加速 vs 飞猫云",main,ok
+/sitemap/,/compare/guangsuyun-vs-xingdaomeng.html,"光速云 vs 星岛梦",main,ok
+/sitemap/,/compare/clash-vs-proprietary-clients.html,"第三方订阅 vs 专属客户端",main,ok
+/sitemap/,/scenarios/,"使用场景解决方案总览",main,ok
+/sitemap/,/scenarios/ai-office.html,"AI 办公",main,ok
+/sitemap/,/scenarios/streaming.html,"流媒体",main,ok
+/sitemap/,/scenarios/remote-work.html,"远程办公",main,ok
+/sitemap/,/scenarios/budget-backup.html,"低预算与备用",main,ok
+/sitemap/,/lab/,"网络实验室（Observatory）",main,ok
+/sitemap/,/lab/methodology.html,"测试方法与数据治理规范",main,ok
+/sitemap/,/tools/,"消费决策工具箱",main,ok
+/sitemap/,/troubleshooting/,"故障诊断中心",main,ok
+/sitemap/,/troubleshooting/connection.html,"连接超时",main,ok
+/sitemap/,/troubleshooting/subscription.html,"订阅失败",main,ok
+/sitemap/,/troubleshooting/dns-tun.html,"DNS 与 TUN",main,ok
+/sitemap/,/security/,"风险与安全指南",main,ok
+/sitemap/,/security/free-vpn-risks.html,"免费 VPN 风险分析",main,ok
+/sitemap/,/about/,"关于我们",main,ok
+/sitemap/,/about/editorial-policy.html,"编辑政策",main,ok
+/sitemap/,/about/affiliate-disclosure.html,"商业推广披露",main,ok
+/sitemap/,/about/privacy.html,"隐私声明",main,ok
+/start/buying-basics.html,/pricing/monthly.html,"月付套餐排行",main,ok
+/start/buying-basics.html,/pricing/annual.html,"年付套餐排行",main,ok
+/start/buying-basics.html,/pricing/onetime.html,"不限时套餐排行",main,ok
+/start/buying-basics.html,/tools/,"客户端兼容查询",main,ok
+/start/buying-basics.html,/start/,"魔法上网入门指南",main,ok
+/start/buying-basics.html,/recommend/,"2026 机场推荐综合指南",main,ok
+/start/buying-basics.html,/tools/,"消费决策工具箱",main,ok
+/start/,/start/what-is-magicnet.html,"魔法上网是什么意思？与科学上网的关系",main,ok
+/start/,/start/vpn-vs-airport.html,"VPN、机场、代理与加速器的核心区别",main,ok
+/start/,/start/nodes-subscriptions-clients.html,"节点、订阅链接与客户端如何协同工作",main,ok
+/start/,/start/buying-basics.html,"零基础选服务：免费与付费、自研与第三方客户端",main,ok
+/start/,/clients/,"六大操作系统代理客户端选型指南",main,ok
+/start/,/pricing/,"机场套餐怎么看：月付、年付、不限时流量避坑",main,ok
+/start/,/scenarios/,"AI 办公与流媒体场景网络环境配置要点",main,ok
+/start/,/troubleshooting/,"高频连接异常、订阅更新失败与 TUN 故障排查",main,ok
+/start/,/network/lines.html,"线路百科：IEPL、IPLC、BGP 中转与原生 IP",main,ok
+/start/,/network/protocols.html,"协议百科：VLESS、VMess、Trojan、Shadowsocks 与 Hysteria 2",main,ok
+/start/,/lab/,"网络实验室：如何客观解读测速图与性能指标",main,ok
+/start/,/security/,"风险与安全：隐私边界、长期订阅风险与替代方案",main,ok
+/start/,/start/what-is-magicnet.html,"魔法上网是什么意思？与科学上网的关系",main,ok
+/start/,/start/vpn-vs-airport.html,"VPN、机场、代理与加速器的核心区别",main,ok
+/start/,/clients/windows.html,"Clash Verge Rev",main,ok
+/start/,/clients/windows.html,"FlClash",main,ok
+/start/,/clients/macos.html,"Clash Verge Rev 或 FlClash",main,ok
+/start/,/clients/android.html,"FlClash 或 v2rayNG",main,ok
+/start/,/clients/ios.html,"Shadowrocket（小火箭）",main,ok
+/start/,/brands/guangsuyun.html,"光速云",main,ok
+/start/,/start/nodes-subscriptions-clients.html,"节点、订阅链接与客户端协同指南",main,ok
+/start/,/articles/guangsuyun-clash-verge-guide.html,"光速云 Clash Verge Rev 实操教程",main,ok
+/start/,/tools/,"客户端兼容查询工具",main,ok
+/start/,/security/free-vpn-risks.html,"免费 VPN 风险分析",main,ok
+/start/,/troubleshooting/dns-tun.html,"DNS 与系统代理恢复指南",main,ok
+/start/,/troubleshooting/subscription.html,"订阅更新失败排查手册",main,ok
+/start/,/security/,"风险与安全指南",main,ok
+/start/,/clients/,"六大操作系统客户端知识库",main,ok
+/start/,/network/,"网络技术百科",main,ok
+/start/,/recommend/,"2026 机场推荐综合指南",main,ok
+/start/,/pricing/,"三大周期套餐价格排行",main,ok
+/start/,/tools/,"消费决策工具箱",main,ok
+/start/nodes-subscriptions-clients.html,/network/nodes.html,"节点地区规律",main,ok
+/start/nodes-subscriptions-clients.html,/clients/,"六大操作系统客户端库",main,ok
+/start/nodes-subscriptions-clients.html,/troubleshooting/subscription.html,"订阅失败排查",main,ok
+/start/nodes-subscriptions-clients.html,/start/,"魔法上网入门指南",main,ok
+/start/nodes-subscriptions-clients.html,/start/buying-basics.html,"零基础选购与消费避坑入门",main,ok
+/start/vpn-vs-airport.html,/recommend/,"2026 机场推荐综合指南",main,ok
+/start/vpn-vs-airport.html,/brands/guangsuyun.html,"光速云定制版",main,ok
+/start/vpn-vs-airport.html,/start/,"魔法上网入门指南",main,ok
+/start/vpn-vs-airport.html,/start/nodes-subscriptions-clients.html,"节点、订阅链接与客户端如何协同工作",main,ok
+/start/what-is-magicnet.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/start/what-is-magicnet.html,/clients/ios.html,"Shadowrocket",main,ok
+/start/what-is-magicnet.html,/network/nodes.html,"节点地区规律",main,ok
+/start/what-is-magicnet.html,/start/nodes-subscriptions-clients.html,"节点与订阅协同",main,ok
+/start/what-is-magicnet.html,/network/performance.html,"网络性能指标",main,ok
+/start/what-is-magicnet.html,/pricing/,"套餐价格指南",main,ok
+/start/what-is-magicnet.html,/network/basics.html,"DNS 与分流基础",main,ok
+/start/what-is-magicnet.html,/network/lines.html,"线路与原生 IP",main,ok
+/start/what-is-magicnet.html,/start/,"魔法上网入门指南",main,ok
+/start/what-is-magicnet.html,/start/vpn-vs-airport.html,"VPN、机场、代理与加速器的核心区别",main,ok
+/tools/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/tools/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/tools/,/brands/xiaoming-cloud.html,"小明 Cloud",main,ok
+/tools/,/brands/wuyoulianjie.html,"无忧链接",main,ok
+/tools/,/brands/kuaili.html,"快狸",main,ok
+/tools/,/brands/guangsuyun.html,"光速云",main,ok
+/tools/,/brands/feimaoyun.html,"飞猫云",main,ok
+/tools/,/brands/guangsuyun.html,"光速云",main,ok
+/tools/,/brands/,"全部 33 家品牌数据库",main,ok
+/tools/,/pricing/,"三大周期套餐价格排行榜",main,ok
+/tools/,/start/,"入门指南学习路线",main,ok
+/tools/,/network/,"网络技术百科",main,ok
+/troubleshooting/connection.html,/troubleshooting/,"故障诊断中心",main,ok
+/troubleshooting/connection.html,/tools/,"故障诊断决策树",main,ok
+/troubleshooting/dns-tun.html,/troubleshooting/,"故障诊断中心",main,ok
+/troubleshooting/dns-tun.html,/network/basics.html,"DNS、系统代理与 TUN 基础",main,ok
+/troubleshooting/,/troubleshooting/connection.html,"连接超时手册",main,ok
+/troubleshooting/,/tools/,"兼容查询",main,ok
+/troubleshooting/,/troubleshooting/subscription.html,"订阅失败手册",main,ok
+/troubleshooting/,/troubleshooting/dns-tun.html,"DNS/TUN 手册",main,ok
+/troubleshooting/,/troubleshooting/dns-tun.html,"DNS/TUN 手册",main,ok
+/troubleshooting/,/scenarios/ai-office.html,"AI 办公专题",main,ok
+/troubleshooting/,/network/performance.html,"网络性能科普",main,ok
+/troubleshooting/,/tools/,"交互式故障诊断决策树",main,ok
+/troubleshooting/,/security/,"风险识别与替代方案指南",main,ok
+/troubleshooting/,/clients/,"六大操作系统客户端库",main,ok
+/troubleshooting/subscription.html,/clients/windows.html,"Clash Verge Rev",main,ok
+/troubleshooting/subscription.html,/clients/windows.html,"FlClash",main,ok
+/troubleshooting/subscription.html,/clients/android.html,"v2rayNG",main,ok
+/troubleshooting/subscription.html,/tools/,"客户端兼容查询工具",main,ok
+/troubleshooting/subscription.html,/troubleshooting/,"故障诊断中心",main,ok
+/troubleshooting/subscription.html,/recommend/clash.html,"Clash 兼容机场专题",main,ok

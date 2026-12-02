@@ -1,0 +1,515 @@
+{
+  "generatedAt": "2026-12-01",
+  "counts": {
+    "brands": 33,
+    "featuredBrands": 13,
+    "historicalBrands": 4
+  },
+  "brandEntities": [
+    {
+      "id": "brand-guangsuyun",
+      "name": "光速云",
+      "slug": "guangsuyun",
+      "rank": 1,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线",
+        "IPLC专线",
+        "内网专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/guangsuyun.html"
+    },
+    {
+      "id": "brand-muguangjiasu",
+      "name": "暮光加速",
+      "slug": "muguangjiasu",
+      "rank": 2,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "BGP优化"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/muguangjiasu.html"
+    },
+    {
+      "id": "brand-feimaoyun",
+      "name": "飞猫云",
+      "slug": "feimaoyun",
+      "rank": 3,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "待核实"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/feimaoyun.html"
+    },
+    {
+      "id": "brand-weifengwangluo",
+      "name": "微风网络",
+      "slug": "weifengwangluo",
+      "rank": 4,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/weifengwangluo.html"
+    },
+    {
+      "id": "brand-dalaoyun",
+      "name": "大佬云",
+      "slug": "dalaoyun",
+      "rank": 5,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/dalaoyun.html"
+    },
+    {
+      "id": "brand-xingdaomeng",
+      "name": "星岛梦",
+      "slug": "xingdaomeng",
+      "rank": 6,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/xingdaomeng.html"
+    },
+    {
+      "id": "brand-sujie",
+      "name": "速界",
+      "slug": "sujie",
+      "rank": 7,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/sujie.html"
+    },
+    {
+      "id": "brand-yinxingren",
+      "name": "隐形人",
+      "slug": "yinxingren",
+      "rank": 8,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IPLC专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/yinxingren.html"
+    },
+    {
+      "id": "brand-u1s1",
+      "name": "U1S1",
+      "slug": "u1s1",
+      "rank": 9,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IPLC专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/u1s1.html"
+    },
+    {
+      "id": "brand-weituyun",
+      "name": "唯兔云",
+      "slug": "weituyun",
+      "rank": 10,
+      "status": "user-verified",
+      "protocols": [
+        "Trojan"
+      ],
+      "lineTypes": [
+        "IPLC专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/weituyun.html"
+    },
+    {
+      "id": "brand-xiaoming-cloud",
+      "name": "小明 Cloud",
+      "slug": "xiaoming-cloud",
+      "rank": 11,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "内网专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/xiaoming-cloud.html"
+    },
+    {
+      "id": "brand-ermaoyun",
+      "name": "二猫云",
+      "slug": "ermaoyun",
+      "rank": 12,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/ermaoyun.html"
+    },
+    {
+      "id": "brand-kuaili",
+      "name": "快狸",
+      "slug": "kuaili",
+      "rank": 13,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "内网专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/kuaili.html"
+    },
+    {
+      "id": "brand-wuyoulianjie",
+      "name": "无忧链接",
+      "slug": "wuyoulianjie",
+      "rank": 14,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "待核实"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/wuyoulianjie.html"
+    },
+    {
+      "id": "brand-firefly",
+      "name": "Firefly",
+      "slug": "firefly",
+      "rank": 15,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IPLC专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/firefly.html"
+    },
+    {
+      "id": "brand-yuzhouyun",
+      "name": "宇宙云",
+      "slug": "yuzhouyun",
+      "rank": 16,
+      "status": "historical",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "待核实"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/yuzhouyun.html"
+    },
+    {
+      "id": "brand-lingmaowangluo",
+      "name": "灵猫网络",
+      "slug": "lingmaowangluo",
+      "rank": 17,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "待核实"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/lingmaowangluo.html"
+    },
+    {
+      "id": "brand-jilianyun",
+      "name": "极连云",
+      "slug": "jilianyun",
+      "rank": 18,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/jilianyun.html"
+    },
+    {
+      "id": "brand-guangnianti",
+      "name": "光年梯",
+      "slug": "guangnianti",
+      "rank": 19,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/guangnianti.html"
+    },
+    {
+      "id": "brand-yifanyun",
+      "name": "一翻云",
+      "slug": "yifanyun",
+      "rank": 20,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS-Reality",
+        "Hysteria 2",
+        "Shadowsocks"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/yifanyun.html"
+    },
+    {
+      "id": "brand-sogoyun",
+      "name": "SOGO云",
+      "slug": "sogoyun",
+      "rank": 21,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线",
+        "BGP优化"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/sogoyun.html"
+    },
+    {
+      "id": "brand-kexinyun",
+      "name": "可信云",
+      "slug": "kexinyun",
+      "rank": 22,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/kexinyun.html"
+    },
+    {
+      "id": "brand-shanyue",
+      "name": "闪跃",
+      "slug": "shanyue",
+      "rank": 23,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IPLC专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/shanyue.html"
+    },
+    {
+      "id": "brand-quanqiuyun",
+      "name": "全球云",
+      "slug": "quanqiuyun",
+      "rank": 24,
+      "status": "user-verified",
+      "protocols": [
+        "Trojan",
+        "Shadowsocks"
+      ],
+      "lineTypes": [
+        "IEPL专线",
+        "IPLC专线",
+        "BGP优化"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/quanqiuyun.html"
+    },
+    {
+      "id": "brand-shandianshu",
+      "name": "闪电鼠",
+      "slug": "shandianshu",
+      "rank": 25,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/shandianshu.html"
+    },
+    {
+      "id": "brand-yunjiexian",
+      "name": "云界线",
+      "slug": "yunjiexian",
+      "rank": 26,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/yunjiexian.html"
+    },
+    {
+      "id": "brand-liulianyun",
+      "name": "榴莲云",
+      "slug": "liulianyun",
+      "rank": 27,
+      "status": "user-verified",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/liulianyun.html"
+    },
+    {
+      "id": "brand-shenxingjiasu",
+      "name": "神行加速",
+      "slug": "shenxingjiasu",
+      "rank": 28,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/shenxingjiasu.html"
+    },
+    {
+      "id": "brand-huanqiuti",
+      "name": "环球梯",
+      "slug": "huanqiuti",
+      "rank": 29,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/huanqiuti.html"
+    },
+    {
+      "id": "brand-tiziyun",
+      "name": "梯子云",
+      "slug": "tiziyun",
+      "rank": 30,
+      "status": "user-verified",
+      "protocols": [
+        "VLESS"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": true,
+      "url": "/brands/tiziyun.html"
+    },
+    {
+      "id": "brand-lingdongyun",
+      "name": "灵动云",
+      "slug": "lingdongyun",
+      "rank": 31,
+      "status": "historical",
+      "protocols": [
+        "VLESS",
+        "Trojan"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/lingdongyun.html"
+    },
+    {
+      "id": "brand-langwang",
+      "name": "浪网",
+      "slug": "langwang",
+      "rank": 32,
+      "status": "historical",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IEPL专线"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/langwang.html"
+    },
+    {
+      "id": "brand-bianyuanjiedian",
+      "name": "边缘节点",
+      "slug": "bianyuanjiedian",
+      "rank": 33,
+      "status": "historical",
+      "protocols": [
+        "待核实"
+      ],
+      "lineTypes": [
+        "IPLC专线",
+        "高速直连"
+      ],
+      "supportsThirdParty": false,
+      "url": "/brands/bianyuanjiedian.html"
+    }
+  ]
+}

@@ -1,0 +1,5758 @@
+[
+  {
+    "id": "brand-guangsuyun",
+    "rank": 1,
+    "name": "光速云",
+    "slug": "guangsuyun",
+    "badge": "本站第一主推",
+    "isPrimary": true,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#4F46E5",
+    "logo": "/images/brands/guangsuyun.png",
+    "gsyEvidence": [
+      "/images/guangsuyun/gsy-evidence-1.jpg",
+      "/images/guangsuyun/gsy-evidence-2.jpg",
+      "/images/guangsuyun/gsy-evidence-3.jpg",
+      "/images/guangsuyun/gsy-evidence-4.jpg",
+      "/images/guangsuyun/gsy-evidence-5.jpg"
+    ],
+    "sinceYear": 2020,
+    "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+    "altAffiliateUrls": [],
+    "promoCode": "AMM",
+    "promoNote": "新人优惠码 AMM（轻量版与一次性套餐不打折；极速版与定制版半年9折/年付8折/两年75折/三年7折）",
+    "basicSummary": "2020年运营（资料记载）；优惠码 AMM；年付入门99元/年、69GB/月，折合8.25元/月；月付入门25元/168GB。",
+    "entryHint": "年付 ¥99/年（69GB/月）",
+    "features": [
+      "IEPL专线 + 企业级内网专线（双线路架构）",
+      "VLESS 协议；IEPL 线路资料",
+      "自研客户端 + 支持第三方订阅导入（Clash、Shadowrocket）",
+      "节点覆盖：香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2、英国、法国、德国、土耳其、泰国、巴西等",
+      "已记录7档套餐（5档月付、1档年付、1档一次性）。"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线",
+      "IPLC专线",
+      "内网专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "光速云·极速版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 25,
+        "trafficRaw": "168GB",
+        "trafficGB": 168,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25,
+        "isHistorical": false
+      },
+      {
+        "name": "光速云·流光版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 34,
+        "trafficRaw": "268GB",
+        "trafficGB": 268,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 34,
+        "isHistorical": false
+      },
+      {
+        "name": "光速云·量子版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 68,
+        "trafficRaw": "568GB",
+        "trafficGB": 568,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 68,
+        "isHistorical": false
+      },
+      {
+        "name": "光速云·无界版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 138,
+        "trafficRaw": "900GB",
+        "trafficGB": 900,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 138,
+        "isHistorical": false
+      },
+      {
+        "name": "光速云·定制套餐",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 680,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 680,
+        "isHistorical": false
+      },
+      {
+        "name": "光速云·轻量版",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 99,
+        "trafficRaw": "69GB",
+        "trafficGB": 69,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8.25,
+        "isHistorical": false
+      },
+      {
+        "name": "光速云·致敬斯诺克147永久套餐",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 147,
+        "trafficRaw": "247GB",
+        "trafficGB": 247,
+        "trafficPeriod": "一次性（原文：不过期）",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "光速云·极速版",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 25,
+      "trafficRaw": "168GB",
+      "trafficGB": 168,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 25,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "光速云·轻量版",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 99,
+      "trafficRaw": "69GB",
+      "trafficGB": 69,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8.25,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "光速云·致敬斯诺克147永久套餐",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 147,
+      "trafficRaw": "247GB",
+      "trafficGB": 247,
+      "trafficPeriod": "一次性（原文：不过期）",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 529
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 114
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 387
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 135
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/guangsuyun-speedtest.png",
+      "testedAt": "2026-08-11T14:32:56+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 14:32:56 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "光速云是本站第一主推的综合型机场品牌。资料记载自2020年运营，提供自研客户端及 Clash、Shadowrocket 第三方订阅，适合重视客户端灵活性、套餐选择与多地区网络使用的用户。已记录七档套餐，轻量版99元/年、69GB/月，折合8.25元/月；极速版25元/月、168GB；另有147元247GB一次性流量套餐，以及大流量和定制套餐。品牌资料列有 IEPL、企业级内网专线及部分套餐 IPLC，部分套餐宣称不限设备、1倍流量、单节点最高2.5Gbps。AI 与流媒体覆盖以资料及具体节点为准，ChatGPT、Gemini 视节点而定。适合优先纳入综合机场、Clash兼容、性价比、AI办公及不限时套餐的商业推荐专题；商业主推不等于独立实测第一。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-muguangjiasu",
+    "rank": 2,
+    "name": "暮光加速",
+    "slug": "muguangjiasu",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#7C3AED",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2023,
+    "affiliateUrl": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+    "altAffiliateUrls": [],
+    "promoCode": "muguang5555",
+    "promoNote": "基础数据**：2023年运营 | 20元/月 120GB/月 | 优惠码 `muguang5555`",
+    "basicSummary": "2023年运营 | 20元/月 120GB/月 | 优惠码 `muguang5555`",
+    "entryHint": "年付 ¥109/年（70GB/月）",
+    "features": [
+      "BGP 智能调度，专线级出口，主打稳定低延迟",
+      "覆盖 Windows、macOS、iOS、Android、Linux 全平台",
+      "支持多设备同时在线，套餐 120GB–1500GB 流量可选",
+      "官方宣称提供 7×24 小时真人客服"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "BGP优化"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [
+      {
+        "name": "【暮光·基础版】",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 20,
+        "trafficRaw": "120GB",
+        "trafficGB": 120,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 20,
+        "isHistorical": false
+      },
+      {
+        "name": "【暮光·标准版】",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 40,
+        "trafficRaw": "240GB",
+        "trafficGB": 240,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 40,
+        "isHistorical": false
+      },
+      {
+        "name": "【暮光·旗舰版】",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 100,
+        "trafficRaw": "700GB",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 100,
+        "isHistorical": false
+      },
+      {
+        "name": "【暮光·至尊版】",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 180,
+        "trafficRaw": "1500GB",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 180,
+        "isHistorical": false
+      },
+      {
+        "name": "独享私人定制节点",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 600,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 600,
+        "isHistorical": false
+      },
+      {
+        "name": "【暮光·年付轻量版】",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 109,
+        "trafficRaw": "70GB",
+        "trafficGB": 70,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 9.08,
+        "isHistorical": false
+      },
+      {
+        "name": "【暮光·不限时轻量包】",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 219,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "【暮光·不限时标准包】",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 529,
+        "trafficRaw": "400GB",
+        "trafficGB": 400,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "【暮光·不限时大容量包】",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 959,
+        "trafficRaw": "800GB",
+        "trafficGB": 800,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "【暮光·基础版】",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 20,
+      "trafficRaw": "120GB",
+      "trafficGB": 120,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 20,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "【暮光·年付轻量版】",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 109,
+      "trafficRaw": "70GB",
+      "trafficGB": 70,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 9.08,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "【暮光·不限时轻量包】",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 219,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 26,
+        "downloadMbps": 509
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 419
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 150
+      },
+      {
+        "region": "美国",
+        "latencyMs": 160,
+        "downloadMbps": 19
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "暮光加速以跨平台、多设备及 BGP 智能调度为资料定位。年付轻量版109元/年、70GB/月，折合约9.08元/月；月付20元/120GB起，并有多档一次性流量与定制套餐。适合关注付费周期、设备覆盖及日常办公的用户。优惠码资料为 muguang5555。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-feimaoyun",
+    "rank": 3,
+    "name": "飞猫云",
+    "slug": "feimaoyun",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#0891B2",
+    "logo": "/images/brands/feimaoyun.png",
+    "gsyEvidence": [],
+    "sinceYear": 2023,
+    "affiliateUrl": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+    "altAffiliateUrls": [],
+    "promoCode": "flycat888",
+    "promoNote": "基础数据**：2023年运营 | 年付约7元/月 50GB/月 | 优惠码 `flycat888`",
+    "basicSummary": "2023年运营 | 年付约7元/月 50GB/月 | 优惠码 `flycat888`",
+    "entryHint": "年付 ¥84/年（50GB/月）",
+    "features": [
+      "主打轻快连接、简单配置和灵活节点切换",
+      "专属客户端下载登录即用，不用配订阅",
+      "不用自己挑客户端、导订阅，新手容易快速上手",
+      "节点覆盖亚太、欧美等热门地区"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "待核实"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "飞猫·星耀版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 25,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25,
+        "isHistorical": false
+      },
+      {
+        "name": "飞猫·星环版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 45,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 45,
+        "isHistorical": false
+      },
+      {
+        "name": "飞猫·银河版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 85,
+        "trafficRaw": "600GB",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 85,
+        "isHistorical": false
+      },
+      {
+        "name": "飞猫·宇宙版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 150,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 150,
+        "isHistorical": false
+      },
+      {
+        "name": "飞猫·定制套餐",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 550,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 550,
+        "isHistorical": false
+      },
+      {
+        "name": "飞猫·学生版",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 84,
+        "trafficRaw": "50GB",
+        "trafficGB": 50,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 7,
+        "isHistorical": false
+      },
+      {
+        "name": "飞猫·不限时套餐",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 680,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "飞猫·星耀版",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 25,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 25,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "飞猫·学生版",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 84,
+      "trafficRaw": "50GB",
+      "trafficGB": 50,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 7,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "飞猫·不限时套餐",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 680,
+      "trafficRaw": "1000GB",
+      "trafficGB": 1000,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 21,
+        "downloadMbps": 526
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 116
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45,
+        "downloadMbps": 413
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54,
+        "downloadMbps": 138
+      },
+      {
+        "region": "美国",
+        "latencyMs": 178,
+        "downloadMbps": 14
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/feimaoyun-speedtest.png",
+      "testedAt": "2026-08-11T08:52:30+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 08:52:30 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "飞猫云主打专属客户端下载登录的便捷体验。学生版84元/年、50GB/月，折合7元/月；月付星耀版25元/150GB，并有大流量与一次性套餐。适合不希望自行配置订阅的新手及轻度用户。资料未明确当前第三方订阅政策，不自动归入 Clash 已确认兼容榜。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-weifengwangluo",
+    "rank": 4,
+    "name": "微风网络",
+    "slug": "weifengwangluo",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#0D9488",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2023,
+    "affiliateUrl": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+    "altAffiliateUrls": [],
+    "promoCode": null,
+    "promoNote": "基础数据**：2023年运营（资料记载）；详细表年付137元/100GB每月，折合约11.42元/月；优惠码 flat888。旧摘要7元/月、50GB作为历史记录保留。",
+    "basicSummary": "2023年运营（资料记载）；详细表年付137元/100GB每月，折合约11.42元/月；优惠码 flat888。旧摘要7元/月、50GB作为历史记录保留。",
+    "entryHint": "年付 ¥137/年（100GB/月）",
+    "features": [
+      "IEPL 专线 + VLESS 协议，定位入门级高性价比机场",
+      "覆盖香港、新加坡、日本、美国等多地原生 IP 节点",
+      "可解锁 Netflix、Disney+ 等主流流媒体及 ChatGPT、Claude 等 AI 工具",
+      "客服 7×24 小时在线，夜间由 AI 客服值守，适合新手和轻度用户"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [
+      {
+        "name": "乘风 (Riding)",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 27,
+        "trafficRaw": "200GB",
+        "trafficGB": 200,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 27,
+        "isHistorical": false
+      },
+      {
+        "name": "破风 (Breaking)",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 57,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 57,
+        "isHistorical": false
+      },
+      {
+        "name": "御风 (Mastery)",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 127,
+        "trafficRaw": "1200GB",
+        "trafficGB": 1200,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 127,
+        "isHistorical": false
+      },
+      {
+        "name": "清风 (Breeze)",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 137,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 11.42,
+        "isHistorical": false
+      },
+      {
+        "name": "信风·不限时",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 200,
+        "trafficRaw": "270GB",
+        "trafficGB": 270,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "长风·不限时",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 370,
+        "trafficRaw": "570GB",
+        "trafficGB": 570,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "乘风 (Riding)",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 27,
+      "trafficRaw": "200GB",
+      "trafficGB": 200,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 27,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "清风 (Breeze)",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 137,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 11.42,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "信风·不限时",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 200,
+      "trafficRaw": "270GB",
+      "trafficGB": 270,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 546
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 115
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 384
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54,
+        "downloadMbps": 131
+      },
+      {
+        "region": "美国",
+        "latencyMs": 167,
+        "downloadMbps": 17
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/weifengwangluo-speedtest.png",
+      "testedAt": "2026-08-11",
+      "protocolDisplayed": "待复核",
+      "toolFamily": "原始截图证据",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "本站保留的原始测速截图，仅代表单次测试结果，不代表长期稳定性。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "微风网络以 IEPL、VLESS 及入门到重度流量选择为资料定位。详细套餐表记录清风137元/年、100GB/月，折合约11.42元/月；乘风27元/月、200GB，并有500GB、1200GB及一次性套餐。旧摘要的7元/月、50GB作为历史记录保留。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-dalaoyun",
+    "rank": 5,
+    "name": "大佬云",
+    "slug": "dalaoyun",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#2563EB",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+    "altAffiliateUrls": [],
+    "promoCode": "dly888",
+    "promoNote": "基础数据**：2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `dly888`",
+    "basicSummary": "2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `dly888`",
+    "entryHint": "年付约5.6元/月 60GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "年付约5.6元/月 60GB",
+      "自研客户端 + 第三方订阅导入",
+      "季付及以上 7 折"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "大佬云的资料定位为低预算年付方案，年付折合约5.6元/月、60GB/月，并记录 IEPL、VLESS、自研客户端及第三方订阅。适合与闪电鼠、云界线、榴莲云和环球梯按实际付款金额及兼容性比较；完整年付总价和性能资料待补。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-xingdaomeng",
+    "rank": 6,
+    "name": "星岛梦",
+    "slug": "xingdaomeng",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#6366F1",
+    "logo": "/images/brands/xingdaomeng.webp",
+    "gsyEvidence": [],
+    "sinceYear": 2020,
+    "affiliateUrl": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+    "altAffiliateUrls": [],
+    "promoCode": "nmw888",
+    "promoNote": "基础数据**：2020年运营 | 年付约8元/月 60GB/月 | 优惠码 `nmw888`",
+    "basicSummary": "2020年运营 | 年付约8元/月 60GB/月 | 优惠码 `nmw888`",
+    "entryHint": "年付 ¥96/年（60GB/月）",
+    "features": [
+      "IEPL 专线，1 倍流量且不限设备使用",
+      "节点覆盖香港、台湾、日本、美国、新加坡及韩国、东南亚等地区",
+      "支持 Netflix、Disney+、YouTube Premium 等主流流媒体",
+      "兼容 ChatGPT、Gemini 等 AI 工具及 TikTok 跨区使用"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [
+      {
+        "name": "星岛梦·超量150G",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 25,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·进阶300G",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 50,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 50,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·闪光500G",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 70,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 70,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·旗舰1T版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 130,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 130,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·定制套餐",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 680,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 680,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·贴心小包",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 96,
+        "trafficRaw": "60GB",
+        "trafficGB": 60,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·永久不限时100",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 100,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·永久不限时300",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 300,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "星岛梦·永久不限时1TB",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 600,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "星岛梦·超量150G",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 25,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 25,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "星岛梦·贴心小包",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 96,
+      "trafficRaw": "60GB",
+      "trafficGB": 60,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "星岛梦·永久不限时100",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 100,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 504
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 103
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 411
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 136
+      },
+      {
+        "region": "美国",
+        "latencyMs": 177,
+        "downloadMbps": 18
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/xingdaomeng-speedtest.png",
+      "testedAt": "2026-08-11T01:48:13+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 01:48:13 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "星岛梦资料记载2020年运营，强调 IEPL、1倍流量及不限设备。贴心小包96元/年、60GB/月，折合8元/月；月付25元/150GB起，另有三档一次性流量及定制套餐。适合关注多设备、流量组合和长期使用成本的用户；实际服务可用性随节点变化。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-sujie",
+    "rank": 7,
+    "name": "速界",
+    "slug": "sujie",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#0284C7",
+    "logo": "/images/brands/sujie.webp",
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+    "altAffiliateUrls": [],
+    "promoCode": "sss1111",
+    "promoNote": "基础数据**：2024年运营 | 25元/月 150GB/月 | 优惠码 `sss1111`",
+    "basicSummary": "2024年运营 | 25元/月 150GB/月 | 优惠码 `sss1111`",
+    "entryHint": "25元/月 150GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "自研客户端 + 第三方订阅导入",
+      "25元/月 150GB",
+      "品牌资料明确强调 ChatGPT、Claude、Gemini 等 AI 使用场景",
+      "品牌资料明确说\"AI 可用性受 IP、地区和平台规则影响，不应承诺永久稳定支持所有 AI 平台\""
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/sujie-speedtest.png",
+      "testedAt": "2026-08-11T15:39:36+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 15:39:36 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "速界资料记载25元/月、150GB，IEPL、VLESS及自研与第三方订阅双支持，并强调 AI 使用场景。适合以客户端及用途为条件进行比较；具体平台可用性因 IP、地区及规则而变化。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-yinxingren",
+    "rank": 8,
+    "name": "隐形人",
+    "slug": "yinxingren",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#475569",
+    "logo": "/images/brands/yinxingren.png",
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+    "altAffiliateUrls": [],
+    "promoCode": "yxr888",
+    "promoNote": "优惠码候选：yxr888、moon80（后者资料称8折，适用范围未标注）。",
+    "basicSummary": "2024年运营（资料记载）；详细表月付24元/144GB；旧摘要100GB/月与详细表不同；见本文末尾复核清单。",
+    "entryHint": "年付 ¥109/年（80GB/月）",
+    "features": [
+      "企业级 IPLC 专线直连，官方称晚高峰零卡顿",
+      "官方标注可解锁 Netflix、HBO Max 等流媒体及 ChatGPT",
+      "全平台一键配置，多设备同时在线",
+      "自带客户端，不提供订阅链接"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IPLC专线"
+    ],
+    "clientPolicy": "专属客户端下载登录即用（不提供第三方订阅链接）",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "隐形人 白银纪元",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 24,
+        "trafficRaw": "144GB",
+        "trafficGB": 144,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 24,
+        "isHistorical": false
+      },
+      {
+        "name": "隐形人 黄金序列",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 48,
+        "trafficRaw": "360GB",
+        "trafficGB": 360,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 48,
+        "isHistorical": false
+      },
+      {
+        "name": "隐形人 铂金至臻",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 105,
+        "trafficRaw": "750GB",
+        "trafficGB": 750,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 105,
+        "isHistorical": false
+      },
+      {
+        "name": "隐形人 钻石穹顶",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 185,
+        "trafficRaw": "1.6TB",
+        "trafficGB": 1600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 185,
+        "isHistorical": false
+      },
+      {
+        "name": "王者定制版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 680,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 680,
+        "isHistorical": false
+      },
+      {
+        "name": "星耀风暴 365天不熄",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 109,
+        "trafficRaw": "80GB",
+        "trafficGB": 80,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 9.08,
+        "isHistorical": false
+      },
+      {
+        "name": "一次性小流量",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 229,
+        "trafficRaw": "160GB",
+        "trafficGB": 160,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "一次性标准流量包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 549,
+        "trafficRaw": "420GB",
+        "trafficGB": 420,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "一次性精英流量包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 1199,
+        "trafficRaw": "1.0TB",
+        "trafficGB": 1000,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "隐形人 白银纪元",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 24,
+      "trafficRaw": "144GB",
+      "trafficGB": 144,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 24,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "星耀风暴 365天不熄",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 109,
+      "trafficRaw": "80GB",
+      "trafficGB": 80,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 9.08,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "一次性小流量",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 229,
+      "trafficRaw": "160GB",
+      "trafficGB": 160,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Claude",
+        "Gemini",
+        "TikTok"
+      ],
+      "note": ""
+    },
+    "description": "隐形人以 IPLC 及专属客户端为资料定位，不提供第三方订阅。详细套餐表记录24元/月、144GB，年付109元、80GB/月，另有大流量及一次性套餐。适合偏好登录即用的用户；旧流量记录与优惠码存在差异，不能把品牌宣传的晚高峰表现视为实测。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-u1s1",
+    "rank": 9,
+    "name": "U1S1",
+    "slug": "u1s1",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#059669",
+    "logo": "/images/brands/u1s1.png",
+    "gsyEvidence": [],
+    "sinceYear": 2025,
+    "affiliateUrl": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+    "altAffiliateUrls": [],
+    "promoCode": "akaka",
+    "promoNote": "基础数据**：2025年运营 | 20元/月 120GB/月 | 优惠码 `akaka`",
+    "basicSummary": "2025年运营 | 20元/月 120GB/月 | 优惠码 `akaka`",
+    "entryHint": "年付 ¥96/年（60GB/月）",
+    "features": [
+      "2025 年起运营的 IPLC 专线机场",
+      "官方宣称 2000Mbps 高速带宽，晚高峰不限速",
+      "不限设备同时连接",
+      "支持 Netflix、TikTok 等流媒体及 ChatGPT 等 AI 工具"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IPLC专线"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [
+      {
+        "name": "u1s1·普通人真够了包",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 20,
+        "trafficRaw": "120GB",
+        "trafficGB": 120,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 20,
+        "isHistorical": false
+      },
+      {
+        "name": "u1s1·你以为用不到包",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 40,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 40,
+        "isHistorical": false
+      },
+      {
+        "name": "u1s1·瘾大就拉满包",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 100,
+        "trafficRaw": "700GB",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 100,
+        "isHistorical": false
+      },
+      {
+        "name": "u1s1·我全都要包",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 180,
+        "trafficRaw": "1500GB",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 180,
+        "isHistorical": false
+      },
+      {
+        "name": "u1s1·就是好用包",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 96,
+        "trafficRaw": "60GB",
+        "trafficGB": 60,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "u1s1·普通人真够了包",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 20,
+      "trafficRaw": "120GB",
+      "trafficGB": 120,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 20,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "u1s1·就是好用包",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 96,
+      "trafficRaw": "60GB",
+      "trafficGB": 60,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8,
+      "isHistorical": false
+    },
+    "lowestOnetime": null,
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 24,
+        "downloadMbps": 538
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 414
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 133
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134,
+        "downloadMbps": 20
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/u1s1-speedtest.png",
+      "testedAt": "2026-08-11T22:33:29+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 22:33:29 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "U1S1资料记载2025年运营，以 IPLC 及大流量周期套餐为定位。年付96元/60GB每月，月付20元/120GB起，最高已记录1500GB/月。品牌宣称的2000Mbps及晚高峰表现不等于独立实测；旧文中的1000GB一次性套餐未在套餐表中出现，暂不作为在售套餐。",
+    "auditNote": "旧介绍提到1000GB一次性包，详细表无对应记录，暂不作为在售套餐。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-weituyun",
+    "rank": 10,
+    "name": "唯兔云",
+    "slug": "weituyun",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#DB2777",
+    "logo": "/images/brands/weituyun.png",
+    "gsyEvidence": [],
+    "sinceYear": 2023,
+    "affiliateUrl": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+    "altAffiliateUrls": [],
+    "promoCode": null,
+    "promoNote": "基础数据**：2023年运营（资料记载）；14.9元/月、100GB为节假日限时档；常规普通版19.90元/月、150GB；优惠码 weitu666。",
+    "basicSummary": "2023年运营（资料记载）；14.9元/月、100GB为节假日限时档；常规普通版19.90元/月、150GB；优惠码 weitu666。",
+    "entryHint": "年付 ¥79.9/年（45GB/月）",
+    "features": [
+      "IPLC 专线，1 倍流量、不限速及不限设备连接",
+      "支持 ChatGPT、Gemini、Claude 等主流 AI 工具",
+      "支持 Netflix、Disney+、YouTube Premium 及 TikTok 等解锁",
+      "提供海外技术团队与多人客服支持"
+    ],
+    "protocols": [
+      "Trojan"
+    ],
+    "lineTypes": [
+      "IPLC专线"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [
+      {
+        "name": "唯兔云·节假日限时开启（14.9元）",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 14.9,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 14.9,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·普通版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 19.9,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 19.9,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·进阶版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 29.9,
+        "trafficRaw": "200GB",
+        "trafficGB": 200,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 29.9,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·专业版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 59.9,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 59.9,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·至尊版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 119.9,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 119.9,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·年付加强专线",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 120,
+        "trafficRaw": "75GB",
+        "trafficGB": 75,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 10,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·年付版限量款",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 79.9,
+        "trafficRaw": "45GB",
+        "trafficGB": 45,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 6.66,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·永久不限时",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 100,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·永久不限时",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 160,
+        "trafficRaw": "200GB",
+        "trafficGB": 200,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "唯兔云·永久不限时",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 340,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "唯兔云·节假日限时开启（14.9元）",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 14.9,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 14.9,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "唯兔云·年付版限量款",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 79.9,
+      "trafficRaw": "45GB",
+      "trafficGB": 45,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 6.66,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "唯兔云·永久不限时",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 100,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 500
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37,
+        "downloadMbps": 100
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 414
+      },
+      {
+        "region": "日本",
+        "latencyMs": 56,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 179,
+        "downloadMbps": 17
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/weituyun-speedtest.png",
+      "testedAt": "2026-08-11T13:55:08+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 13:55:08 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "唯兔云资料列有 IPLC、Trojan、1倍流量及多设备支持。年付限量款79.90元/45GB每月，普通版19.90元/月、150GB，另有节假日限时月付及三档一次性流量。适合比较不同预算和使用量，限量及节假日套餐不能默认长期在售。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-xiaoming-cloud",
+    "rank": 11,
+    "name": "小明 Cloud",
+    "slug": "xiaoming-cloud",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#D97706",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://gs.xiaomingtg.com",
+    "altAffiliateUrls": [],
+    "promoCode": null,
+    "promoNote": "基础数据**：2024年运营、优惠码 xm688",
+    "basicSummary": "2024年运营、优惠码 xm688",
+    "entryHint": "年付 ¥20/年（600GB全年总量）",
+    "features": [
+      "内网穿透专线（原文用语整理）",
+      "VLESS 协议",
+      "支持第三方订阅导入（Clash、Shadowrocket）",
+      "节点覆盖：香港、台湾、日本、新加坡（数量未提供）、美国 等"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "内网专线"
+    ],
+    "clientPolicy": "支持第三方订阅导入（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": false,
+    "plans": [
+      {
+        "name": "月付-600G",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 5,
+        "trafficRaw": "600GB",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 5,
+        "isHistorical": false
+      },
+      {
+        "name": "月付-1500G",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 7.9,
+        "trafficRaw": "1500GB",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 7.9,
+        "isHistorical": false
+      },
+      {
+        "name": "月付-3000G",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 16,
+        "trafficRaw": "3000GB",
+        "trafficGB": 3000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 16,
+        "isHistorical": false
+      },
+      {
+        "name": "365天-600G",
+        "cycle": "annual",
+        "cycleLabel": "1年",
+        "priceCNY": 20,
+        "trafficRaw": "600GB",
+        "trafficGB": 600,
+        "trafficPeriod": "1年",
+        "isAnnualTotalPool": true,
+        "monthlyEquivalent": 1.67,
+        "isHistorical": false
+      },
+      {
+        "name": "365天-2000G",
+        "cycle": "annual",
+        "cycleLabel": "1年",
+        "priceCNY": 40,
+        "trafficRaw": "2000GB",
+        "trafficGB": 2000,
+        "trafficPeriod": "1年",
+        "isAnnualTotalPool": true,
+        "monthlyEquivalent": 3.33,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "月付-600G",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 5,
+      "trafficRaw": "600GB",
+      "trafficGB": 600,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 5,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "365天-600G",
+      "cycle": "annual",
+      "cycleLabel": "1年",
+      "priceCNY": 20,
+      "trafficRaw": "600GB",
+      "trafficGB": 600,
+      "trafficPeriod": "1年",
+      "isAnnualTotalPool": true,
+      "monthlyEquivalent": 1.67,
+      "isHistorical": false
+    },
+    "lowestOnetime": null,
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 429
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 31,
+        "downloadMbps": 104
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 36,
+        "downloadMbps": 287
+      },
+      {
+        "region": "日本",
+        "latencyMs": 67,
+        "downloadMbps": 105
+      },
+      {
+        "region": "美国",
+        "latencyMs": 123,
+        "downloadMbps": 12
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "小明 Cloud 资料主打低价大流量及第三方订阅，月付5元/600GB起；365天600GB套餐20元、2000GB套餐40元，两者为全年总流量而非每月重置。适合进行预算、流量及 Clash 兼容性比较。最新版测速资料覆盖香港、台湾、新加坡、日本及美国，可结合套餐、线路与客户端资料进行带来源说明的比较；实际表现以网络环境及节点状态为准。",
+    "auditNote": "测速状态：用户提供资料（用户提供的文字记录，原始测试证据未提供）。采用本档案最新版测速表展示，不作为本站独立实测性能排名依据。历史数值重复事项已归档为 resolved，不再属于当前数据冲突。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-ermaoyun",
+    "rank": 12,
+    "name": "二猫云",
+    "slug": "ermaoyun",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#EA580C",
+    "logo": "/images/brands/ermaoyun.webp",
+    "gsyEvidence": [],
+    "sinceYear": 2023,
+    "affiliateUrl": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+    "altAffiliateUrls": [],
+    "promoCode": "ermao5555",
+    "promoNote": "基础数据**：2023年运营 | 20元/月 130GB/月 | 优惠码 `ermao5555`",
+    "basicSummary": "2023年运营 | 20元/月 130GB/月 | 优惠码 `ermao5555`",
+    "entryHint": "年付 ¥89/年（60GB/月）",
+    "features": [
+      "全线 IEPL 专线，主打长期稳定而非低价走量",
+      "账号不限设备连接数，多端同时在线无压力",
+      "海外技术团队主理，配备独家定制客户端",
+      "解锁 Netflix、YouTube 等流媒体及 ChatGPT 等 AI 工具"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "专属客户端下载登录即用（第三方订阅政策未明确）",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "二猫云·白猫套餐",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 20,
+        "trafficRaw": "130GB",
+        "trafficGB": 130,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 20,
+        "isHistorical": false
+      },
+      {
+        "name": "二猫云·橘猫畅玩版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 40,
+        "trafficRaw": "230GB",
+        "trafficGB": 230,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 40,
+        "isHistorical": false
+      },
+      {
+        "name": "二猫云·牛奶猫尊享版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 80,
+        "trafficRaw": "430GB",
+        "trafficGB": 430,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 80,
+        "isHistorical": false
+      },
+      {
+        "name": "二猫云·黑猫重度用户版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 160,
+        "trafficRaw": "850GB",
+        "trafficGB": 850,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 160,
+        "isHistorical": false
+      },
+      {
+        "name": "二猫年付小包",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 89,
+        "trafficRaw": "60GB",
+        "trafficGB": 60,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 7.42,
+        "isHistorical": false
+      },
+      {
+        "name": "二猫云·不限时套餐",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 99,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "二猫云·白猫套餐",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 20,
+      "trafficRaw": "130GB",
+      "trafficGB": 130,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 20,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "二猫年付小包",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 89,
+      "trafficRaw": "60GB",
+      "trafficGB": 60,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 7.42,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "二猫云·不限时套餐",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 99,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 481
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 407
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 143
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134,
+        "downloadMbps": 17
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/ermaoyun-speedtest.png",
+      "testedAt": "2026-08-11T10:45:27+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 10:45:27 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Claude",
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "二猫云资料强调 IEPL、VLESS、独家定制客户端及不限设备连接。年付小包89元/60GB每月，月付20元/130GB起，另有多档流量及99元100GB一次性套餐。适合多设备与不同付费方式的比较。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-kuaili",
+    "rank": 13,
+    "name": "快狸",
+    "slug": "kuaili",
+    "badge": "重点商业推荐",
+    "isPrimary": false,
+    "isFeatured": true,
+    "archiveStatus": "user-verified",
+    "accentColor": "#DC2626",
+    "logo": "/images/brands/kuaili.png",
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+    "altAffiliateUrls": [],
+    "promoCode": "kl888",
+    "promoNote": "kl888（8折）；kuaili101（三年付6折）",
+    "basicSummary": "",
+    "entryHint": "年付 ¥120/年（30GB/月）",
+    "features": [
+      "内网穿透专线、VLESS 协议、三网优化。",
+      "支持自研客户端；Clash、Shadowrocket 仅限一次性订阅（沿用用户原文条件）。",
+      "地区资料：日本、台湾、美国、香港、新加坡、马来西亚、泰国、德国等；节点数量未提供，不把残缺的“新加坡×”当作数量。",
+      "品牌特色：4K视频、晚高峰连接体验、AI及流媒体使用场景。"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "内网专线"
+    ],
+    "clientPolicy": "自研客户端；Clash/Shadowrocket 仅限一次性订阅",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "月付50GB档",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 15,
+        "trafficRaw": "50GB",
+        "trafficGB": 50,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 15,
+        "isHistorical": false
+      },
+      {
+        "name": "月付100GB档",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 22,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 22,
+        "isHistorical": false
+      },
+      {
+        "name": "月付250GB档",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 35,
+        "trafficRaw": "250GB",
+        "trafficGB": 250,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 35,
+        "isHistorical": false
+      },
+      {
+        "name": "月付500GB档",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 95,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 95,
+        "isHistorical": false
+      },
+      {
+        "name": "月付1TB档",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 180,
+        "trafficRaw": "1.0TB",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 180,
+        "isHistorical": false
+      },
+      {
+        "name": "年付30GB档",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 120,
+        "trafficRaw": "30GB",
+        "trafficGB": 30,
+        "trafficPeriod": "原文未注明重置周期",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 10,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "月付50GB档",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 15,
+      "trafficRaw": "50GB",
+      "trafficGB": 50,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 15,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "年付30GB档",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 120,
+      "trafficRaw": "30GB",
+      "trafficGB": 30,
+      "trafficPeriod": "原文未注明重置周期",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 10,
+      "isHistorical": false
+    },
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐节点延迟、下载速度、测试日期、晚高峰记录或原始截图；不生成测速数值或测试图。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/kuaili-speedtest.png",
+      "testedAt": "2026-08-11T19:52:22+08:00",
+      "protocolDisplayed": "VLESS",
+      "toolFamily": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 19:52:22 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": "原文有整体支持宣传，未提供逐项平台、地区、节点及测试结果；具体平台可用性为 unknown，不生成全绿解锁矩阵。"
+    },
+    "description": "快狸（KuaiLi）提供五档月付及一档年付套餐。月付15元/50GB起，22元档100GB，另有250GB、500GB与1TB档。年付120元、30GB流量，折合10元/月。支持自研客户端，Clash及Shadowrocket仅限一次性订阅，采用VLESS协议并覆盖多个地区。适合按预算、付款周期及客户端需求进行比较。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-wuyoulianjie",
+    "rank": 14,
+    "name": "无忧链接",
+    "slug": "wuyoulianjie",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#10B981",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2025,
+    "affiliateUrl": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+    "altAffiliateUrls": [],
+    "promoCode": "wuyou666",
+    "promoNote": "基础数据**：2025年运营 | 19元/月 100GB/月 | 优惠码 `wuyou666`",
+    "basicSummary": "2025年运营 | 19元/月 100GB/月 | 优惠码 `wuyou666`",
+    "entryHint": "年付 ¥79/年（40GB/月）",
+    "features": [
+      "面向轻度用户和跨境电商的超高性价比套餐",
+      "全线节点无倍率、不限速、不限设备数量",
+      "专属客户端下载登录即用，新手不用折腾订阅配置",
+      "香港、新加坡、日本、美国均有节点，支持 TikTok 跨区直连",
+      "客服 7×24 小时在线，夜间由 AI 客服值守"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "待核实"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "舒心链接",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 19,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 19,
+        "isHistorical": false
+      },
+      {
+        "name": "省心链接",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 33,
+        "trafficRaw": "200GB",
+        "trafficGB": 200,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 33,
+        "isHistorical": false
+      },
+      {
+        "name": "随心链接",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 77,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 77,
+        "isHistorical": false
+      },
+      {
+        "name": "忘忧链接",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 117,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 117,
+        "isHistorical": false
+      },
+      {
+        "name": "MINI链接",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 79,
+        "trafficRaw": "40GB",
+        "trafficGB": 40,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 6.58,
+        "isHistorical": false
+      },
+      {
+        "name": "100G永久不限时 无忧链接",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 108,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "300G永久不限时 无忧链接",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 298,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "舒心链接",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 19,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 19,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "MINI链接",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 79,
+      "trafficRaw": "40GB",
+      "trafficGB": 40,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 6.58,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "100G永久不限时 无忧链接",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 108,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 531
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 418
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 145,
+        "downloadMbps": 17
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/wuyoulianjie-speedtest-1.jpg",
+      "testedAt": "2026-08-11",
+      "protocolDisplayed": "待复核",
+      "toolFamily": "原始截图证据",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "本站保留的原始测速截图，仅代表单次测试结果，不代表长期稳定性。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "无忧链接的详细资料以专属客户端登录使用及轻量套餐为主。MINI链接79元/年、40GB/月，折合约6.58元/月；舒心链接19元/月、100GB，另有大流量及一次性套餐。适合轻度使用和备用需求。",
+    "auditNote": "第三方订阅：旧汇总与专属客户端正文描述不同，保留两份记录。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-firefly",
+    "rank": 15,
+    "name": "Firefly",
+    "slug": "firefly",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#F59E0B",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+    "altAffiliateUrls": [],
+    "promoCode": "firefly",
+    "promoNote": "优惠码：firefly；**折扣：**8折；限制：（年付版不适用）。",
+    "basicSummary": "",
+    "entryHint": "年付 ¥96/年（60GB/月）",
+    "features": [
+      "IPLC 专线接入，主打低延迟与高稳定性",
+      "全节点不限速，不限客户端及设备数量",
+      "原生 IP 节点，覆盖香港、新加坡、日本、美国",
+      "海外技术团队维护线路，客服 7×24 小时在线，夜间由 AI 客服值守"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IPLC专线"
+    ],
+    "clientPolicy": "专属客户端下载登录即用（不提供第三方订阅链接）",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "Firefly Lite",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 25,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25,
+        "isHistorical": false
+      },
+      {
+        "name": "Firefly Plus",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 45,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 45,
+        "isHistorical": false
+      },
+      {
+        "name": "Firefly Blaze",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 85,
+        "trafficRaw": "600GB",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 85,
+        "isHistorical": false
+      },
+      {
+        "name": "Firefly Nova",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 150,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 150,
+        "isHistorical": false
+      },
+      {
+        "name": "Firefly 年付版",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 96,
+        "trafficRaw": "60GB",
+        "trafficGB": 60,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8,
+        "isHistorical": false
+      },
+      {
+        "name": "Firefly 不限时",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 100,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [
+      {
+        "name": "Firefly Lite",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 67,
+        "trafficRaw": "150G/月",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Plus",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 121,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Blaze",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 229,
+        "trafficRaw": "600G/月",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Nova",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 400,
+        "trafficRaw": "1000G/月",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Lite",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 127,
+        "trafficRaw": "150G/月",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Plus",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 229,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Blaze",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 433,
+        "trafficRaw": "600G/月",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Nova",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 750,
+        "trafficRaw": "1000G/月",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Lite",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 240,
+        "trafficRaw": "150G/月",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Plus",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 432,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Blaze",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 816,
+        "trafficRaw": "600G/月",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Nova",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 1360,
+        "trafficRaw": "1000G/月",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Lite",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 420,
+        "trafficRaw": "150G/月",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Plus",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 756,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Blaze",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 1428,
+        "trafficRaw": "600G/月",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Nova",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 2399,
+        "trafficRaw": "1000G/月",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Lite",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 540,
+        "trafficRaw": "150G/月",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Plus",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 972,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Blaze",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 1836,
+        "trafficRaw": "600G/月",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "Firefly Nova",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 3119,
+        "trafficRaw": "1000G/月",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      }
+    ],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "Firefly Lite",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 25,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 25,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "Firefly 年付版",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 96,
+      "trafficRaw": "60GB",
+      "trafficGB": 60,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "Firefly 不限时",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 100,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 547
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 135
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 445
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 30
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "Firefly（萤火虫）以 IPLC、VLESS、专属客户端为详细资料定位。年付96元、60GB/月，折合8元/月；Lite月付25元/150GB，另有多档流量与一次性套餐。2026-08-09历史记录另列多个计费周期，均保留但不视为当前在售。推广入口保留两个版本。",
+    "auditNote": "推广链接候选B（2026-08-09历史记录）：https://vip02.fireflyaff.com/#/?code=jTp9wSgZ；另一个入口见上文。 历史资料：2026-08-09记录 IPLC + VLESS，团队年限宣传、原生IP、支付宝/USDT（无微信）；优惠码 firefly（新用户8折）、季9折/半年85折/年8折及叠加说法均为历史资料，当前规则未提供完整说明。 历史资料未提供可比逐地区测速；与正文较晚文字记录并非同一时期。历史资料中 ChatGPT/Gemini/Meta AI 仅为资料描述，同系关系未经独立核实。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-yuzhouyun",
+    "rank": 16,
+    "name": "宇宙云",
+    "slug": "yuzhouyun",
+    "badge": "历史档案",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "historical",
+    "accentColor": "#4338CA",
+    "logo": "/images/brands/yuzhouyun.webp",
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+    "altAffiliateUrls": [],
+    "promoCode": "YUZHOU553",
+    "promoNote": "优惠码：YUZHOU553（历史资料称新用户8折）",
+    "basicSummary": "",
+    "entryHint": "详见品牌档案",
+    "features": [
+      "60+ 节点；三网优化；智能负载均衡（历史品牌资料）",
+      "完整资料、节点覆盖、支持设备与客服信息有待补充"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "待核实"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/yuzhouyun-speedtest.png",
+      "testedAt": "2026-08-11T21:04:24+08:00",
+      "protocolDisplayed": "VLESS",
+      "toolFamily": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 21:04:24 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": "支持：未提供完整说明 视节点而定：未提供完整说明 资料说明：需要补充当期官方套餐截图或完整套餐文本，才可按与光速云相同的详细程度整理。"
+    },
+    "description": "宇宙云为历史品牌档案。现存资料记载96元/年起、VLESS、60+节点及三网优化，但月流量、完整套餐及现行客户端政策未确认。可建立品牌档案，不将历史起价用于当前价格排行榜。",
+    "auditNote": "档案状态：historical；不以历史起价参与当前价格排名。 测速：未提供逐地区测速记录。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-lingmaowangluo",
+    "rank": 17,
+    "name": "灵猫网络",
+    "slug": "lingmaowangluo",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#8B5CF6",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2025,
+    "affiliateUrl": "https://vip01.civetnet.com/#/?code=Xn87CtPJ",
+    "altAffiliateUrls": [],
+    "promoCode": "lmao888",
+    "promoNote": "优惠码候选：lmao888、lingmao（后者资料称8折、年付小包不适用）。",
+    "basicSummary": "2025年运营（资料记载）；详细表月付Small为25元/150GB，旧摘要19元/月与详细表不同；见本文末尾复核清单。",
+    "entryHint": "年付 ¥85/年（45GB/月）",
+    "features": [
+      "1 倍流量，不限速及不限设备使用",
+      "覆盖香港、台湾、日本、美国、新加坡等亚洲及欧美节点",
+      "支持 Netflix、Disney+、YouTube 等流媒体及 ChatGPT、TikTok 等平台",
+      "专属客户端下载登录即用，不用导入订阅"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "待核实"
+    ],
+    "clientPolicy": "专属客户端下载登录即用（不提供第三方订阅链接）",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "灵猫·月付Small",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 25,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25,
+        "isHistorical": false
+      },
+      {
+        "name": "灵猫·月付Big",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 45,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 45,
+        "isHistorical": false
+      },
+      {
+        "name": "灵猫·季付Big",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 125,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 41.67,
+        "isHistorical": false
+      },
+      {
+        "name": "灵猫·年付小包",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 85,
+        "trafficRaw": "45GB",
+        "trafficGB": 45,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 7.08,
+        "isHistorical": false
+      },
+      {
+        "name": "灵猫·年付Small",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 195,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 16.25,
+        "isHistorical": false
+      },
+      {
+        "name": "灵猫·年付Big",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 295,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 24.58,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "灵猫·月付Small",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 25,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 25,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "灵猫·年付小包",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 85,
+      "trafficRaw": "45GB",
+      "trafficGB": 45,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 7.08,
+      "isHistorical": false
+    },
+    "lowestOnetime": null,
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 492
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 109
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 409
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 164,
+        "downloadMbps": 19
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/lingmaowangluo-speedtest.png",
+      "testedAt": "2026-08-11T18:45:40+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 18:45:40 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "灵猫网络以专属客户端、多设备及不同计费周期为资料定位。年付小包85元/45GB每月，详细表中月付Small为25元/150GB，另有300GB及季付、年付档。旧摘要19元/月作为历史记录保留。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-jilianyun",
+    "rank": 18,
+    "name": "极连云",
+    "slug": "jilianyun",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#0EA5E9",
+    "logo": "/images/brands/jilianyun.png",
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+    "altAffiliateUrls": [],
+    "promoCode": "ji8888",
+    "promoNote": "基础数据**：2024年运营 | 18元/月 100GB/月 | 优惠码 `ji8888`",
+    "basicSummary": "2024年运营 | 18元/月 100GB/月 | 优惠码 `ji8888`",
+    "entryHint": "18元/月 100GB/月",
+    "features": [
+      "IEPL专线",
+      "18元/月 100GB",
+      "自研客户端 + 支持第三方客户端",
+      "品牌资料明确说\"覆盖常见 AI 工具使用场景\""
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/jilianyun-speedtest.png",
+      "testedAt": "2026-08-11T22:46:50+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 22:46:50 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "极连云资料记载18元/月、100GB，IEPL、自研客户端及第三方客户端支持。可与同为18元档的光年梯比较流量、设备适配和套餐条款；具体协议、测速及平台可用性尚待补充。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-guangnianti",
+    "rank": 19,
+    "name": "光年梯",
+    "slug": "guangnianti",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#3B82F6",
+    "logo": "/images/brands/guangnianti.png",
+    "gsyEvidence": [],
+    "sinceYear": 2025,
+    "affiliateUrl": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+    "altAffiliateUrls": [],
+    "promoCode": "gnt6666",
+    "promoNote": "基础数据**：2025年运营 | 18元/月 110GB/月 | 优惠码 `gnt6666`",
+    "basicSummary": "2025年运营 | 18元/月 110GB/月 | 优惠码 `gnt6666`",
+    "entryHint": "18元/月 110GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "18元/月 110GB",
+      "自研客户端 + 第三方订阅导入",
+      "品牌资料明确说\"支持常见 AI 工具使用场景\"和\"支持主流流媒体使用场景\""
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/guangnianti-speedtest.png",
+      "testedAt": "2026-08-11T14:38:04+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 14:38:04 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "光年梯资料记载18元/月、110GB，IEPL、VLESS、自研客户端及第三方订阅支持。可与极连云按同价位流量及兼容性比较，AI和流媒体仅按资料描述，不推断实际测试结论。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-yifanyun",
+    "rank": 20,
+    "name": "一翻云",
+    "slug": "yifanyun",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#14B8A6",
+    "logo": "/images/brands/yifanyun.webp",
+    "gsyEvidence": [],
+    "sinceYear": 2025,
+    "affiliateUrl": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+    "altAffiliateUrls": [],
+    "promoCode": null,
+    "promoNote": "基础数据**：2025年运营；20元/月、150GB；优惠码1FLYYUN（9折）。",
+    "basicSummary": "2025年运营；20元/月、150GB；优惠码1FLYYUN（9折）。",
+    "entryHint": "年付 ¥98/年（60GB/月）",
+    "features": [
+      "全节点 IEPL 物理专线，搭配原生住宅 IP",
+      "官方称晚高峰 0 丢包，单节点 2Gbps 大带宽",
+      "提供永久不过期的不限时流量包，用量不固定也不会浪费",
+      "不限速、不限设备数量，Hysteria 2 / VLESS-Reality / Shadowsocks 三协议可选"
+    ],
+    "protocols": [
+      "VLESS-Reality",
+      "Hysteria 2",
+      "Shadowsocks"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [
+      {
+        "name": "轻享版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 20,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 20,
+        "isHistorical": false
+      },
+      {
+        "name": "舒享版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 35,
+        "trafficRaw": "350GB",
+        "trafficGB": 350,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 35,
+        "isHistorical": false
+      },
+      {
+        "name": "尊享版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 55,
+        "trafficRaw": "600GB",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 55,
+        "isHistorical": false
+      },
+      {
+        "name": "极致版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 95,
+        "trafficRaw": "1.2TB",
+        "trafficGB": 1200,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 95,
+        "isHistorical": false
+      },
+      {
+        "name": "98¥·年付小包",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 98,
+        "trafficRaw": "60GB",
+        "trafficGB": 60,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8.17,
+        "isHistorical": false
+      },
+      {
+        "name": "轻享版·不限时包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 100,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "舒享版·不限时包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 200,
+        "trafficRaw": "250GB",
+        "trafficGB": 250,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "尊享版·不限时包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 400,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "轻享版",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 20,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 20,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "98¥·年付小包",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 98,
+      "trafficRaw": "60GB",
+      "trafficGB": 60,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8.17,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "轻享版·不限时包",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 100,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 477
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 390
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 136
+      },
+      {
+        "region": "美国",
+        "latencyMs": 180,
+        "downloadMbps": 20
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/yifanyun-speedtest.png",
+      "testedAt": "2026-08-11T00:21:30+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 00:21:30 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "一翻云资料列有 IEPL、Hysteria 2、VLESS-Reality、Shadowsocks 及多档流量套餐。年付98元/60GB每月，月付20元/150GB起，并有100GB、250GB、500GB一次性流量。适合关注协议与流量组合的用户。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-sogoyun",
+    "rank": 21,
+    "name": "SOGO云",
+    "slug": "sogoyun",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#06B6D4",
+    "logo": "/images/brands/sogoyun.webp",
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+    "altAffiliateUrls": [],
+    "promoCode": "SOGO10000",
+    "promoNote": "优惠码候选：SOGO10000、sss777（前者资料称9折、限制未标注）。",
+    "basicSummary": "",
+    "entryHint": "年付 ¥98/年（60GB/月）",
+    "features": [
+      "全线 IEPL 专线接入，三网 BGP 优化",
+      "品牌资料称覆盖15个国家和地区",
+      "不限速、不限设备数量，VLESS 协议",
+      "自研客户端，支持 Windows、macOS、iOS、Android 与主流软路由"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线",
+      "BGP优化"
+    ],
+    "clientPolicy": "专属客户端下载登录即用（不提供第三方订阅链接）",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "基础版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 25,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25,
+        "isHistorical": false
+      },
+      {
+        "name": "优选版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 45,
+        "trafficRaw": "350GB",
+        "trafficGB": 350,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 45,
+        "isHistorical": false
+      },
+      {
+        "name": "强化版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 80,
+        "trafficRaw": "550GB",
+        "trafficGB": 550,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 80,
+        "isHistorical": false
+      },
+      {
+        "name": "顶配版",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 150,
+        "trafficRaw": "1.1TB",
+        "trafficGB": 1100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 150,
+        "isHistorical": false
+      },
+      {
+        "name": "小包-年付版",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 98,
+        "trafficRaw": "60GB",
+        "trafficGB": 60,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8.17,
+        "isHistorical": false
+      },
+      {
+        "name": "SOGO基础餐不限时版",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 120,
+        "trafficRaw": "120GB",
+        "trafficGB": 120,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "SOGO优选餐不限时版",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 220,
+        "trafficRaw": "250GB",
+        "trafficGB": 250,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "SOGO强化餐不限时版",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 450,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "SOGO至尊餐不限时版",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 850,
+        "trafficRaw": "1.0TB",
+        "trafficGB": 1000,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "基础版",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 25,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 25,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "小包-年付版",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 98,
+      "trafficRaw": "60GB",
+      "trafficGB": 60,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8.17,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "SOGO基础餐不限时版",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 120,
+      "trafficRaw": "120GB",
+      "trafficGB": 120,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 26,
+        "downloadMbps": 488
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 401
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 137
+      },
+      {
+        "region": "美国",
+        "latencyMs": 140,
+        "downloadMbps": 17
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/sogoyun-speedtest.png",
+      "testedAt": "2026-08-11T18:57:59+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 18:57:59 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "TikTok"
+      ],
+      "nodeDependent": [
+        "Claude",
+        "Gemini",
+        "HBO Max",
+        "Spotify"
+      ],
+      "note": ""
+    },
+    "description": "SOGO云资料定位为 IEPL、BGP 优化及专属客户端，正文注明不提供订阅链接。年付98元/60GB每月，月付25元/150GB起，另有多个不限时档。适合比较设备支持和套餐流量；覆盖范围按品牌资料引用。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-kexinyun",
+    "rank": 22,
+    "name": "可信云",
+    "slug": "kexinyun",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#16A34A",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+    "altAffiliateUrls": [],
+    "promoCode": "kkk333",
+    "promoNote": "基础数据**：2024年运营 | 25元/月 150GB/月 | 优惠码 `kkk333`",
+    "basicSummary": "2024年运营 | 25元/月 150GB/月 | 优惠码 `kkk333`",
+    "entryHint": "25元/月 150GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "25元/月 150GB",
+      "支持第三方客户端",
+      "品牌资料明确说\"AI 与流媒体目前缺乏统一实测数据\""
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "支持第三方订阅导入（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": false,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/kexinyun-speedtest.png",
+      "testedAt": "2026-08-11T15:32:35+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 15:32:35 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "可信云资料记载25元/月、150GB，IEPL、VLESS及第三方客户端支持。现有文件明确缺少统一 AI 与流媒体实测数据，适合按已知规格与速界等同价位品牌比较。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-shanyue",
+    "rank": 23,
+    "name": "闪跃",
+    "slug": "shanyue",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#9333EA",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+    "altAffiliateUrls": [],
+    "promoCode": "shanyue",
+    "promoNote": "优惠码：shanyue；**折扣：**8折；限制：（仅限闪动 / 飞跃 / 瞬移 / 跃迁，年付版不适用）。",
+    "basicSummary": "",
+    "entryHint": "年付 ¥96/年（60GB/月）",
+    "features": [
+      "顶级 IPLC 纯专线，主打极致低延迟",
+      "骨干网接入，晚高峰仍能保持连接稳定",
+      "原生 IP 全解锁 Netflix、Disney+、HBO 等流媒体",
+      "支持 ChatGPT、Claude、Gemini 等 AI 工具访问"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IPLC专线"
+    ],
+    "clientPolicy": "专属客户端下载登录即用（不提供第三方订阅链接）",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "闪动 (Flicker)",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 24,
+        "trafficRaw": "150GB",
+        "trafficGB": 150,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 24,
+        "isHistorical": false
+      },
+      {
+        "name": "飞跃 (Leap)",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 44,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 44,
+        "isHistorical": false
+      },
+      {
+        "name": "瞬移 (Teleport)",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 84,
+        "trafficRaw": "600GB",
+        "trafficGB": 600,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 84,
+        "isHistorical": false
+      },
+      {
+        "name": "跃迁 (Warp)",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 134,
+        "trafficRaw": "1000GB",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 134,
+        "isHistorical": false
+      },
+      {
+        "name": "闪跃年付版",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 96,
+        "trafficRaw": "60GB",
+        "trafficGB": 60,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "闪动 (Flicker)",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 24,
+      "trafficRaw": "150GB",
+      "trafficGB": 150,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 24,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "闪跃年付版",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 96,
+      "trafficRaw": "60GB",
+      "trafficGB": 60,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8,
+      "isHistorical": false
+    },
+    "lowestOnetime": null,
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 548
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 38,
+        "downloadMbps": 110
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 383
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 144
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "闪跃资料以 IPLC 和专属客户端为定位。年付96元/60GB每月，月付24元/150GB起，另有300GB、600GB、1000GB套餐。可作为简化客户端操作及流量档位的比较对象；晚高峰宣传需独立测试支持。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-quanqiuyun",
+    "rank": 24,
+    "name": "全球云",
+    "slug": "quanqiuyun",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#1D4ED8",
+    "logo": "/images/brands/quanqiuyun.png",
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+    "altAffiliateUrls": [],
+    "promoCode": "qq88",
+    "promoNote": "优惠码候选：qq88、qqy7777（前者资料称8折、限制未标注）。",
+    "basicSummary": "",
+    "entryHint": "年付 ¥99/年（59GB/月）",
+    "features": [
+      "IPLC/IEPL 专线中转，覆盖全球 60+ 节点",
+      "采用 Trojan 和 Shadowsocks 协议，提供 2Gbps+ 带宽资源",
+      "支持 Netflix、Disney+、TikTok 等主流流媒体及 ChatGPT",
+      "专属客户端下载登录即用，不用配订阅"
+    ],
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "lineTypes": [
+      "IEPL专线",
+      "IPLC专线",
+      "BGP优化"
+    ],
+    "clientPolicy": "专属客户端下载登录即用（不提供第三方订阅链接）",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": true,
+    "plans": [
+      {
+        "name": "BGP 智能优化·入门方案",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 20,
+        "trafficRaw": "120GB",
+        "trafficGB": 120,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 20,
+        "isHistorical": false
+      },
+      {
+        "name": "BGP 智能优化·进阶方案",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 40,
+        "trafficRaw": "300GB",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 40,
+        "isHistorical": false
+      },
+      {
+        "name": "BGP 智能优化·高端方案",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 100,
+        "trafficRaw": "700GB",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 100,
+        "isHistorical": false
+      },
+      {
+        "name": "BGP 智能优化·商业方案",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 180,
+        "trafficRaw": "1500GB",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 180,
+        "isHistorical": false
+      },
+      {
+        "name": "独享私人专线节点",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 680,
+        "trafficRaw": "500GB",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 680,
+        "isHistorical": false
+      },
+      {
+        "name": "轻量版",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 99,
+        "trafficRaw": "59GB",
+        "trafficGB": 59,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8.25,
+        "isHistorical": false
+      },
+      {
+        "name": "BGP 智能优化·不限时轻量包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 100,
+        "trafficRaw": "100GB",
+        "trafficGB": 100,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "BGP 智能优化·不限时标准包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 360,
+        "trafficRaw": "400GB",
+        "trafficGB": 400,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      },
+      {
+        "name": "BGP 智能优化·不限时大容量包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 700,
+        "trafficRaw": "800GB",
+        "trafficGB": 800,
+        "trafficPeriod": "一次性",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": false
+      }
+    ],
+    "historicalPlans": [],
+    "hasFullPlanTable": true,
+    "lowestMonthly": {
+      "name": "BGP 智能优化·入门方案",
+      "cycle": "monthly",
+      "cycleLabel": "月付",
+      "priceCNY": 20,
+      "trafficRaw": "120GB",
+      "trafficGB": 120,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 20,
+      "isHistorical": false
+    },
+    "lowestAnnual": {
+      "name": "轻量版",
+      "cycle": "annual",
+      "cycleLabel": "年付",
+      "priceCNY": 99,
+      "trafficRaw": "59GB",
+      "trafficGB": 59,
+      "trafficPeriod": "每月",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": 8.25,
+      "isHistorical": false
+    },
+    "lowestOnetime": {
+      "name": "BGP 智能优化·不限时轻量包",
+      "cycle": "onetime",
+      "cycleLabel": "一次性付费",
+      "priceCNY": 100,
+      "trafficRaw": "100GB",
+      "trafficGB": 100,
+      "trafficPeriod": "一次性",
+      "isAnnualTotalPool": false,
+      "monthlyEquivalent": null,
+      "isHistorical": false
+    },
+    "speedtestText": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 489
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37,
+        "downloadMbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45,
+        "downloadMbps": 430
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55,
+        "downloadMbps": 133
+      },
+      {
+        "region": "美国",
+        "latencyMs": 138,
+        "downloadMbps": 18
+      }
+    ],
+    "speedtestNote": "2026-10-19 原文标注（非晚高峰），属于用户提供的历史文字记录，不作为本站独立实测性能排名依据。",
+    "measuredScreenshot": {
+      "image": "/images/speedtests/quanqiuyun-speedtest.png",
+      "testedAt": "2026-08-11T15:50:43+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dataStatus": "measured",
+      "reviewStatus": "review-required",
+      "caption": "测试时间：2026-08-11 15:50:43 CST。本图记录当次测试环境下的节点延迟与吞吐结果，仅代表该时间点和测试线路，不代表长期表现或所有用户体验。"
+    },
+    "aiStreaming": {
+      "supported": [
+        "ChatGPT",
+        "Claude",
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "HBO Max",
+        "TikTok",
+        "Spotify"
+      ],
+      "nodeDependent": [
+        "Gemini"
+      ],
+      "note": ""
+    },
+    "description": "全球云资料列有 Trojan、Shadowsocks、IPLC/IEPL 中转及专属客户端。年付99元/59GB每月，月付20元/120GB起，另有不限时及定制套餐。适合比较多地区覆盖和计费方式。",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-shandianshu",
+    "rank": 25,
+    "name": "闪电鼠",
+    "slug": "shandianshu",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#CA8A04",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+    "altAffiliateUrls": [],
+    "promoCode": "sd88",
+    "promoNote": "基础数据**：2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `sd88`",
+    "basicSummary": "2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `sd88`",
+    "entryHint": "年付约5.6元/月 60GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "年付约5.6元/月 60GB",
+      "自研客户端 + 第三方订阅导入",
+      "季付及以上 7 折"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "闪电鼠资料记载年付折合约5.6元/月、60GB/月，IEPL、VLESS、自研客户端及第三方订阅支持。适合低预算方案比较。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-yunjiexian",
+    "rank": 26,
+    "name": "云界线",
+    "slug": "yunjiexian",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#2563EB",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+    "altAffiliateUrls": [
+      "https://qwerty.yunjiexianaff.com/?code=HBaZ91c6"
+    ],
+    "promoCode": "yjx888",
+    "promoNote": "基础数据**：2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `yjx888`",
+    "basicSummary": "2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `yjx888`",
+    "entryHint": "年付约5.6元/月 60GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "年付约5.6元/月 60GB",
+      "自研客户端 + 第三方订阅导入",
+      "季付及以上 7 折"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "云界线资料记载年付折合约5.6元/月、60GB/月，IEPL、VLESS、自研客户端及第三方订阅支持。适合预算档比较；两个推广代码均保留。URL是否带Hash按原始地址保存。",
+    "auditNote": "推广链接：https://qwerty.yunjiexianaff.com/?code=HBaZ91c6 测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-liulianyun",
+    "rank": 27,
+    "name": "榴莲云",
+    "slug": "liulianyun",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#65A30D",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+    "altAffiliateUrls": [],
+    "promoCode": "ll88",
+    "promoNote": "基础数据**：2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `ll88`",
+    "basicSummary": "2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `ll88`",
+    "entryHint": "年付约5.6元/月 60GB/月",
+    "features": [
+      "IEPL专线",
+      "年付约5.6元/月 60GB",
+      "自研客户端 + 第三方订阅导入",
+      "季付及以上 7 折",
+      "协议类型品牌资料未统一提供"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "榴莲云资料记载年付折合约5.6元/月、60GB/月及自研客户端、第三方订阅、IEPL，协议类型未统一提供。适合预算档比较；不要推断具体协议或客户端支持范围。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-shenxingjiasu",
+    "rank": 28,
+    "name": "神行加速",
+    "slug": "shenxingjiasu",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#E11D48",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+    "altAffiliateUrls": [],
+    "promoCode": "xs0077",
+    "promoNote": "基础数据**：2024年运营 | 年付约14元/月 120GB/月 | 优惠码 `xs0077`",
+    "basicSummary": "2024年运营 | 年付约14元/月 120GB/月 | 优惠码 `xs0077`",
+    "entryHint": "年付约14元/月 120GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "年付约14元/月 120GB",
+      "自研客户端 + 第三方订阅导入",
+      "新用户 7 折"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "神行加速资料记载年付折合约14元/月、120GB/月，以及 IEPL、VLESS、自研客户端及第三方订阅。适合关注中低预算和流量的用户，完整付款价格及优惠条件待补。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-huanqiuti",
+    "rank": 29,
+    "name": "环球梯",
+    "slug": "huanqiuti",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#0284C7",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": 2024,
+    "affiliateUrl": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+    "altAffiliateUrls": [],
+    "promoCode": "HQ66",
+    "promoNote": "基础数据**：2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `HQ66`",
+    "basicSummary": "2024年运营 | 年付约5.6元/月 60GB/月 | 优惠码 `HQ66`",
+    "entryHint": "年付约5.6元/月 60GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "年付约5.6元/月 60GB",
+      "自研客户端 + 第三方订阅导入",
+      "季付及以上 7 折",
+      "原始URL不带Hash，按原文保留。"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "环球梯资料记载年付折合约5.6元/月、60GB/月，IEPL、VLESS及自研与第三方订阅双支持。适合低预算档比较；链接原始格式不因缺少Hash而擅自更改。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-tiziyun",
+    "rank": 30,
+    "name": "梯子云",
+    "slug": "tiziyun",
+    "badge": "收录品牌",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "user-verified",
+    "accentColor": "#4F46E5",
+    "logo": "/images/brands/tiziyun.png",
+    "gsyEvidence": [],
+    "sinceYear": 2025,
+    "affiliateUrl": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+    "altAffiliateUrls": [],
+    "promoCode": "tiziyun",
+    "promoNote": "基础数据**：2025年运营 | 年付约7.4元/月 60GB/月 | 优惠码 `tiziyun`",
+    "basicSummary": "2025年运营 | 年付约7.4元/月 60GB/月 | 优惠码 `tiziyun`",
+    "entryHint": "年付约7.4元/月 60GB/月",
+    "features": [
+      "IEPL专线",
+      "VLESS 协议",
+      "自研全平台客户端（品牌资料强调\"小白用户一键登录即可连接，零门槛上手\"）",
+      "支持通用订阅",
+      "60+ 节点",
+      "2Gbps+ 独立带宽（含 500Mbps 级高峰冗余）",
+      "覆盖香港、日本、新加坡、美国、台湾等核心枢纽",
+      "海外专业技术团队常驻维护",
+      "提供快速响应的在线客服与工单支持",
+      "品牌资料说\"完美解锁 Netflix、Disney+、TikTok 及 ChatGPT / Claude 等高频 AI 生产力工具\""
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "自研客户端 + 第三方订阅（Clash / Shadowrocket 等）",
+    "supportsThirdParty": true,
+    "hasProprietaryClient": true,
+    "plans": [],
+    "historicalPlans": [],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "梯子云资料强调全平台自研客户端与通用订阅双支持，年付折合约7.4元/月、60GB/月，并记录 IEPL、VLESS、60+节点及带宽宣传。适合兼顾新手便利与第三方订阅的用户。",
+    "auditNote": "测速：未提供逐地区测速记录。 AI/流媒体：未提供统一逐项测试数据；基础描述不代表实测。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-lingdongyun",
+    "rank": 31,
+    "name": "灵动云",
+    "slug": "lingdongyun",
+    "badge": "历史档案",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "historical",
+    "accentColor": "#0891B2",
+    "logo": "/images/brands/lingdongyun.png",
+    "gsyEvidence": [],
+    "sinceYear": 2025,
+    "affiliateUrl": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+    "altAffiliateUrls": [],
+    "promoCode": null,
+    "promoNote": "优惠码：未提供",
+    "basicSummary": "",
+    "entryHint": "详见品牌档案",
+    "features": [
+      "IEPL/VLESS 与大流量套餐",
+      "单次流量包和私人定制齐全",
+      "现有实测中主流 AI 解锁表现较好。"
+    ],
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [],
+    "historicalPlans": [
+      {
+        "name": "灵动·拂风",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 20,
+        "trafficRaw": "100G/月",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 20,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·驭浪",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 50,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 50,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·破晓",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 100,
+        "trafficRaw": "700G/月",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 100,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·凌霄",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 180,
+        "trafficRaw": "1.5T/月",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 180,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动云·至尊私人定制",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 620,
+        "trafficRaw": "每月",
+        "trafficGB": null,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 620,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·拂风",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 57,
+        "trafficRaw": "100G/月",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 19,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·驭浪",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 142.5,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 47.5,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·破晓",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 285,
+        "trafficRaw": "700G/月",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 95,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·凌霄",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 513,
+        "trafficRaw": "1.5T/月",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 171,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·拂风",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 108,
+        "trafficRaw": "100G/月",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 18,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·驭浪",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 270,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 45,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·破晓",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 540,
+        "trafficRaw": "700G/月",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 90,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·凌霄",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 972,
+        "trafficRaw": "1.5T/月",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 162,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·拂风",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 204,
+        "trafficRaw": "100G/月",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 17,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·驭浪",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 510,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 42.5,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·破晓",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 1020,
+        "trafficRaw": "700G/月",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 85,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·凌霄",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 1836,
+        "trafficRaw": "1.5T/月",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 153,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·穿云",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 99,
+        "trafficRaw": "70G/月",
+        "trafficGB": 70,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 8.25,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·拂风",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 384,
+        "trafficRaw": "100G/月",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 16,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·驭浪",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 960,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 40,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·破晓",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 1920,
+        "trafficRaw": "700G/月",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 80,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·凌霄",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 3456,
+        "trafficRaw": "1.5T/月",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 144,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·拂风",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 540,
+        "trafficRaw": "100G/月",
+        "trafficGB": 100,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 15,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·驭浪",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 1350,
+        "trafficRaw": "300G/月",
+        "trafficGB": 300,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 37.5,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·破晓",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 2700,
+        "trafficRaw": "700G/月",
+        "trafficGB": 700,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 75,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·凌霄",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 4860,
+        "trafficRaw": "1.5T/月",
+        "trafficGB": 1500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 135,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·闲云（小流量包）",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 199,
+        "trafficRaw": "150G",
+        "trafficGB": 150,
+        "trafficPeriod": "一次性（套餐内流量总额）",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·惊云（标准流量包）",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 499,
+        "trafficRaw": "400G",
+        "trafficGB": 400,
+        "trafficPeriod": "一次性（套餐内流量总额）",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "灵动·飞云（精英流量包）",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 899,
+        "trafficRaw": "800G",
+        "trafficGB": 800,
+        "trafficPeriod": "一次性（套餐内流量总额）",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      }
+    ],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "（2026-07-20/21，珠海联通 9Gbps，60 测速 / 60 解锁）：速度够用级（20–80MB/s）、HTTPS 延迟偏高；OpenAI 各地区基本全解锁（亮点）；TikTok 多失败、新/台 YT 送中、美国01 整节点失败；台湾落地识别偏欧（NF/D+ 识别 ES）。",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": "资料介绍：灵动云是 2025 年开业的 VLESS 专线机场，截图标注 IEPL，套餐覆盖 70G 年付、100G–1.5T 周期流量、单次流量包和私人定制。原资料称有站长测试；本次未取得原始完整证据。 主要特点：IEPL/VLESS 与大流量套餐；单次流量包和私人定制齐全；现有实测中主流 AI 解锁表现较好。 测试摘要：（2026-07-20/21，珠海联通 9Gbps，60 测速 / 60 解锁）：速度够用级（20–80MB/s）、HTTPS 延迟偏高；OpenAI 各地区基本全解锁（亮点）；TikTok 多失败、新/台 YT 送中、美国01 整节点失败；台湾落地识别偏欧（NF/D+ 识别 ES）。"
+    },
+    "description": "灵动云为2026-08-09历史档案，资料记载2025年开业、IEPL及多周期大流量套餐，并保留一次性流量与定制档。2026年7月历史第三方测试摘要显示不同地区及平台表现存在差异。",
+    "auditNote": "档案状态：historical；历史推广入口、价格及服务状态不得默认当前有效。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-langwang",
+    "rank": 32,
+    "name": "浪网",
+    "slug": "langwang",
+    "badge": "历史档案",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "historical",
+    "accentColor": "#0369A1",
+    "logo": null,
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+    "altAffiliateUrls": [],
+    "promoCode": null,
+    "promoNote": "优惠码：未提供",
+    "basicSummary": "",
+    "entryHint": "详见品牌档案",
+    "features": [
+      "IEPL 专线定位",
+      "入门到商业多价格层级",
+      "流量包和定制线路补充非标准需求。"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IEPL专线"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [],
+    "historicalPlans": [
+      {
+        "name": "浪网 高端",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 120,
+        "trafficRaw": "800G",
+        "trafficGB": 800,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 120,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 商业",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 200,
+        "trafficRaw": "2000G",
+        "trafficGB": 2000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 200,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 定制线路包",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 640,
+        "trafficRaw": "500G",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 640,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 进阶",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 70,
+        "trafficRaw": "450G",
+        "trafficGB": 450,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 70,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 入门",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 30,
+        "trafficRaw": "未注明",
+        "trafficGB": null,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 30,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 高端",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 342,
+        "trafficRaw": "800G",
+        "trafficGB": 800,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 114,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 商业",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 570,
+        "trafficRaw": "2000G",
+        "trafficGB": 2000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 190,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 进阶",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 199.5,
+        "trafficRaw": "450G",
+        "trafficGB": 450,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 66.5,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 入门",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 85.5,
+        "trafficRaw": "每月",
+        "trafficGB": null,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 28.5,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 高端",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 648,
+        "trafficRaw": "800G",
+        "trafficGB": 800,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 108,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 商业",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 1080,
+        "trafficRaw": "2000G",
+        "trafficGB": 2000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 180,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 进阶",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 378,
+        "trafficRaw": "450G",
+        "trafficGB": 450,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 63,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 入门",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 162,
+        "trafficRaw": "每月",
+        "trafficGB": null,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 27,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 高端",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 1224,
+        "trafficRaw": "800G",
+        "trafficGB": 800,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 102,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 商业",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 2040,
+        "trafficRaw": "2000G",
+        "trafficGB": 2000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 170,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 年付标准",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 119,
+        "trafficRaw": "80G",
+        "trafficGB": 80,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 9.92,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 进阶",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 714,
+        "trafficRaw": "450G",
+        "trafficGB": 450,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 59.5,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 入门",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 306,
+        "trafficRaw": "每月",
+        "trafficGB": null,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25.5,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 高端",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 2304,
+        "trafficRaw": "800G",
+        "trafficGB": 800,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 96,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 商业",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 3840,
+        "trafficRaw": "2000G",
+        "trafficGB": 2000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 160,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 进阶",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 1344,
+        "trafficRaw": "450G",
+        "trafficGB": 450,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 56,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 入门",
+        "cycle": "biennial",
+        "cycleLabel": "两年付",
+        "priceCNY": 576,
+        "trafficRaw": "每月",
+        "trafficGB": null,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 24,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 高端",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 3240,
+        "trafficRaw": "800G",
+        "trafficGB": 800,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 90,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 商业",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 5400,
+        "trafficRaw": "2000G",
+        "trafficGB": 2000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 150,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 进阶",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 1890,
+        "trafficRaw": "450G",
+        "trafficGB": 450,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 52.5,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 入门",
+        "cycle": "triennial",
+        "cycleLabel": "三年付",
+        "priceCNY": 810,
+        "trafficRaw": "每月",
+        "trafficGB": null,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 22.5,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 小流量包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 239,
+        "trafficRaw": "180G",
+        "trafficGB": 180,
+        "trafficPeriod": "一次性（套餐内流量总额）",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 标准流量包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 569,
+        "trafficRaw": "450G",
+        "trafficGB": 450,
+        "trafficPeriod": "一次性（套餐内流量总额）",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      },
+      {
+        "name": "浪网 精英流量包",
+        "cycle": "onetime",
+        "cycleLabel": "一次性付费",
+        "priceCNY": 1099,
+        "trafficRaw": "900G",
+        "trafficGB": 900,
+        "trafficPeriod": "一次性（套餐内流量总额）",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": null,
+        "isHistorical": true
+      }
+    ],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "原资料标注未实测，无法给出按地区的速度、延迟或晚高峰结果。",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": "尚缺字段：入门档流量确认、设备限制、节点地区、具体协议、支付方式、客户端、试用/退款规则、速度与解锁实测。"
+    },
+    "description": "浪网为2026-08-09历史档案，资料标注 IEPL，保留入门、进阶、高端、商业档及多种付费周期、一次性包和定制线路。入门档流量原文带遮挡标记，其余可见字段保留；未提供可比较的性能测试。",
+    "auditNote": "档案状态：historical；历史推广入口、价格及服务状态不得默认当前有效。",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "brand-bianyuanjiedian",
+    "rank": 33,
+    "name": "边缘节点",
+    "slug": "bianyuanjiedian",
+    "badge": "历史档案",
+    "isPrimary": false,
+    "isFeatured": false,
+    "archiveStatus": "historical",
+    "accentColor": "#334155",
+    "logo": "/images/brands/bianyuanjiedian.webp",
+    "gsyEvidence": [],
+    "sinceYear": null,
+    "affiliateUrl": "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG",
+    "altAffiliateUrls": [],
+    "promoCode": "TH888",
+    "promoNote": "优惠码：TH888（8 折）",
+    "basicSummary": "",
+    "entryHint": "详见品牌档案",
+    "features": [
+      "多线路自动分配定位",
+      "年付小包和多档流量可选",
+      "提供新用户优惠码。"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "lineTypes": [
+      "IPLC专线",
+      "高速直连"
+    ],
+    "clientPolicy": "待核实",
+    "supportsThirdParty": false,
+    "hasProprietaryClient": false,
+    "plans": [],
+    "historicalPlans": [
+      {
+        "name": "限时月付",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 15,
+        "trafficRaw": "72G",
+        "trafficGB": 72,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 15,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·标准",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 25,
+        "trafficRaw": "120G",
+        "trafficGB": 120,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 25,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·进阶",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 50,
+        "trafficRaw": "250G",
+        "trafficGB": 250,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 50,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·高级",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 100,
+        "trafficRaw": "500G",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 100,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·极限",
+        "cycle": "monthly",
+        "cycleLabel": "月付",
+        "priceCNY": 200,
+        "trafficRaw": "1000G",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 200,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·标准",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 70,
+        "trafficRaw": "120G",
+        "trafficGB": 120,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 23.33,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·进阶",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 145,
+        "trafficRaw": "250G",
+        "trafficGB": 250,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 48.33,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·高级",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 290,
+        "trafficRaw": "500G",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 96.67,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·极限",
+        "cycle": "quarterly",
+        "cycleLabel": "季付",
+        "priceCNY": 580,
+        "trafficRaw": "1000G",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 193.33,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·标准",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 130,
+        "trafficRaw": "120G",
+        "trafficGB": 120,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 21.67,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·进阶",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 280,
+        "trafficRaw": "250G",
+        "trafficGB": 250,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 46.67,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·高级",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 580,
+        "trafficRaw": "500G",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 96.67,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·极限",
+        "cycle": "semiannual",
+        "cycleLabel": "半年付",
+        "priceCNY": 1150,
+        "trafficRaw": "1000G",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 191.67,
+        "isHistorical": true
+      },
+      {
+        "name": "限时年付",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 108,
+        "trafficRaw": "45G",
+        "trafficGB": 45,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 9,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·标准",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 270,
+        "trafficRaw": "120G",
+        "trafficGB": 120,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 22.5,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·进阶",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 570,
+        "trafficRaw": "250G",
+        "trafficGB": 250,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 47.5,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·高级",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 1100,
+        "trafficRaw": "500G",
+        "trafficGB": 500,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 91.67,
+        "isHistorical": true
+      },
+      {
+        "name": "极界·极限",
+        "cycle": "annual",
+        "cycleLabel": "年付",
+        "priceCNY": 2300,
+        "trafficRaw": "1000G",
+        "trafficGB": 1000,
+        "trafficPeriod": "每月",
+        "isAnnualTotalPool": false,
+        "monthlyEquivalent": 191.67,
+        "isHistorical": true
+      }
+    ],
+    "hasFullPlanTable": false,
+    "lowestMonthly": null,
+    "lowestAnnual": null,
+    "lowestOnetime": null,
+    "speedtestText": [],
+    "speedtestNote": "未提供逐地区测速文字记录",
+    "measuredScreenshot": null,
+    "aiStreaming": {
+      "supported": [],
+      "nodeDependent": [],
+      "note": ""
+    },
+    "description": "",
+    "auditNote": "",
+    "updatedAt": "2026-12-01"
+  }
+]

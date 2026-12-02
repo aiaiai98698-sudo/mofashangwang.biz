@@ -1,0 +1,32 @@
+id,pillar,url,primary_keyword,priority,cluster,baseline_cn,upgraded_cn,internal_links,status
+rec-clash,/recommend/,/recommend/clash.html,Clash兼容机场,S,Clash与第三方订阅集群,394,1226,33,已通过验收
+rec-budget,/recommend/,/recommend/budget.html,低预算性价比机场,S,学生与低预算集群,396,851,24,已通过验收
+rec-iepl,/recommend/,/recommend/iepl.html,IEPL专线老牌机场,S,老牌专线机场集群,298,765,17,已通过验收
+prc-monthly,/pricing/,/pricing/monthly.html,月付机场套餐排行,S,月付套餐与大流量集群,280,729,29,已通过验收
+prc-annual,/pricing/,/pricing/annual.html,年付机场套餐排行,S,年付轻量与总量池集群,285,711,18,已通过验收
+prc-onetime,/pricing/,/pricing/onetime.html,不限时一次性流量套餐,S,不限时与容灾热备集群,298,764,14,已通过验收
+scn-ai,/scenarios/,/scenarios/ai-office.html,ChatGPT与Claude网络环境,A,AI办公防降智集群,410,820,12,已通过验收
+scn-stream,/scenarios/,/scenarios/streaming.html,Netflix与4K流媒体机场,A,流媒体与客厅大屏集群,289,587,4,已通过验收
+scn-remote,/scenarios/,/scenarios/remote-work.html,远程办公与软路由多设备,A,远程办公与多端容灾集群,218,543,19,已通过验收
+scn-budget,/scenarios/,/scenarios/budget-backup.html,学生轻度与备用机场方案,A,轻度备用组合集群,241,459,13,已通过验收
+cli-win,/clients/,/clients/windows.html,Windows代理客户端Clash Verge Rev,A,Windows客户端与TUN集群,306,630,8,已通过验收
+cli-android,/clients/,/clients/android.html,Android代理客户端v2rayNG,A,Android客户端与保活集群,246,508,3,已通过验收
+cli-ios,/clients/,/clients/ios.html,iOS代理客户端Shadowrocket,A,iOS客户端与小火箭集群,271,581,3,已通过验收
+cli-mac,/clients/,/clients/macos.html,macOS代理客户端M芯片,A,macOS芯片架构与终端集群,243,397,2,已通过验收
+cli-linux,/clients/,/clients/linux.html,Linux代理客户端v2rayA,B,Linux桌面与服务器代理集群,183,279,2,已通过验收
+cli-openwrt,/clients/,/clients/openwrt.html,OpenWrt软路由OpenClash与Nikki,A,OpenWrt透明代理集群,304,442,4,已通过验收
+net-lines,/network/,/network/lines.html,IEPL与IPLC专线区别,A,跨境线路与原生IP集群,495,608,3,已通过验收
+net-proto,/network/,/network/protocols.html,VLESS与Hysteria 2协议对比,A,现代代理协议集群,425,553,5,已通过验收
+net-nodes,/network/,/network/nodes.html,香港新加坡日本美国节点延迟,A,节点地区与策略组集群,404,504,5,已通过验收
+net-perf,/network/,/network/performance.html,机场测速Mbps与RTT解读,B,性能指标与自测方法集群,408,597,2,已通过验收
+net-basics,/network/,/network/basics.html,DNS Fake-IP与TUN模式原理,B,DNS与规则分流集群,324,519,2,已通过验收
+net-glossary,/network/,/network/glossary.html,魔法上网网络术语字典,B,网络实体术语集群,504,745,13,已通过验收
+st-what,/start/,/start/what-is-magicnet.html,魔法上网是什么意思,A,新手概念启蒙集群,665,644,10,已通过验收
+st-vpn,/start/,/start/vpn-vs-airport.html,VPN和机场有什么区别,A,VPN与机场区别集群,500,542,4,已通过验收
+st-sub,/start/,/start/nodes-subscriptions-clients.html,节点订阅链接和客户端是什么,B,订阅导入与上手集群,598,663,5,已通过验收
+st-buy,/start/,/start/buying-basics.html,新手怎么买机场套餐避坑,A,新手首单避坑集群,527,516,7,已通过验收
+lab-meth,/lab/,/lab/methodology.html,机场测速方法与数据治理规范,B,测速方法与冲突归档集群,597,729,2,已通过验收
+tr-conn,/troubleshooting/,/troubleshooting/connection.html,机场节点全部超时连不上怎么办,A,节点超时与卡顿排错集群,297,460,2,已通过验收
+tr-sub,/troubleshooting/,/troubleshooting/subscription.html,Clash订阅更新失败怎么办,A,订阅报错与格式兼容集群,254,446,6,已通过验收
+tr-dns,/troubleshooting/,/troubleshooting/dns-tun.html,开启TUN断网与DNS冲突解决,B,DNS与系统代理修复集群,248,449,2,已通过验收
+sec-free,/security/,/security/free-vpn-risks.html,免费VPN与免费机场风险,A,免费VPN隐患与替代集群,315,537,7,已通过验收

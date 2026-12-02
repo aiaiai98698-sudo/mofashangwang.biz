@@ -1,0 +1,32 @@
+id,primary_keyword,search_intent,pillar,url,priority
+rec-clash,Clash兼容机场,商业选型/客户端兼容,/recommend/,/recommend/clash.html,S
+rec-budget,低预算性价比机场,商业选型/预算对比,/recommend/,/recommend/budget.html,S
+rec-iepl,IEPL专线老牌机场,商业选型/专线稳定,/recommend/,/recommend/iepl.html,S
+prc-monthly,月付机场套餐排行,价格比较/低风险首单,/pricing/,/pricing/monthly.html,S
+prc-annual,年付机场套餐排行,价格比较/重置周期,/pricing/,/pricing/annual.html,S
+prc-onetime,不限时一次性流量套餐,价格比较/备用热备,/pricing/,/pricing/onetime.html,S
+scn-ai,ChatGPT与Claude网络环境,场景配置/AI防风控,/scenarios/,/scenarios/ai-office.html,A
+scn-stream,Netflix与4K流媒体机场,场景配置/流媒体解锁,/scenarios/,/scenarios/streaming.html,A
+scn-remote,远程办公与软路由多设备,场景配置/开发者与家庭,/scenarios/,/scenarios/remote-work.html,A
+scn-budget,学生轻度与备用机场方案,场景配置/低预算组合,/scenarios/,/scenarios/budget-backup.html,A
+cli-win,Windows代理客户端Clash Verge Rev,软件下载/系统教程,/clients/,/clients/windows.html,A
+cli-android,Android代理客户端v2rayNG,软件下载/安卓保活,/clients/,/clients/android.html,A
+cli-ios,iOS代理客户端Shadowrocket,软件下载/海外ID安全,/clients/,/clients/ios.html,A
+cli-mac,macOS代理客户端M芯片,软件下载/终端代理,/clients/,/clients/macos.html,A
+cli-linux,Linux代理客户端v2rayA,软件下载/无桌面WebUI,/clients/,/clients/linux.html,B
+cli-openwrt,OpenWrt软路由OpenClash与Nikki,软路由部署/透明代理,/clients/,/clients/openwrt.html,A
+net-lines,IEPL与IPLC专线区别,技术原理/线路架构,/network/,/network/lines.html,A
+net-proto,VLESS与Hysteria 2协议对比,技术原理/协议对比,/network/,/network/protocols.html,A
+net-nodes,香港新加坡日本美国节点延迟,技术原理/地区选点,/network/,/network/nodes.html,A
+net-perf,机场测速Mbps与RTT解读,技术原理/性能指标,/network/,/network/performance.html,B
+net-basics,DNS Fake-IP与TUN模式原理,技术原理/本地分流,/network/,/network/basics.html,B
+net-glossary,魔法上网网络术语字典,实体速查/术语定义,/network/,/network/glossary.html,B
+st-what,魔法上网是什么意思,零基础概念/术语入门,/start/,/start/what-is-magicnet.html,A
+st-vpn,VPN和机场有什么区别,产品形态对比/选型,/start/,/start/vpn-vs-airport.html,A
+st-sub,节点订阅链接和客户端是什么,零基础配置/首次上手,/start/,/start/nodes-subscriptions-clients.html,B
+st-buy,新手怎么买机场套餐避坑,消费入门/首单风控,/start/,/start/buying-basics.html,A
+lab-meth,机场测速方法与数据治理规范,方法论/证据透明,/lab/,/lab/methodology.html,B
+tr-conn,机场节点全部超时连不上怎么办,故障排查/连接恢复,/troubleshooting/,/troubleshooting/connection.html,A
+tr-sub,Clash订阅更新失败怎么办,故障排查/订阅导入,/troubleshooting/,/troubleshooting/subscription.html,A
+tr-dns,开启TUN断网与DNS冲突解决,故障排查/DNS与TUN,/troubleshooting/,/troubleshooting/dns-tun.html,B
+sec-free,免费VPN与免费机场风险,风险预警/低价替代,/security/,/security/free-vpn-risks.html,A

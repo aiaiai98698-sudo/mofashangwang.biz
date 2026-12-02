@@ -1,0 +1,76 @@
+{
+  "updatedAt": "2026-12-01",
+  "relations": [
+    {
+      "from": "/start/",
+      "relation": "leads_to",
+      "to": [
+        "/clients/",
+        "/network/",
+        "/recommend/"
+      ]
+    },
+    {
+      "from": "/recommend/",
+      "relation": "compares_entities_in",
+      "to": [
+        "/brands/",
+        "/pricing/",
+        "/tools/"
+      ]
+    },
+    {
+      "from": "/pricing/",
+      "relation": "calculates_with",
+      "to": [
+        "/tools/",
+        "/brands/guangsuyun.html",
+        "/brands/xiaoming-cloud.html"
+      ]
+    },
+    {
+      "from": "/clients/",
+      "relation": "checks_compatibility_with",
+      "to": [
+        "/recommend/clash.html",
+        "/tools/",
+        "/troubleshooting/subscription.html"
+      ]
+    },
+    {
+      "from": "/network/",
+      "relation": "evidenced_by",
+      "to": [
+        "/lab/",
+        "/brands/guangsuyun.html"
+      ]
+    },
+    {
+      "from": "/scenarios/",
+      "relation": "verified_by",
+      "to": [
+        "/lab/",
+        "/pricing/onetime.html",
+        "/recommend/"
+      ]
+    },
+    {
+      "from": "/troubleshooting/",
+      "relation": "escalates_to",
+      "to": [
+        "/tools/",
+        "/security/",
+        "/clients/"
+      ]
+    },
+    {
+      "from": "/security/",
+      "relation": "alternatives_in",
+      "to": [
+        "/brands/",
+        "/pricing/onetime.html",
+        "/recommend/"
+      ]
+    }
+  ]
+}

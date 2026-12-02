@@ -1,0 +1,12 @@
+priority,pillar_id,url,primary_keyword,search_intent,page_type,baseline_cn,upgraded_cn,internal_links
+S,recommend,/recommend/,机场推荐,商业决策 / 选型比较,商业推荐与选型 Pillar,590,2636,60
+S,start,/start/,魔法上网教程,信息型 / 零基础入门,教程与知识百科 Pillar,532,1781,14
+S,pricing,/pricing/,机场套餐价格,商业比较 / 成本核算,价格与套餐 Pillar,179,583,27
+S,clients,/clients/,魔法上网软件,工具选型 / 下载配置,软件与客户端 Pillar,350,1146,15
+A,network,/network/,IEPL专线与VLESS协议,信息型 / 技术原理,网络技术与线路 Pillar,268,1352,9
+A,scenarios,/scenarios/,AI办公网络,场景匹配 / AI与流媒体,场景解决方案 Pillar,230,1085,13
+A,brands,/brands/,机场品牌库,品牌检索 / 评测入口,品牌数据库检索 Pillar,359,999,11
+A,lab,/lab/,机场测速报告,实测证据 / 性能解读,数据与观测台 Pillar,419,935,20
+B,troubleshooting,/troubleshooting/,机场连接不上怎么办,问题排查 / 排错步骤,故障诊断 Pillar,232,1010,10
+B,security,/security/,机场风险与免费VPN隐患,风险评估 / 替代迁移,风险与替代 Pillar,485,1062,9
+B,tools,/tools/,机场套餐计算器,交互计算 / 客观筛选,交互工具 Pillar,220,637,4

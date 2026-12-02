@@ -1,0 +1,95 @@
+url,page_type,title,canonical_ok,depth_all,depth_main,inbound_all,inbound_main,outbound_main
+/,home,"魔法上网指南｜网络代理、机场推荐、客户端与技术百科",yes,0,0,93,0,56
+/about/,governance,"关于魔法上网（MagicNet Atlas）｜站点定位、联系与治理信息",yes,1,1,93,2,3
+/about/affiliate-disclosure.html,governance,"商业推广披露说明｜联盟链接与主推品牌利益关系透明声明",yes,1,1,7,4,0
+/about/editorial-policy.html,governance,"编辑与数据核实政策｜MagicNet Atlas 内容质量与事实核查标准",yes,1,1,8,5,0
+/about/privacy.html,governance,"隐私声明｜MagicNet Atlas 本地存储与数据收集说明",yes,1,1,5,3,0
+/articles/,pillar,"三级长尾实战教程与深度研究文章中心｜配置、测算、防风控与排错实战",yes,1,1,93,2,21
+/articles/annual-99-vs-xiaoming-365.html,article,"光速云轻量版（¥99/年）与小明 Cloud 365天总量档同口径深度对比",yes,2,2,16,7,4
+/articles/clash-verge-tun-fix.html,article,"Windows Clash Verge Rev 服务模式安装失败与 TUN 断网修复手册",yes,2,2,15,5,2
+/articles/claude-anti-ban-node-guide.html,article,"Claude 频繁封号与风控怎么规避？固定单区节点、分流策略与浏览器隔离实战",yes,2,2,16,6,9
+/articles/guangsuyun-clash-verge-guide.html,article,"光速云 Clash Verge Rev 订阅导入与 AI 分流规则配置实战教程",yes,2,2,20,8,5
+/articles/hysteria2-udp-qos-fix.html,article,"校园网与移动宽带下 Hysteria 2 掉速怎么办？UDP QoS 识别与协议切换指南",yes,2,2,20,4,7
+/articles/onetime-247gb-cost-analysis.html,article,"247GB 一次性不限时流量包划算吗？按不同月均用量的真实成本与时长测算",yes,2,2,15,6,8
+/articles/openwrt-nikki-migration.html,article,"OpenWrt 24.10 安装 Nikki 替代 OpenClash 迁移要点与 nftables 配置指南",yes,2,2,14,7,6
+/articles/shadowrocket-ai-rules.html,article,"iOS Shadowrocket（小火箭）规则分流实战：国内直连与 ChatGPT/Claude 锁区配置",yes,2,2,17,6,3
+/brands/,pillar,"全部 33 家机场品牌数据库｜按价格、协议、线路、客户端与实测证据筛选",yes,1,1,93,46,37
+/brands/bianyuanjiedian.html,brand,"边缘节点品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,35,6,7
+/brands/dalaoyun.html,brand,"大佬云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,41,9,10
+/brands/ermaoyun.html,brand,"二猫云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,50,19,8
+/brands/feimaoyun.html,brand,"飞猫云深度评测与套餐价格｜优惠码 flycat888 · 学生年付84元与专属客户端解析",yes,1,1,48,40,5
+/brands/firefly.html,brand,"Firefly品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,38,6,8
+/brands/guangnianti.html,brand,"光年梯品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,36,4,10
+/brands/guangsuyun.html,brand,"光速云深度评测与套餐价格｜优惠码 AMM · IEPL/IPLC 专线、Clash 兼容与 7 档实测全解析",yes,1,1,72,66,18
+/brands/huanqiuti.html,brand,"环球梯品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,35,3,10
+/brands/jilianyun.html,brand,"极连云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,36,4,10
+/brands/kexinyun.html,brand,"可信云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,36,4,10
+/brands/kuaili.html,brand,"快狸品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,45,14,10
+/brands/langwang.html,brand,"浪网品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,35,6,7
+/brands/lingdongyun.html,brand,"灵动云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,35,6,7
+/brands/lingmaowangluo.html,brand,"灵猫网络品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,41,9,8
+/brands/liulianyun.html,brand,"榴莲云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,35,3,10
+/brands/muguangjiasu.html,brand,"暮光加速深度评测与套餐价格｜优惠码 muguang5555 · BGP 专线、全平台与 1500GB 大流量分析",yes,1,1,48,40,6
+/brands/quanqiuyun.html,brand,"全球云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,41,9,8
+/brands/shandianshu.html,brand,"闪电鼠品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,35,3,10
+/brands/shanyue.html,brand,"闪跃品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,38,6,8
+/brands/shenxingjiasu.html,brand,"神行加速品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,34,2,10
+/brands/sogoyun.html,brand,"SOGO云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,38,6,8
+/brands/sujie.html,brand,"速界品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,44,12,10
+/brands/tiziyun.html,brand,"梯子云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,39,7,10
+/brands/u1s1.html,brand,"U1S1品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,41,9,8
+/brands/weifengwangluo.html,brand,"微风网络深度评测与套餐价格｜优惠码 flat888 · IEPL 专线、200GB 起步月付与不限时分析",yes,1,1,47,39,6
+/brands/weituyun.html,brand,"唯兔云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,48,16,8
+/brands/wuyoulianjie.html,brand,"无忧链接品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,45,13,10
+/brands/xiaoming-cloud.html,brand,"小明 Cloud品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,50,20,10
+/brands/xingdaomeng.html,brand,"星岛梦深度评测与套餐价格｜优惠码 nmw888 · 2020老牌 IEPL 专线与三档不限时包解析",yes,1,1,45,13,4
+/brands/yifanyun.html,brand,"一翻云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,42,11,8
+/brands/yinxingren.html,brand,"隐形人品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,1,1,42,10,8
+/brands/yunjiexian.html,brand,"云界线品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,35,3,10
+/brands/yuzhouyun.html,brand,"宇宙云品牌档案与评测｜套餐价格、线路协议、客户端兼容与数据核实",yes,2,2,36,7,7
+/clients/,pillar,"2026 第三方代理客户端知识库｜六大操作系统 20 款软件选型、三大内核与安全指南",yes,1,1,93,16,18
+/clients/android.html,secondary,"Android 安卓代理客户端指南｜v2rayNG、FlClash、Hiddify、Karing 下载与防杀后台",yes,2,2,27,22,3
+/clients/ios.html,secondary,"iPhone / iPad (iOS) 代理客户端指南｜Shadowrocket、Stash、Quantumult X、Surge 选型与账号安全",yes,2,2,32,27,4
+/clients/linux.html,secondary,"Linux 代理客户端指南｜DEB/RPM/AppImage 桌面端与无桌面主机 v2rayA WebUI 方案",yes,2,2,7,2,2
+/clients/macos.html,secondary,"macOS 苹果电脑代理客户端指南｜区分 Apple Silicon (M芯片) 与 Intel、终端代理配置",yes,2,2,9,4,2
+/clients/openwrt.html,secondary,"OpenWrt / 软路由代理客户端指南｜OpenClash、PassWall2、Nikki、HomeProxy 架构对比",yes,2,2,14,10,5
+/clients/windows.html,secondary,"Windows 代理客户端指南｜Clash Verge Rev、v2rayN、FlClash 下载、TUN 配置与避坑",yes,1,1,36,31,9
+/compare/,pillar,"机场品牌横向比较中心｜33 家品牌同口径参数对照、核心对比专题与交互对比工具",yes,1,1,93,7,18
+/compare/clash-vs-proprietary-clients.html,compare,"第三方订阅机场 vs 专属客户端机场选型对比｜光速云/小明 vs 隐形人/飞猫云",yes,2,2,11,4,9
+/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,compare,"光速云 vs 暮光加速 vs 飞猫云｜20-25 元主力档机场六维深度横评与选型指南",yes,2,2,42,6,6
+/compare/guangsuyun-vs-xingdaomeng.html,compare,"光速云 vs 星岛梦｜两家 2020 年运营资料老牌 IEPL 专线机场深度对比",yes,2,2,10,6,4
+/lab/,pillar,"网络实验室｜Performance Monitoring Report、AI/流媒体可用性矩阵与原始测速证据",yes,1,1,93,13,20
+/lab/methodology.html,secondary,"测试方法与数据治理规范｜measured、vendor、commercial、editorial 四级标准",yes,2,2,5,5,2
+/network/,pillar,"网络技术百科｜IEPL/IPLC线路、VLESS/Hysteria 2协议、节点物理延迟与DNS/TUN深度指南",yes,1,1,93,10,10
+/network/basics.html,secondary,"网络基础｜DNS、Fake-IP、系统代理、TUN 虚拟网卡与规则分流原理解析",yes,1,1,10,6,2
+/network/glossary.html,secondary,"网络技术术语字典｜魔法上网、代理协议、线路、内核与计费核心实体词典",yes,1,1,8,3,12
+/network/lines.html,secondary,"线路百科｜IEPL、IPLC、BGP 中转、直连线路与原生 IP 工程解析",yes,1,1,12,8,3
+/network/nodes.html,secondary,"节点知识百科｜香港、台湾、日本、新加坡、美国节点延迟基线与场景分工",yes,1,1,11,6,5
+/network/performance.html,secondary,"网络性能与测速方法｜RTT 延迟、Mbps 换算、抖动、丢包与流量倍率详解",yes,1,1,12,7,2
+/network/protocols.html,secondary,"协议百科｜VLESS、VMess、Trojan、Shadowsocks、Hysteria 2 深度技术对比",yes,1,1,11,8,5
+/pricing/,pillar,"机场套餐价格数据库｜月付、年付、一次性不限时全景对比、成本核算模型与避坑指南",yes,1,1,93,41,25
+/pricing/annual.html,secondary,"年付机场套餐排行榜｜区分每月重置流量与全年总流量池的深度指南",yes,2,2,12,10,17
+/pricing/monthly.html,secondary,"月付机场套餐排行榜｜低风险月付实付价格、流量与每 GB 成本全对比",yes,2,2,9,7,16
+/pricing/onetime.html,secondary,"一次性不限时流量套餐排行榜｜低频用户与主力机场容灾热备选型指南",yes,1,1,14,11,13
+/recommend/,pillar,"2026 机场推荐综合指南｜13 家重点商业品牌深度横评、五维选型方法论与避坑全攻略",yes,1,1,93,10,47
+/recommend/budget.html,secondary,"低预算与高性价比机场选型指南｜学生党、轻度用户与平价套餐避坑全攻略",yes,2,2,7,4,21
+/recommend/clash.html,secondary,"Clash 兼容机场推荐｜明确支持 Clash Verge Rev、Shadowrocket 与 OpenClash 的品牌全解析",yes,1,1,33,27,25
+/recommend/iepl.html,secondary,"IEPL / IPLC 专线与老牌机场选型指南｜注重晚高峰稳定性与长期运营资料",yes,2,2,13,5,11
+/scenarios/,pillar,"使用场景解决方案｜AI 办公防风控、4K 流媒体、远程办公软路由与低预算备用全攻略",yes,1,1,93,7,17
+/scenarios/ai-office.html,secondary,"AI 办公网络指南｜ChatGPT、Claude、Gemini 节点分流、风控避坑与品牌参考",yes,1,1,11,8,13
+/scenarios/budget-backup.html,secondary,"学生轻度、低预算与备用网络方案｜年付轻量包与不限时流量包最优组合",yes,1,1,8,5,11
+/scenarios/remote-work.html,secondary,"远程办公、开发者与多设备家庭网络方案｜TUN 模式与 OpenWrt 软路由实战",yes,1,1,6,3,14
+/scenarios/streaming.html,secondary,"流媒体网络指南｜Netflix、YouTube 4K、Disney+、HBO Max 与 TikTok 解锁条件",yes,1,1,7,4,4
+/security/,pillar,"风险与安全指南｜机场财务风控、隐私边界、免费 VPN 隐患与跑路甄别标准",yes,1,1,93,7,9
+/security/free-vpn-risks.html,secondary,"免费 VPN 与免费机场风险分析｜带宽成本结构、隐私隐患与低成本替代方案",yes,2,2,5,5,7
+/sitemap/,governance,"HTML 网站地图｜魔法上网（MagicNet Atlas）全站栏目与 33 家品牌索引",yes,1,1,93,1,92
+/start/,pillar,"魔法上网入门指南｜零基础学习路线、底层原理、配置实战与避坑全书",yes,1,1,93,7,24
+/start/buying-basics.html,secondary,"零基础选购与消费入门｜月付、年付、不限时怎么选及下单前 6 项核验清单",yes,1,1,6,4,6
+/start/nodes-subscriptions-clients.html,secondary,"节点、订阅链接与客户端是什么？新手 5 分钟完成首次配置全流程",yes,1,1,7,6,5
+/start/vpn-vs-airport.html,secondary,"VPN、机场、代理与加速器的核心区别｜四类工具选型与场景边界",yes,1,1,6,4,4
+/start/what-is-magicnet.html,secondary,"魔法上网是什么意思？与科学上网的关系、加密原理与新手术语入门",yes,1,1,6,3,10
+/tools/,pillar,"消费决策工具箱｜需求匹配、成本计算、不限时估算、多品牌对比与排错树",yes,1,1,93,57,9
+/troubleshooting/,pillar,"故障诊断与帮助中心｜节点超时、订阅失败、DNS 与 TUN 模式系统排查手册",yes,1,1,93,7,8
+/troubleshooting/connection.html,secondary,"网络连接不上与节点超时排查指南｜系统时间、流量余额、端口冲突与跨网诊断",yes,1,1,7,5,2
+/troubleshooting/dns-tun.html,secondary,"DNS 异常、系统代理残留与 TUN 模式冲突排查指南｜Windows/macOS/OpenWrt 修复",yes,1,1,18,12,2
+/troubleshooting/subscription.html,secondary,"订阅更新失败与客户端导入报错排查指南｜Timeout、YAML 报错与内核兼容修复",yes,1,1,16,9,5

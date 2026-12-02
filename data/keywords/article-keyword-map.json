@@ -1,0 +1,150 @@
+{
+  "updatedAt": "2026-12-01",
+  "articles": [
+    {
+      "id": "L3-01",
+      "file": "docs/articles/guangsuyun-clash-verge-guide.md",
+      "url": "/articles/guangsuyun-clash-verge-guide.html",
+      "parent": "/recommend/clash.html",
+      "type": "How-to",
+      "kw": "光速云 Clash Verge Rev 教程",
+      "priority": "S",
+      "cn": 797,
+      "links": 8,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "L3-02",
+      "file": "docs/articles/annual-99-vs-xiaoming-365.md",
+      "url": "/articles/annual-99-vs-xiaoming-365.html",
+      "parent": "/pricing/annual.html",
+      "type": "Comparison",
+      "kw": "光速云99元年付对比小明365天",
+      "priority": "S",
+      "cn": 847,
+      "links": 6,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "L3-03",
+      "file": "docs/articles/onetime-247gb-cost-analysis.md",
+      "url": "/articles/onetime-247gb-cost-analysis.html",
+      "parent": "/pricing/onetime.html",
+      "type": "Data Research",
+      "kw": "247GB一次性不限时流量包划算吗",
+      "priority": "S",
+      "cn": 641,
+      "links": 9,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "L3-04",
+      "file": "docs/articles/claude-anti-ban-node-guide.md",
+      "url": "/articles/claude-anti-ban-node-guide.html",
+      "parent": "/scenarios/ai-office.html",
+      "type": "Scenario Solution",
+      "kw": "Claude防封号节点锁区配置",
+      "priority": "S",
+      "cn": 622,
+      "links": 9,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "L3-05",
+      "file": "docs/articles/clash-verge-tun-fix.md",
+      "url": "/articles/clash-verge-tun-fix.html",
+      "parent": "/clients/windows.html",
+      "type": "Troubleshooting",
+      "kw": "Windows Clash Verge Rev TUN断网修复",
+      "priority": "A",
+      "cn": 397,
+      "links": 2,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "L3-06",
+      "file": "docs/articles/openwrt-nikki-migration.md",
+      "url": "/articles/openwrt-nikki-migration.html",
+      "parent": "/clients/openwrt.html",
+      "type": "How-to",
+      "kw": "OpenWrt 24.10 Nikki替代OpenClash",
+      "priority": "A",
+      "cn": 441,
+      "links": 6,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "L3-07",
+      "file": "docs/articles/shadowrocket-ai-rules.md",
+      "url": "/articles/shadowrocket-ai-rules.html",
+      "parent": "/clients/ios.html",
+      "type": "How-to",
+      "kw": "Shadowrocket小火箭AI分流规则",
+      "priority": "A",
+      "cn": 483,
+      "links": 4,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "L3-08",
+      "file": "docs/articles/hysteria2-udp-qos-fix.md",
+      "url": "/articles/hysteria2-udp-qos-fix.html",
+      "parent": "/network/protocols.html",
+      "type": "Troubleshooting",
+      "kw": "校园网Hysteria 2掉速UDP QoS解决",
+      "priority": "A",
+      "cn": 432,
+      "links": 7,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "CMP-01",
+      "file": "docs/compare/guangsuyun-vs-muguang-vs-feimaoyun.md",
+      "url": "/compare/guangsuyun-vs-muguang-vs-feimaoyun.html",
+      "parent": "/recommend/",
+      "type": "Comparison",
+      "kw": "光速云 vs 暮光加速 vs 飞猫云",
+      "priority": "S",
+      "cn": 526,
+      "links": 8,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "CMP-02",
+      "file": "docs/compare/guangsuyun-vs-xingdaomeng.md",
+      "url": "/compare/guangsuyun-vs-xingdaomeng.html",
+      "parent": "/recommend/iepl.html",
+      "type": "Comparison",
+      "kw": "光速云 vs 星岛梦 2020老牌IEPL对比",
+      "priority": "S",
+      "cn": 474,
+      "links": 6,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "CMP-03",
+      "file": "docs/compare/clash-vs-proprietary-clients.md",
+      "url": "/compare/clash-vs-proprietary-clients.html",
+      "parent": "/recommend/clash.html",
+      "type": "Commercial Investigation",
+      "kw": "第三方订阅机场 vs 专属客户端机场",
+      "priority": "A",
+      "cn": 520,
+      "links": 10,
+      "status": "已通过验收",
+      "updatedAt": "2026-12-01"
+    }
+  ]
+}

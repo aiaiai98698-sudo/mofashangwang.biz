@@ -1,0 +1,38 @@
+{
+  "site": "https://mofashangwang.biz",
+  "updatedAt": "2026-12-01",
+  "stage": "site-wide-internal-link-upgrade",
+  "status": "verified-local-build",
+  "metrics": {
+    "totalPages": 94,
+    "brokenLinks": 0,
+    "orphansAll": 0,
+    "orphansMain": 0,
+    "unreachableAll": 0,
+    "mainDepth": { "median": 1, "p90": 2, "max": 2 },
+    "uniqueMainEdges": 1261,
+    "pagefindIndexedPages": 94,
+    "pagefindIndexedWords": 15285
+  },
+  "modifiedFiles": [
+    "scripts/audit-internal-links.mjs",
+    "docs/.vitepress/data/content-graph.ts",
+    "docs/.vitepress/theme/components/RelatedKnowledge.vue",
+    "docs/.vitepress/theme/MagicLayout.vue",
+    "docs/recommend/clash.md",
+    "docs/pricing/annual.md",
+    "docs/pricing/onetime.md",
+    "docs/scenarios/ai-office.md",
+    "docs/clients/windows.md",
+    "docs/clients/openwrt.md",
+    "docs/clients/ios.md",
+    "docs/network/protocols.md"
+  ],
+  "verificationScope": {
+    "sourceModified": true,
+    "localBuildPassed": true,
+    "staticGraphAudited": true,
+    "productionDeployed": false,
+    "searchConsoleIndexed": "pending-production-deployment"
+  }
+}

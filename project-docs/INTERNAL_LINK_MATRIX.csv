@@ -1,0 +1,11 @@
+from,to,anchor_intent
+/,/start/,开始学习三阶段路线
+/,/recommend/,查看机场综合推荐
+/,/brands/guangsuyun.html,光速云核心专题评测
+/,/pricing/,三大周期套餐排行榜
+/,/clients/,六大操作系统客户端库
+/,/lab/,网络实验室观测台
+/brands/,/brands/<slug>.html,全部33家品牌档案详情
+/recommend/clash.html,/clients/,第三方客户端教程
+/pricing/,/tools/,套餐成本与不限时时长计算
+/troubleshooting/,/security/,风险边界与替代方案

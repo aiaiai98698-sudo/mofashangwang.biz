@@ -1,0 +1,46 @@
+[
+  {
+    "pillar": "/recommend/",
+    "q": "新手第一次买机场，选月付还是直接买年付更划算？"
+  },
+  {
+    "pillar": "/recommend/",
+    "q": "为什么商业推荐顺序与价格排行榜排序不同？"
+  },
+  {
+    "pillar": "/recommend/",
+    "q": "重度办公用户需要准备备用机场吗？"
+  },
+  {
+    "pillar": "/start/",
+    "q": "魔法上网为什么不会让国内微信、淘宝变慢？"
+  },
+  {
+    "pillar": "/pricing/",
+    "q": "年付折算月价、每月重置流量与全年总流量池有什么区别？"
+  },
+  {
+    "pillar": "/clients/",
+    "q": "同一条机场订阅链接可以同时导入 Clash Verge Rev 和 Shadowrocket 吗？"
+  },
+  {
+    "pillar": "/network/",
+    "q": "为什么同样叫 IEPL/IPLC 专线，不同品牌晚高峰体验差异仍然很大？"
+  },
+  {
+    "pillar": "/scenarios/",
+    "q": "ChatGPT 和 Claude 为什么必须避开香港节点并尽量固定地区？"
+  },
+  {
+    "pillar": "/lab/",
+    "q": "单次测速截图为什么不能直接用于跨品牌“最快排名”？"
+  },
+  {
+    "pillar": "/troubleshooting/",
+    "q": "所有节点超时或订阅更新失败时，标准 5 分钟排查顺序是什么？"
+  },
+  {
+    "pillar": "/security/",
+    "q": "单个官网域名打不开是否等于机场跑路？如何理性甄别？"
+  }
+]

@@ -1,0 +1,12 @@
+id,primary_keyword,search_intent,parent_topic,target_url,priority,cn_chars,status
+L3-01,光速云 Clash Verge Rev 教程,How-to,/recommend/clash.html,/articles/guangsuyun-clash-verge-guide.html,S,797,已通过验收
+L3-02,光速云99元年付对比小明365天,Comparison,/pricing/annual.html,/articles/annual-99-vs-xiaoming-365.html,S,847,已通过验收
+L3-03,247GB一次性不限时流量包划算吗,Data Research,/pricing/onetime.html,/articles/onetime-247gb-cost-analysis.html,S,641,已通过验收
+L3-04,Claude防封号节点锁区配置,Scenario Solution,/scenarios/ai-office.html,/articles/claude-anti-ban-node-guide.html,S,622,已通过验收
+L3-05,Windows Clash Verge Rev TUN断网修复,Troubleshooting,/clients/windows.html,/articles/clash-verge-tun-fix.html,A,397,已通过验收
+L3-06,OpenWrt 24.10 Nikki替代OpenClash,How-to,/clients/openwrt.html,/articles/openwrt-nikki-migration.html,A,441,已通过验收
+L3-07,Shadowrocket小火箭AI分流规则,How-to,/clients/ios.html,/articles/shadowrocket-ai-rules.html,A,483,已通过验收
+L3-08,校园网Hysteria 2掉速UDP QoS解决,Troubleshooting,/network/protocols.html,/articles/hysteria2-udp-qos-fix.html,A,432,已通过验收
+CMP-01,光速云 vs 暮光加速 vs 飞猫云,Comparison,/recommend/,/compare/guangsuyun-vs-muguang-vs-feimaoyun.html,S,526,已通过验收
+CMP-02,光速云 vs 星岛梦 2020老牌IEPL对比,Comparison,/recommend/iepl.html,/compare/guangsuyun-vs-xingdaomeng.html,S,474,已通过验收
+CMP-03,第三方订阅机场 vs 专属客户端机场,Commercial Investigation,/recommend/clash.html,/compare/clash-vs-proprietary-clients.html,A,520,已通过验收

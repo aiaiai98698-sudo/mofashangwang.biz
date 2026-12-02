@@ -1,0 +1,38 @@
+[
+  {
+    "url": "/recommend/clash.html",
+    "q": "哪些机场明确支持 Clash Verge Rev 和 OpenWrt 软路由第三方订阅？"
+  },
+  {
+    "url": "/recommend/budget.html",
+    "q": "学生党每月流量 50GB 以内，买年付轻量包还是低价月付更划算？"
+  },
+  {
+    "url": "/pricing/annual.html",
+    "q": "小明 Cloud 的 365天-600G 是每月重置还是全年总流量？"
+  },
+  {
+    "url": "/pricing/onetime.html",
+    "q": "光速云 147 元 247GB 永久套餐折合每 GB 多少钱？适合哪些人？"
+  },
+  {
+    "url": "/scenarios/ai-office.html",
+    "q": "为什么使用 ChatGPT 和 Claude 不能选香港节点？"
+  },
+  {
+    "url": "/clients/android.html",
+    "q": "安卓手机锁屏后代理自动断开怎么解决？NekoBox 为什么不能在 Play 商店下载？"
+  },
+  {
+    "url": "/clients/ios.html",
+    "q": "下载 Shadowrocket 切换美区 Apple ID 为什么绝对不能登录系统 iCloud？"
+  },
+  {
+    "url": "/clients/openwrt.html",
+    "q": "OpenWrt 软路由安装 OpenClash、PassWall2 和 Nikki 分别有什么固件与内存要求？"
+  },
+  {
+    "url": "/troubleshooting/dns-tun.html",
+    "q": "关闭代理软件后电脑彻底打不开网页怎么一键恢复？"
+  }
+]

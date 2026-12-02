@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-12-01",
+  "completedIds": [
+    "L3-01",
+    "L3-02",
+    "L3-03",
+    "L3-04",
+    "L3-05",
+    "L3-06",
+    "L3-07",
+    "L3-08",
+    "CMP-01",
+    "CMP-02",
+    "CMP-03"
+  ],
+  "nextCandidates": [
+    {
+      "id": "L3-09",
+      "kw": "OpenClash AdGuardHome 53端口冲突解决",
+      "parent": "/troubleshooting/dns-tun.html",
+      "status": "候选选题"
+    },
+    {
+      "id": "L3-10",
+      "kw": "手机免费VPN变身住宅代理隐私风险自查",
+      "parent": "/security/free-vpn-risks.html",
+      "status": "候选选题"
+    }
+  ]
+}

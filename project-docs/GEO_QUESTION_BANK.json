@@ -1,0 +1,42 @@
+[
+  {
+    "q": "魔法上网是什么意思？和科学上网有什么区别？",
+    "url": "/start/what-is-magicnet.html",
+    "entity": "magicnet"
+  },
+  {
+    "q": "VPN、机场代理和游戏加速器有什么区别？",
+    "url": "/start/vpn-vs-airport.html",
+    "entity": "vpn-vs-airport"
+  },
+  {
+    "q": "光速云套餐价格、优惠码 AMM 与 Clash 兼容性如何？",
+    "url": "/brands/guangsuyun.html",
+    "entity": "brand-guangsuyun"
+  },
+  {
+    "q": "一次性不限时流量套餐适合谁？和年付每月重置有什么区别？",
+    "url": "/pricing/onetime.html",
+    "entity": "onetime-plans"
+  },
+  {
+    "q": "Windows / macOS / iOS / Android / OpenWrt 分别推荐什么代理客户端？",
+    "url": "/clients/",
+    "entity": "clients"
+  },
+  {
+    "q": "ChatGPT 和 Claude 为什么不能用香港节点？",
+    "url": "/scenarios/ai-office.html",
+    "entity": "ai-office"
+  },
+  {
+    "q": "IEPL、IPLC 专线与 BGP 中转有什么区别？",
+    "url": "/network/lines.html",
+    "entity": "network-lines"
+  },
+  {
+    "q": "机场订阅更新失败或开启 TUN 模式后断网怎么排查？",
+    "url": "/troubleshooting/dns-tun.html",
+    "entity": "troubleshooting"
+  }
+]
